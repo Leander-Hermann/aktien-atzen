@@ -3,202 +3,229 @@
  "label": "Montag, 30. November 2026",
  "topics": [
   {
-   "prio": 2,
-   "title": "BOJ hält sich Zinsschritt im Dezember offen",
-   "time": "06:03",
-   "body": "BOJ-Gouverneur Kazuo Ueda betont, dass die Notenbank Inflations- und Lohndaten weiter beobachtet. Er warnt vor anhaltendem Preisdruck, sieht aber keinen unmittelbaren Anlass zur Sorge und erklärt, seine Rede sei kein Signal für eine Zinserhöhung im Dezember gewesen.",
-   "timing": "Börse zu",
-   "verlauf": "Die Aussagen knüpfen an die bereits erwartete weitere geldpolitische Straffung in Japan an.",
-   "einordnung": "Die Kommunikation dürfte die Zinserwartungen volatil halten, ohne einen konkreten Dezember-Schritt vorwegzunehmen.",
+   "prio": 3,
+   "title": "Anthropic verschiebt KI-Modell und fordert strengere Sicherheitsregeln",
+   "time": "20:01",
+   "body": "Anthropic verschiebt das Training seines nächsten KI-Modells nach eigenen Angaben mindestens sechs Wochen und will neue Frontier-Modelle erst nach zusätzlichen Schutzmaßnahmen veröffentlichen. CEO Dario Amodei fordert unter anderem staatliche Tests, unabhängige Prüfungen sowie mögliche Beschränkungen für KI-gestützte Selbstverbesserung. OpenAI schlägt ebenfalls Grenzen für Superintelligenz und verpflichtende Sicherheitsnachweise vor.",
+   "timing": "Handel offen",
+   "verlauf": "Die Meldungen vertiefen die laufende Debatte über Sicherheitsrisiken, Regulierung und das Tempo der KI-Entwicklung.",
+   "einordnung": "Die Ankündigungen könnten den politischen Druck auf KI-Anbieter erhöhen und zugleich Erwartungen an kurzfristige Modellfortschritte dämpfen.",
    "img": "",
    "sources": [
     {
-     "l": "@FirstSquawk",
-     "u": "https://x.com/FirstSquawk/status/2127267321005949046"
+     "l": "@DeItaone",
+     "u": "https://x.com/DeItaone/status/2127397025582821770"
     }
    ],
    "begriffe": [
     {
-     "term": "geldpolitische Straffung",
-     "erklaerung": "Damit sind Maßnahmen gemeint, die Kredite verteuern und die Nachfrage bremsen sollen."
+     "term": "Frontier-Modell",
+     "erklaerung": "Damit sind besonders leistungsfähige, neu entwickelte KI-Modelle gemeint."
+    },
+    {
+     "term": "Superintelligenz",
+     "erklaerung": "Eine hypothetische KI, deren Fähigkeiten die des Menschen deutlich übertreffen."
+    }
+   ]
+  },
+  {
+   "prio": 3,
+   "title": "Nvidia gerät wegen Aufsicht und Exportkontrollen unter Druck",
+   "time": "19:02",
+   "body": "Nvidia erwägt laut Semafor eine Erweiterung oder einen Austausch von Mitgliedern im Verwaltungsrat, während das Unternehmen selbst vorerst keine umfassenden Änderungen plant. Parallel verschärft Nvidia seine Exportkontrollen und Überwachung für internationale Rechenzentrumsbetreiber; Konzernchef Jensen Huang soll zudem vor dem US-Repräsentantenhaus aussagen. Ein Ausbau mit mehr als 200.000 GPUs in Israel unterstreicht zugleich die anhaltende globale Expansion der KI-Infrastruktur.",
+   "timing": "Handel offen",
+   "verlauf": "Die neuen Berichte bauen auf der seit Tagen wachsenden politischen Kritik an Nvidias Umgang mit Exportauflagen und Unternehmensführung auf.",
+   "einordnung": "Für Nvidia stehen damit sowohl regulatorische Risiken als auch die Glaubwürdigkeit der internen Kontrolle im Fokus, ohne dass ein Umbau des Verwaltungsrats beschlossen wäre.",
+   "img": "",
+   "sources": [
+    {
+     "l": "@DeItaone",
+     "u": "https://x.com/DeItaone/status/2127448635785072839"
+    },
+    {
+     "l": "@FirstSquawk",
+     "u": "https://x.com/FirstSquawk/status/2127458184453603790"
+    }
+   ],
+   "begriffe": [
+    {
+     "term": "Exportkontrollen",
+     "erklaerung": "Staatliche Regeln, die festlegen, welche Waren und Technologien in bestimmte Länder geliefert werden dürfen."
+    },
+    {
+     "term": "Verwaltungsrat",
+     "erklaerung": "Das Kontroll- und Aufsichtsorgan eines Unternehmens, das die Geschäftsführung überwacht."
+    }
+   ]
+  },
+  {
+   "prio": 3,
+   "title": "Fed-Zinserhöhung wird an den Märkten fast vollständig erwartet",
+   "time": "17:22",
+   "body": "Prognosemärkte preisen laut einem Bericht eine Wahrscheinlichkeit von 95 Prozent für eine Zinserhöhung um 25 Basispunkte am 9. Dezember ein. Gleichzeitig stiegen die US-Renditen, wobei die zweijährige Rendite besonders deutlich zulegte und die zehnjährige Marke von fünf Prozent näher rückte. Der Chicago-Einkaufsmanagerindex fiel besser aus als erwartet, während die Dallas-Fed-Umfrage eine Abschwächung der texanischen Industrie zeigte.",
+   "timing": "Handel offen",
+   "verlauf": "Die Erwartungen bestätigen die bereits am 28. November verbreitete Markteinschätzung einer Fed-Erhöhung im Dezember.",
+   "einordnung": "Höhere Renditen können besonders hoch bewertete Technologieaktien und andere zinssensitive Anlagen belasten, auch wenn die robuste Konjunktur die Zinserwartungen stützt.",
+   "img": "https://pbs.twimg.com/media/HYYtxRXWcAAxunz.png",
+   "sources": [
+    {
+     "l": "@DeItaone",
+     "u": "https://x.com/DeItaone/status/2127438208778530944"
+    },
+    {
+     "l": "@FirstSquawk",
+     "u": "https://x.com/FirstSquawk/status/2127425187226460310"
+    }
+   ],
+   "begriffe": [
+    {
+     "term": "Basispunkt",
+     "erklaerung": "Ein Basispunkt entspricht einem Hundertstel eines Prozentpunkts."
+    },
+    {
+     "term": "Rendite",
+     "erklaerung": "Die Rendite zeigt, welchen Ertrag Anleger im Verhältnis zum eingesetzten Kapital erwarten."
     }
    ]
   },
   {
    "prio": 2,
-   "title": "China verstärkt Signale zur Stützung der Aktienmärkte",
-   "time": "06:47",
-   "body": "Große chinesische Banken wollen die Zinsen auf täglich fällige Interbank-Einlagen von 1,4 auf 1,25 Prozent senken. Zugleich begrüßen Anleger Pekings bislang stärkste Signale zur Unterstützung des Aktienmarkts.",
-   "timing": "Börse zu",
-   "verlauf": "Die Meldungen setzen die zuletzt berichteten chinesischen Maßnahmen zur Marktstützung fort.",
-   "einordnung": "Niedrigere kurzfristige Finanzierungskosten und politische Unterstützung könnten die Stimmung an Chinas Börsen verbessern, die Wirkung auf die Wirtschaft bleibt offen.",
+   "title": "EZB warnt Italien vor Folgen einer Bankensteuer",
+   "time": "18:39",
+   "body": "Die EZB warnt, Italiens geplante Bankensteuer könne die rechtliche Planungssicherheit schwächen und die Kapitalpositionen der Kreditgeber belasten. Niedrigere Nettogewinne würden zudem die einbehaltenen Gewinne und damit eine wichtige Quelle für den Kapitalaufbau der Banken verringern.",
+   "timing": "Handel offen",
+   "verlauf": "",
+   "einordnung": "Die Warnungen erhöhen den politischen und regulatorischen Druck auf Rom, sind aber noch keine Entscheidung über die geplante Steuer.",
    "img": "",
    "sources": [
     {
      "l": "@FirstSquawk",
-     "u": "https://x.com/FirstSquawk/status/2127278411286733138"
+     "u": "https://x.com/FirstSquawk/status/2127457479894409341"
     }
    ],
    "begriffe": [
     {
-     "term": "Interbank-Einlagen",
-     "erklaerung": "Das sind kurzfristige Guthaben, die Banken bei anderen Banken halten."
+     "term": "Einbehaltene Gewinne",
+     "erklaerung": "Gewinne, die ein Unternehmen nicht ausschüttet, sondern zur Stärkung seiner Finanzierung behält."
+    },
+    {
+     "term": "Kapitalposition",
+     "erklaerung": "Die finanzielle Pufferstärke eines Instituts zur Abdeckung möglicher Verluste."
     }
    ]
   },
   {
    "prio": 2,
-   "title": "Südkorea weitet Aktienmarkt-Stabilisierungsfonds aus",
-   "time": "05:38",
-   "body": "Südkorea will seinen Aktienmarkt-Stabilisierungsfonds nach dem jüngsten Markteinbruch ausweiten. Die Regierung leitet damit zusätzliche Mittel gegen starke Kursschwankungen und sinkendes Anlegervertrauen ein.",
-   "timing": "Börse zu",
-   "verlauf": "Die Maßnahme folgt auf die bereits gemeldete Aufstockung des südkoreanischen Stabilisierungsfonds.",
-   "einordnung": "Der Schritt dürfte kurzfristig stützen, zeigt aber zugleich, dass die Behörden die Marktverwerfungen als relevant einschätzen.",
-   "img": "",
-   "sources": [
-    {
-     "l": "@WSJmarkets",
-     "u": "https://x.com/WSJmarkets/status/2127260839304384769"
-    },
-    {
-     "l": "@ReutersWorld",
-     "u": "https://x.com/ReutersWorld/status/2127243797981503749"
-    }
-   ],
-   "begriffe": [
-    {
-     "term": "Stabilisierungsfonds",
-     "erklaerung": "Ein solcher Fonds kann in angespannten Marktphasen Wertpapiere kaufen oder Liquidität bereitstellen."
-    }
-   ]
-  },
-  {
-   "prio": 2,
-   "title": "Öl steigt wegen Angebotsrisiken, Irak fordert höhere OPEC-Quote",
-   "time": "07:59",
-   "body": "Brent-Futures erreichten zeitweise 96,45 Dollar je Barrel und lagen damit mehr als ein Prozent im Plus. Gleichzeitig fordert der Irak eine höhere OPEC-Produktionsquote von 5,9 Millionen Barrel pro Tag, während Marktberichte auf mögliche Liefer- und Sicherheitsrisiken verweisen.",
-   "timing": "Börse zu",
-   "verlauf": "Die Ölbewegung setzt die seit Tagen durch die regionale Eskalation geprägte Debatte über Angebotsrisiken fort; OPEC+ hatte die Förderziele zuletzt unverändert gelassen.",
-   "einordnung": "Eine höhere irakische Förderquote könnte das Angebot perspektivisch erhöhen, steht aber dem kurzfristigen geopolitischen Risikoaufschlag gegenüber.",
-   "img": "",
-   "sources": [
-    {
-     "l": "@FirstSquawk",
-     "u": "https://x.com/FirstSquawk/status/2127249879772926321"
-    },
-    {
-     "l": "@WSJmarkets",
-     "u": "https://x.com/WSJmarkets/status/2127212226096312576"
-    }
-   ],
-   "begriffe": [
-    {
-     "term": "Risikoaufschlag",
-     "erklaerung": "Damit ist ein zusätzlicher Preis gemeint, den Marktteilnehmer wegen erhöhter Unsicherheit verlangen."
-    },
-    {
-     "term": "OPEC-Produktionsquote",
-     "erklaerung": "Sie legt fest, wie viel Rohöl ein Mitglied der Fördergruppe produzieren darf."
-    }
-   ]
-  },
-  {
-   "prio": 2,
-   "title": "Japan prüft längere Handelszeiten an der Börse",
-   "time": "07:38",
-   "body": "Die japanische Börsenbetreibergesellschaft untersucht eine Verlängerung der Aktienhandelszeiten. Konkrete Einzelheiten zu Umfang und Zeitplan sind noch nicht bekannt.",
-   "timing": "Börse zu",
-   "verlauf": "Die Überlegungen folgen dem globalen Trend zu längeren Handelszeiten, nachdem NYSE und Nasdaq bereits einen 23-Stunden-Handel ab Dezember 2026 angekündigt haben.",
-   "einordnung": "Längere Sitzungen könnten die Reaktion auf Nachrichten beschleunigen, aber auch Anforderungen an Liquidität, Überwachung und Personal erhöhen.",
-   "img": "",
-   "sources": [
-    {
-     "l": "@FirstSquawk",
-     "u": "https://x.com/FirstSquawk/status/2127291177158471857"
-    },
-    {
-     "l": "@WSJmarkets",
-     "u": "https://x.com/WSJmarkets/status/2127282366536155157"
-    }
-   ],
-   "begriffe": []
-  },
-  {
-   "prio": 2,
-   "title": "Spanien rückt nach Rechtsruck vor Koalitionsentscheidung",
-   "time": "00:40",
-   "body": "Bei der spanischen Wahl gewann die konservative PP die meisten Sitze; die rechtspopulistische Vox wird zum möglichen Koalitionspartner und damit zum Königsmacher. Eine Regierungsbildung dürfte dadurch schwieriger und politisch nach rechts verschoben werden.",
-   "timing": "Börse zu",
-   "verlauf": "Die Meldungen bestätigen den bereits am Vorabend berichteten Wahlausgang zugunsten von PP und Vox.",
-   "einordnung": "Für Europas Märkte steht nun vor allem die Frage im Mittelpunkt, ob eine stabile Regierung zustande kommt und welche Wirtschafts- und Europapolitik sie verfolgt.",
+   "title": "Erdbeben in Mexiko legt Teile von Pemex-Raffinerien still",
+   "time": "18:40",
+   "body": "Ein starkes Erdbeben hat den Süden Mexikos getroffen; Pemex setzte nach Reuters-Angaben einige Einheiten in Raffinerien vorübergehend aus. Das Ausmaß der Schäden und die Dauer der Unterbrechungen sind noch unklar.",
+   "timing": "Handel offen",
+   "verlauf": "",
+   "einordnung": "Sollten die Ausfälle länger andauern, könnten sie die regionale Versorgung mit raffinierten Ölprodukten beeinflussen; belastbare Folgen sind bislang nicht bekannt.",
    "img": "",
    "sources": [
     {
      "l": "@ReutersWorld",
-     "u": "https://x.com/ReutersWorld/status/2127123029180231824"
+     "u": "https://x.com/ReutersWorld/status/2127457696240508958"
+    },
+    {
+     "l": "@DeItaone",
+     "u": "https://x.com/DeItaone/status/2127398639765172498"
     }
    ],
    "begriffe": [
     {
-     "term": "Königsmacher",
-     "erklaerung": "So wird eine Partei genannt, die selbst nicht gewinnt, aber über eine Koalition die Regierungsbildung entscheidet."
+     "term": "Raffinerie",
+     "erklaerung": "Eine Anlage, in der Rohöl zu Produkten wie Benzin, Diesel oder Kerosin verarbeitet wird."
     }
    ]
   },
   {
    "prio": 2,
-   "title": "Kim Jong Un plant China-Besuch",
-   "time": "07:40",
-   "body": "Nordkoreas Staatschef Kim Jong Un will nach Angaben der chinesischen Nachrichtenagentur Xinhua China besuchen. Details zu Zeitpunkt, Agenda und möglichen Vereinbarungen wurden zunächst nicht genannt.",
-   "timing": "Börse zu",
-   "verlauf": "Der geplante Besuch ergänzt die zuletzt intensiveren diplomatischen Signale in Ostasien.",
-   "einordnung": "Ein Treffen könnte die politische und wirtschaftliche Zusammenarbeit zwischen Peking und Pjöngjang stärken; konkrete Auswirkungen sind noch nicht absehbar.",
+   "title": "OPEC+ beschwört Geschlossenheit, Irak weist Austrittspläne zurück",
+   "time": "17:46",
+   "body": "Saudi-Arabiens Energieminister betont den Wert der Zusammenarbeit und weist einen Zerfall der OPEC zurück. Der Irak bekräftigt seine Verbundenheit mit OPEC und OPEC+ und dementiert Berichte über eine mögliche Aussetzung oder einen Austritt; unterschiedliche Einschätzungen zur Förderkapazität seien rein technisch.",
+   "timing": "Handel offen",
+   "verlauf": "Die Aussagen ergänzen die am Vortag gemeldete Entscheidung, die Förderziele zunächst unverändert zu lassen.",
+   "einordnung": "Damit rückt erneut die Geschlossenheit des Kartells in den Mittelpunkt, während die tatsächliche Ölpreisentwicklung weiter von Angebotsrisiken und der Sicherheitslage abhängen dürfte.",
    "img": "",
    "sources": [
     {
-     "l": "@ReutersWorld",
-     "u": "https://x.com/ReutersWorld/status/2127216079294341267"
+     "l": "@FirstSquawk",
+     "u": "https://x.com/FirstSquawk/status/2127441194154393711"
+    },
+    {
+     "l": "@DeItaone",
+     "u": "https://x.com/DeItaone/status/2127443477034369344"
     }
    ],
-   "begriffe": []
+   "begriffe": [
+    {
+     "term": "Förderkapazität",
+     "erklaerung": "Die Menge an Öl, die ein Land oder eine Gruppe technisch fördern kann."
+    }
+   ]
+  },
+  {
+   "prio": 2,
+   "title": "Bitcoin-ETFs verzeichnen anhaltende Abflüsse",
+   "time": "17:43",
+   "body": "Bitcoin-ETFs verbuchten laut CoinGlass acht Handelstage in Folge Nettoabflüsse von insgesamt 3,4 Milliarden Dollar. Der Bericht führt die schwache Kursentwicklung auf nachlassende institutionelle Nachfrage und den fortgesetzten Abzug von ETF-Kapital zurück.",
+   "timing": "Handel offen",
+   "verlauf": "Die Abflüsse verschärfen den bereits im November beobachteten Druck auf Bitcoin und kryptobezogene Anlagen.",
+   "einordnung": "Anhaltende ETF-Abflüsse könnten eine nachhaltige Erholung erschweren, solange institutionelle Käufer nicht zurückkehren.",
+   "img": "",
+   "sources": [
+    {
+     "l": "@DeItaone",
+     "u": "https://x.com/DeItaone/status/2127443369886355758"
+    }
+   ],
+   "begriffe": [
+    {
+     "term": "Nettoabfluss",
+     "erklaerung": "Dabei wird insgesamt mehr Geld aus einem Anlageprodukt abgezogen als neu eingezahlt."
+    }
+   ]
   },
   {
    "prio": 1,
-   "title": "Asiatische Aktienmärkte starten überwiegend fester",
-   "time": "06:34",
-   "body": "Der Nikkei stieg zum Handelsschluss um zwei Prozent, der australische ASX 200 legte 1,1 Prozent zu und Taiwans Leitindex gewann 4,61 Prozent. Chiptitel führten die Erholung an, während Anleger zugleich auf politische Unterstützung in China setzten.",
-   "timing": "Börse zu",
-   "verlauf": "Die Erholung folgt auf die zuvor gemeldete Stabilisierung und Erholung bei Technologieaktien.",
-   "einordnung": "Die breite Bewegung deutet auf verbesserte Risikobereitschaft hin, bleibt aber angesichts der anstehenden US-Arbeitsmarktdaten anfällig für Rückschläge.",
+   "title": "Indiens Wirtschaft wächst robust",
+   "time": "16:30",
+   "body": "Indiens Industrieproduktion stieg im Oktober gegenüber dem Vorjahr um 13,2 Prozent, getragen von Fertigung und Stromerzeugung. Auch das Wirtschaftswachstum übertraf laut Reuters die Erwartungen, während der private Konsum weiter stützte.",
+   "timing": "vor US-Open",
+   "verlauf": "Die Daten ergänzen die zuletzt positiven Meldungen zur indischen Konjunktur und zu den Aktienmärkten.",
+   "einordnung": "Die robuste Nachfrage könnte der indischen Zentralbank Spielraum geben, bei ihrer weiteren Zinspolitik stärker auf Inflation und Kapitalflüsse zu achten.",
    "img": "",
    "sources": [
     {
-     "l": "@FirstSquawk",
-     "u": "https://x.com/FirstSquawk/status/2127275098231263606"
-    },
-    {
-     "l": "@WSJmarkets",
-     "u": "https://x.com/WSJmarkets/status/2127232597428187462"
+     "l": "@ReutersWorld",
+     "u": "https://x.com/ReutersWorld/status/2127397293397581875"
     }
    ],
    "begriffe": [
     {
-     "term": "Risikobereitschaft",
-     "erklaerung": "Sie beschreibt, wie stark Anleger bereit sind, schwankungsanfällige Anlagen zu kaufen."
+     "term": "Industrieproduktion",
+     "erklaerung": "Ein Maß dafür, wie stark Unternehmen in Bereichen wie Fertigung, Bergbau und Energie produzieren."
     }
    ]
   }
  ],
  "reads": [
   {
-   "s": "@TheHustle",
-   "h": "Wie Xiaomi mit einem eigenen Elektroauto zum Großkonzern wurde",
-   "u": "https://x.com/TheHustle/status/2127084042285940805"
+   "s": "@axios",
+   "h": "Anthropic-Chef fordert Verzögerung beim KI-Training und strengere Leitplanken",
+   "u": "https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202611306b02a103829233083acb43c5"
   },
   {
    "s": "@axios",
-   "h": "Jensen Huang und der Gründerkult in der KI-Branche",
-   "u": "https://www.axios.com/2026/11/29/jensen-huang-and-the-cult-of-the-founder?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202611296b09388477219f1aeb96a359"
+   "h": "Was der schwankende Aktienmarkt für die Fed-Zinsen bedeutet",
+   "u": "https://www.axios.com/2026/11/30/ai-fed-rates-monetary-policy?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202611306b02a103829233083acb43e6"
+  },
+  {
+   "s": "@axios",
+   "h": "Jensen Huang steht nach Nvidia-Briefing vor weiterem politischen Druck",
+   "u": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202611306b02a103829233083acb43fe"
   }
  ]
 }
