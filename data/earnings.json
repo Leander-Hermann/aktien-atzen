@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T06:01:38.897782+00:00",
+ "updated": "2026-12-03T06:01:41.161494+00:00",
  "window": {
-  "from": "2026-11-29",
-  "to": "2026-12-23"
+  "from": "2026-11-30",
+  "to": "2026-12-24"
  },
  "universe_meta": {
   "indizes": [
@@ -57,11 +57,11 @@
    "eps_act": 1.11,
    "rev_act": 3155200000,
    "surprise_pct": -0.3,
-   "reaktion_pct": null,
+   "reaktion_pct": 0.16,
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/MRVL",
-   "as_of": "2026-12-02T06:01:36.253508+00:00"
+   "as_of": "2026-12-03T06:01:36.705459+00:00"
   },
   {
    "date": "2026-12-02",
@@ -74,15 +74,15 @@
    "periode": "Q3 FY27",
    "eps_est": 3.4723,
    "rev_est": 11579922195,
-   "status": "scheduled",
-   "eps_act": null,
-   "rev_act": null,
-   "surprise_pct": null,
+   "status": "reported",
+   "eps_act": 4.14,
+   "rev_act": 11630000000,
+   "surprise_pct": 19.23,
    "reaktion_pct": null,
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/CRM",
-   "as_of": "2026-12-02T06:01:36.253508+00:00"
+   "as_of": "2026-12-03T06:01:36.705459+00:00"
   },
   {
    "date": "2026-12-02",
@@ -93,17 +93,17 @@
    "branche": "Software",
    "zeit": "amc",
    "periode": "Q3 FY27",
-   "eps_est": 0.6092,
-   "rev_est": 1685591616,
-   "status": "scheduled",
-   "eps_act": null,
-   "rev_act": null,
-   "surprise_pct": null,
+   "eps_est": 0.6087,
+   "rev_est": 1685817056,
+   "status": "reported",
+   "eps_act": 0.57,
+   "rev_act": 1735380000,
+   "surprise_pct": -6.36,
    "reaktion_pct": null,
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/SNOW",
-   "as_of": "2026-12-01T06:01:33.558447+00:00"
+   "as_of": "2026-12-03T06:01:36.705459+00:00"
   },
   {
    "date": "2026-12-03",
@@ -145,7 +145,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/ADBE",
-   "as_of": "2026-12-02T06:01:36.253508+00:00"
+   "as_of": "2026-12-03T06:01:36.705459+00:00"
   },
   {
    "date": "2026-12-09",
@@ -166,7 +166,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/AVGO",
-   "as_of": "2026-12-02T06:01:36.253508+00:00"
+   "as_of": "2026-12-03T06:01:36.705459+00:00"
   },
   {
    "date": "2026-12-09",
@@ -187,7 +187,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/LULU",
-   "as_of": "2026-12-02T06:01:36.253508+00:00"
+   "as_of": "2026-12-03T06:01:36.705459+00:00"
   },
   {
    "date": "2026-12-10",
@@ -198,8 +198,8 @@
    "branche": "Medizintechnik",
    "zeit": "tbd",
    "periode": "",
-   "eps_est": 0.4767,
-   "rev_est": 618984300,
+   "eps_est": 0.3542,
+   "rev_est": 611111690,
    "status": "scheduled",
    "eps_act": null,
    "rev_act": null,
@@ -208,7 +208,7 @@
    "confirmed": true,
    "source": "yahoo",
    "source_url": "https://finance.yahoo.com/quote/AFX.DE",
-   "as_of": "2026-11-30T06:01:25.668655+00:00"
+   "as_of": "2026-12-03T06:01:36.705459+00:00"
   },
   {
    "date": "2026-12-10",
@@ -229,7 +229,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/COST",
-   "as_of": "2026-12-02T06:01:36.253508+00:00"
+   "as_of": "2026-12-03T06:01:36.705459+00:00"
   },
   {
    "date": "2026-12-14",
@@ -250,7 +250,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/ORCL",
-   "as_of": "2026-12-02T06:01:36.253508+00:00"
+   "as_of": "2026-12-03T06:01:36.705459+00:00"
   },
   {
    "date": "2026-12-16",
@@ -271,7 +271,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/NKE",
-   "as_of": "2026-12-02T06:01:36.253508+00:00"
+   "as_of": "2026-12-03T06:01:36.705459+00:00"
   },
   {
    "date": "2026-12-17",
@@ -292,7 +292,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/MU",
-   "as_of": "2026-12-02T06:01:36.253508+00:00"
+   "as_of": "2026-12-03T06:01:36.705459+00:00"
   }
  ]
 }
