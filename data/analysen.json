@@ -1,23 +1,75 @@
 {
  "_meta": {
-  "generated_at": "2026-12-04T07:33:22+00:00",
-  "status": "fresh",
+  "generated_at": "2026-12-04T19:33:05+00:00",
+  "status": "partial",
   "schema_version": "1.0",
   "quellen": [
    {
     "name": "LYNX",
     "url": "https://www.lynxbroker.de/",
-    "abruf": "REST-API des Anbieters, feldminimiert"
+    "abruf": "RSS-Feed des Anbieters, feldminimiert (Rückfall)"
    }
   ]
  },
  "analysen": [
   {
-   "id": "lynx-776662",
+   "id": "lynx-rss-9c8b59919a91",
+   "symbol": "VEEV",
+   "name": "Veeva Systems",
+   "veroeffentlicht": "2026-12-04T15:42:08+00:00",
+   "autor": "Tobias Krieg",
+   "kategorie": "Aktienanalysen",
+   "quelle": {
+    "name": "LYNX",
+    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
+    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/veeva-systems-aktie/veeva-systems-analyse/#veeva-ist-das-die-naechste-gelegenheit"
+   }
+  },
+  {
+   "id": "lynx-rss-c860d8b346e8",
+   "symbol": "CRM",
+   "name": "Salesforce",
+   "veroeffentlicht": "2026-12-04T11:23:42+00:00",
+   "autor": "Tobias Krieg",
+   "kategorie": "Aktienanalysen",
+   "quelle": {
+    "name": "LYNX",
+    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
+    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/salesforce-aktie/salesforce-analyse/#salesforce-dieses-mal-konnte-alles-anders-laufen"
+   }
+  },
+  {
+   "id": "lynx-rss-2a747ba76e0d",
+   "symbol": "STLAM.MI",
+   "name": "Stellantis",
+   "veroeffentlicht": "2026-12-04T07:35:44+00:00",
+   "autor": "Ronald Gehrt",
+   "kategorie": "Aktienanalysen",
+   "quelle": {
+    "name": "LYNX",
+    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
+    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/stellantis-aktie/stellantis-analyse/#stellantis-was-billig-schien-wird-hier-gerade-noch-billiger"
+   }
+  },
+  {
+   "id": "lynx-rss-7a446bceab58",
+   "symbol": "NTSK",
+   "name": "Netskope",
+   "veroeffentlicht": "2026-12-04T07:33:58+00:00",
+   "autor": "Achim Mautz",
+   "kategorie": "Aktienanalysen",
+   "quelle": {
+    "name": "LYNX",
+    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
+    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/netskope-aktie/netskope-analyse/#netskope-mit-kurssprung-nach-quartalszahlen"
+   }
+  },
+  {
+   "id": "lynx-rss-96737d091a06",
    "symbol": "NVDA",
    "name": "Nvidia",
    "veroeffentlicht": "2026-12-04T07:25:08+00:00",
-   "autor": "",
+   "autor": "Achim Mautz",
    "kategorie": "Aktienanalysen",
    "quelle": {
     "name": "LYNX",
