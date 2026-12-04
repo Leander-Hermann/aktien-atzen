@@ -1,27 +1,8 @@
 {
- "updated": "2026-12-03T06:01:46.874330+00:00",
+ "updated": "2026-12-04T06:01:52.989930+00:00",
  "date": "2026-12-02",
  "label": "Mittwoch, 02.12.2026",
  "tabelle": [
-  {
-   "ticker": "CRM",
-   "name": "Salesforce",
-   "index": "S&P 500",
-   "region": "US",
-   "branche": "Software",
-   "periode": "Q3 FY27",
-   "eps_est": 3.4723,
-   "eps_act": 4.14,
-   "rev_est": 11579922195,
-   "rev_act": 11630000000,
-   "eps_surprise_pct": 19.23,
-   "rev_surprise_pct": 0.43,
-   "ergebnis": "beat",
-   "reaktion_pct": null,
-   "source": "finnhub",
-   "source_url": "https://finance.yahoo.com/quote/CRM",
-   "as_of": "2026-12-03T06:01:41.325430+00:00"
-  },
   {
    "ticker": "SNOW",
    "name": "Snowflake",
@@ -36,10 +17,29 @@
    "eps_surprise_pct": -6.36,
    "rev_surprise_pct": 2.94,
    "ergebnis": "gemischt",
-   "reaktion_pct": null,
+   "reaktion_pct": -5.07,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/SNOW",
-   "as_of": "2026-12-03T06:01:41.325430+00:00"
+   "as_of": "2026-12-04T06:01:48.390787+00:00"
+  },
+  {
+   "ticker": "CRM",
+   "name": "Salesforce",
+   "index": "S&P 500",
+   "region": "US",
+   "branche": "Software",
+   "periode": "Q3 FY27",
+   "eps_est": 3.4723,
+   "eps_act": 4.14,
+   "rev_est": 11579922195,
+   "rev_act": 11630000000,
+   "eps_surprise_pct": 19.23,
+   "rev_surprise_pct": 0.43,
+   "ergebnis": "beat",
+   "reaktion_pct": -4.93,
+   "source": "finnhub",
+   "source_url": "https://finance.yahoo.com/quote/CRM",
+   "as_of": "2026-12-04T06:01:48.390787+00:00"
   }
  ],
  "signale": []
