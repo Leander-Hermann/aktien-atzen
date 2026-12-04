@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "generated_at": "2026-12-03T19:33:22+00:00",
+  "generated_at": "2026-12-04T07:33:22+00:00",
   "status": "fresh",
   "schema_version": "1.0",
   "quellen": [
@@ -12,6 +12,19 @@
   ]
  },
  "analysen": [
+  {
+   "id": "lynx-776662",
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "veroeffentlicht": "2026-12-04T07:25:08+00:00",
+   "autor": "",
+   "kategorie": "Aktienanalysen",
+   "quelle": {
+    "name": "LYNX",
+    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
+    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/nvidia-aktie/nvidia-analyse/#nvidia-weiter-angeschlagen-aber"
+   }
+  },
   {
    "id": "lynx-776597",
    "symbol": "ENR.DE",
@@ -153,19 +166,6 @@
     "name": "LYNX",
     "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
     "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/bmw-aktie/bmw-analyse/#bmw-chance-auf-eine-nachhaltige-erholung"
-   }
-  },
-  {
-   "id": "lynx-776381",
-   "symbol": "MUV2.DE",
-   "name": "Münchener Rück",
-   "veroeffentlicht": "2026-12-01T07:17:05+00:00",
-   "autor": "",
-   "kategorie": "Aktienanalysen",
-   "quelle": {
-    "name": "LYNX",
-    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
-    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/muenchener-rueck-aktie/#muenchener-rueck-weniger-hurrikans-trotzdem-flaute-bei-der-aktie"
    }
   },
   {
@@ -1011,32 +1011,6 @@
     "name": "LYNX",
     "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
     "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/amazon-aktie/amazon-analyse/#amazon-bullisch-oder-baerisch-die-trendstruktur-bleibt-uneinheitlich"
-   }
-  },
-  {
-   "id": "lynx-774899",
-   "symbol": "RWE.DE",
-   "name": "RWE",
-   "veroeffentlicht": "2026-11-12T07:06:00+00:00",
-   "autor": "",
-   "kategorie": "Aktienanalysen",
-   "quelle": {
-    "name": "LYNX",
-    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
-    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/rwe-aktie/rwe-analyse/#rwe-das-ewige-ja-aber-bremst-den-kurs"
-   }
-  },
-  {
-   "id": "lynx-774896",
-   "symbol": "BNR.DE",
-   "name": "Brenntag",
-   "veroeffentlicht": "2026-11-12T06:59:30+00:00",
-   "autor": "",
-   "kategorie": "Aktienanalysen",
-   "quelle": {
-    "name": "LYNX",
-    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
-    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/brenntag-aktie/brenntag-analyse/#brenntag-moegliches-doppeltopp-und-200-tage-linie-im-fokus"
    }
   }
  ]
