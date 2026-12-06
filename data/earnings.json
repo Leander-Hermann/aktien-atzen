@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T06:01:36.178925+00:00",
+ "updated": "2026-12-06T06:01:51.993382+00:00",
  "window": {
-  "from": "2026-12-02",
-  "to": "2026-12-26"
+  "from": "2026-12-03",
+  "to": "2026-12-27"
  },
  "universe_meta": {
   "indizes": [
@@ -21,48 +21,6 @@
   "stand": "2026-06-25"
  },
  "eintraege": [
-  {
-   "date": "2026-12-02",
-   "ticker": "CRM",
-   "name": "Salesforce",
-   "index": "S&P 500",
-   "region": "US",
-   "branche": "Software",
-   "zeit": "amc",
-   "periode": "Q3 FY27",
-   "eps_est": 3.4723,
-   "rev_est": 11579922195,
-   "status": "reported",
-   "eps_act": 4.14,
-   "rev_act": 11630000000,
-   "surprise_pct": 19.23,
-   "reaktion_pct": -4.93,
-   "confirmed": true,
-   "source": "finnhub",
-   "source_url": "https://finance.yahoo.com/quote/CRM",
-   "as_of": "2026-12-05T06:01:30.790781+00:00"
-  },
-  {
-   "date": "2026-12-02",
-   "ticker": "SNOW",
-   "name": "Snowflake",
-   "index": "S&P 500",
-   "region": "US",
-   "branche": "Software",
-   "zeit": "amc",
-   "periode": "Q3 FY27",
-   "eps_est": 0.6087,
-   "rev_est": 1685817056,
-   "status": "reported",
-   "eps_act": 0.57,
-   "rev_act": 1735380000,
-   "surprise_pct": -6.36,
-   "reaktion_pct": -5.07,
-   "confirmed": true,
-   "source": "finnhub",
-   "source_url": "https://finance.yahoo.com/quote/SNOW",
-   "as_of": "2026-12-05T06:01:30.790781+00:00"
-  },
   {
    "date": "2026-12-03",
    "ticker": "SNOW",
@@ -103,7 +61,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/ADBE",
-   "as_of": "2026-12-05T06:01:30.790781+00:00"
+   "as_of": "2026-12-06T06:01:47.638971+00:00"
   },
   {
    "date": "2026-12-09",
@@ -124,7 +82,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/AVGO",
-   "as_of": "2026-12-05T06:01:30.790781+00:00"
+   "as_of": "2026-12-06T06:01:47.638971+00:00"
   },
   {
    "date": "2026-12-09",
@@ -145,7 +103,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/LULU",
-   "as_of": "2026-12-05T06:01:30.790781+00:00"
+   "as_of": "2026-12-06T06:01:47.638971+00:00"
   },
   {
    "date": "2026-12-10",
@@ -166,7 +124,7 @@
    "confirmed": true,
    "source": "yahoo",
    "source_url": "https://finance.yahoo.com/quote/AFX.DE",
-   "as_of": "2026-12-05T06:01:30.790781+00:00"
+   "as_of": "2026-12-06T06:01:47.638971+00:00"
   },
   {
    "date": "2026-12-10",
@@ -187,7 +145,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/COST",
-   "as_of": "2026-12-05T06:01:30.790781+00:00"
+   "as_of": "2026-12-06T06:01:47.638971+00:00"
   },
   {
    "date": "2026-12-14",
@@ -208,7 +166,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/ORCL",
-   "as_of": "2026-12-05T06:01:30.790781+00:00"
+   "as_of": "2026-12-06T06:01:47.638971+00:00"
   },
   {
    "date": "2026-12-16",
@@ -229,7 +187,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/NKE",
-   "as_of": "2026-12-05T06:01:30.790781+00:00"
+   "as_of": "2026-12-06T06:01:47.638971+00:00"
   },
   {
    "date": "2026-12-17",
@@ -250,7 +208,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/MU",
-   "as_of": "2026-12-05T06:01:30.790781+00:00"
+   "as_of": "2026-12-06T06:01:47.638971+00:00"
   }
  ]
 }
