@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T06:01:50.691054+00:00",
+ "updated": "2026-12-10T06:01:44.597163+00:00",
  "window": {
-  "from": "2026-12-06",
-  "to": "2026-12-30"
+  "from": "2026-12-07",
+  "to": "2026-12-31"
  },
  "universe_meta": {
   "indizes": [
@@ -32,15 +32,15 @@
    "periode": "Q4 FY26",
    "eps_est": 6.4551,
    "rev_est": 6965492239,
-   "status": "scheduled",
-   "eps_act": null,
-   "rev_act": null,
-   "surprise_pct": null,
+   "status": "reported",
+   "eps_act": 6.38,
+   "rev_act": 6866000000,
+   "surprise_pct": -1.16,
    "reaktion_pct": null,
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/ADBE",
-   "as_of": "2026-12-09T06:01:47.996535+00:00"
+   "as_of": "2026-12-10T06:01:41.479032+00:00"
   },
   {
    "date": "2026-12-09",
@@ -53,15 +53,15 @@
    "periode": "Q4 FY26",
    "eps_est": 3.8908,
    "rev_est": 35587977826,
-   "status": "scheduled",
-   "eps_act": null,
-   "rev_act": null,
-   "surprise_pct": null,
+   "status": "reported",
+   "eps_act": 3.91,
+   "rev_act": 35442000000,
+   "surprise_pct": 0.49,
    "reaktion_pct": null,
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/AVGO",
-   "as_of": "2026-12-09T06:01:47.996535+00:00"
+   "as_of": "2026-12-10T06:01:41.479032+00:00"
   },
   {
    "date": "2026-12-09",
@@ -82,7 +82,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/LULU",
-   "as_of": "2026-12-09T06:01:47.996535+00:00"
+   "as_of": "2026-12-10T06:01:41.479032+00:00"
   },
   {
    "date": "2026-12-10",
@@ -103,7 +103,7 @@
    "confirmed": true,
    "source": "yahoo",
    "source_url": "https://finance.yahoo.com/quote/AFX.DE",
-   "as_of": "2026-12-09T06:01:47.996535+00:00"
+   "as_of": "2026-12-10T06:01:41.479032+00:00"
   },
   {
    "date": "2026-12-10",
@@ -124,7 +124,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/COST",
-   "as_of": "2026-12-09T06:01:47.996535+00:00"
+   "as_of": "2026-12-10T06:01:41.479032+00:00"
   },
   {
    "date": "2026-12-14",
@@ -145,7 +145,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/ORCL",
-   "as_of": "2026-12-09T06:01:47.996535+00:00"
+   "as_of": "2026-12-10T06:01:41.479032+00:00"
   },
   {
    "date": "2026-12-16",
@@ -166,7 +166,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/NKE",
-   "as_of": "2026-12-09T06:01:47.996535+00:00"
+   "as_of": "2026-12-10T06:01:41.479032+00:00"
   },
   {
    "date": "2026-12-17",
@@ -187,7 +187,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/MU",
-   "as_of": "2026-12-09T06:01:47.996535+00:00"
+   "as_of": "2026-12-10T06:01:41.479032+00:00"
   }
  ]
 }
