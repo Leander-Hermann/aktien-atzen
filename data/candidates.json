@@ -1,8 +1,8 @@
 {
   "_meta": {
     "schema_version": "1.1",
-    "generated_at": "2026-12-09T17:23:32.397410Z",
-    "trading_day": "2026-12-08",
+    "generated_at": "2026-12-10T18:56:44.080670Z",
+    "trading_day": "2026-12-09",
     "status": "fresh",
     "partial": false,
     "ranking_basis": "setup_readiness_v1",
@@ -15,21 +15,21 @@
     "contact_url": "https://leander-hermann.github.io/aktien-atzen/",
     "methodology": "Regelbasiertes Setup-Readiness-Ranking aus Point-in-time-Marktdaten; keine individuelle Eignungsprüfung. Die Beobachtungszone liegt am nächsten technischen Referenzniveau unter dem Kurs (Unterstützung, Fibonacci-Retracement, Volumen-Schwerpunkt oder gleitender Durchschnitt – je nachdem, welches am höchsten liegt) mit einer Bandbreite von einem Viertel der durchschnittlichen Tagesschwankung (ATR); der Stop-Loss liegt 1,25 ATR darunter, das Kursziel mindestens beim doppelten Chance-Risiko-Verhältnis darüber oder – falls vorhanden – am nächsten früheren Kurswiderstand. Die zusätzlich im Chart gezeigten Fibonacci-Extension-Linien (1,0/1,272/1,618 einer Auf-Ab-Auf-Kursbewegung) sind eine ergänzende Orientierung aus demselben Regelwerk, nicht die Grundlage des Kursziels. Alle Werte sind feste Ergebnisse eines vorab veröffentlichten Regelwerks auf historischen Kursverläufen – keine Vorhersage, keine Erfolgsgarantie.",
     "interests": "Der Betreiber hält derzeit eigene Long-Positionen in AMD und NVIDIA. Die Auswahl und Reihenfolge der Beobachtungskandidaten werden regelbasiert und unabhängig von diesen Positionen ermittelt. Die Positionen werden als mögliche Interessen offengelegt.",
-    "as_of": "2026-12-09T17:23:32.397410Z"
+    "as_of": "2026-12-10T18:56:44.080670Z"
   },
   "items": [
     {
       "rank": 1,
-      "ticker": "CVX",
-      "name": "Chevron Corporation",
-      "sector": "Energy",
-      "as_of": "2026-12-08T14:30:00Z",
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "sector": "Health Care",
+      "as_of": "2026-12-09T14:30:00Z",
       "quote": {
-        "price": 212.45,
+        "price": 266.58,
         "currency": "USD",
         "source": "yahoo",
-        "source_url": "https://finance.yahoo.com/quote/CVX",
-        "as_of": "2026-12-08T14:30:00Z"
+        "source_url": "https://finance.yahoo.com/quote/JNJ",
+        "as_of": "2026-12-09T14:30:00Z"
       },
       "setup": {
         "type": "trend_pullback_v1",
@@ -51,38 +51,38 @@
       },
       "interest_status": "none_declared",
       "levels": {
-        "entry_low": 211.1,
-        "entry_high": 212.45,
-        "stop": 205.75,
-        "target": 236.48,
+        "entry_low": 264.75,
+        "entry_high": 266.58,
+        "stop": 257.13,
+        "target": 285.49,
         "horizon_sessions": 30,
         "fib": {
           "anchors": {
             "a": {
-              "date": "2026-10-05",
-              "price": 201.96
+              "date": "2026-10-13",
+              "price": 245.17
             },
             "b": {
-              "date": "2026-10-30",
-              "price": 236.48
+              "date": "2026-11-16",
+              "price": 290.25
             },
             "c": {
-              "date": "2026-11-10",
-              "price": 206.01
+              "date": "2026-11-19",
+              "price": 264.68
             }
           },
           "extensions": [
             {
               "ratio": 1.0,
-              "price": 240.53
+              "price": 309.76
             },
             {
               "ratio": 1.272,
-              "price": 249.92
+              "price": 322.02
             },
             {
               "ratio": 1.618,
-              "price": 261.86
+              "price": 337.62
             }
           ]
         }
@@ -93,13 +93,13 @@
       "ticker": "AMZN",
       "name": "Amazon.com, Inc.",
       "sector": "Consumer Discretionary",
-      "as_of": "2026-12-08T14:30:00Z",
+      "as_of": "2026-12-09T14:30:00Z",
       "quote": {
-        "price": 259.43,
+        "price": 257.55,
         "currency": "USD",
         "source": "yahoo",
         "source_url": "https://finance.yahoo.com/quote/AMZN",
-        "as_of": "2026-12-08T14:30:00Z"
+        "as_of": "2026-12-09T14:30:00Z"
       },
       "setup": {
         "type": "trend_pullback_v1",
@@ -121,10 +121,10 @@
       },
       "interest_status": "none_declared",
       "levels": {
-        "entry_low": 256.58,
-        "entry_high": 259.43,
-        "stop": 245.3,
-        "target": 287.68,
+        "entry_low": 254.16,
+        "entry_high": 257.55,
+        "stop": 243.1,
+        "target": 286.46,
         "horizon_sessions": 30,
         "fib": {
           "anchors": {
@@ -160,16 +160,16 @@
     },
     {
       "rank": 3,
-      "ticker": "WMT",
-      "name": "Walmart Inc.",
+      "ticker": "KO",
+      "name": "The Coca-Cola Company",
       "sector": "Consumer Staples",
-      "as_of": "2026-12-08T14:30:00Z",
+      "as_of": "2026-12-09T14:30:00Z",
       "quote": {
-        "price": 126.31,
+        "price": 96.08,
         "currency": "USD",
         "source": "yahoo",
-        "source_url": "https://finance.yahoo.com/quote/WMT",
-        "as_of": "2026-12-08T14:30:00Z"
+        "source_url": "https://finance.yahoo.com/quote/KO",
+        "as_of": "2026-12-09T14:30:00Z"
       },
       "setup": {
         "type": "trend_pullback_v1",
@@ -191,38 +191,38 @@
       },
       "interest_status": "none_declared",
       "levels": {
-        "entry_low": 125.23,
-        "entry_high": 126.31,
-        "stop": 121.8,
-        "target": 135.33,
+        "entry_low": 95.48,
+        "entry_high": 96.08,
+        "stop": 93.36,
+        "target": 101.52,
         "horizon_sessions": 30,
         "fib": {
           "anchors": {
             "a": {
               "date": "2026-10-05",
-              "price": 103.39
+              "price": 85.13
             },
             "b": {
-              "date": "2026-11-05",
-              "price": 131.82
+              "date": "2026-10-22",
+              "price": 95.37
             },
             "c": {
-              "date": "2026-11-19",
-              "price": 123.27
+              "date": "2026-11-06",
+              "price": 93.0
             }
           },
           "extensions": [
             {
               "ratio": 1.0,
-              "price": 151.7
+              "price": 103.24
             },
             {
               "ratio": 1.272,
-              "price": 159.43
+              "price": 106.03
             },
             {
               "ratio": 1.618,
-              "price": 169.27
+              "price": 109.57
             }
           ]
         }
@@ -230,16 +230,86 @@
     },
     {
       "rank": 4,
+      "ticker": "XOM",
+      "name": "Exxon Mobil Corporation",
+      "sector": "Energy",
+      "as_of": "2026-12-09T14:30:00Z",
+      "quote": {
+        "price": 163.31,
+        "currency": "USD",
+        "source": "yahoo",
+        "source_url": "https://finance.yahoo.com/quote/XOM",
+        "as_of": "2026-12-09T14:30:00Z"
+      },
+      "setup": {
+        "type": "trend_pullback_v1",
+        "readiness": "in_zone",
+        "distance_to_zone_pct": 0.0
+      },
+      "rule_hits": [
+        "weekly_uptrend",
+        "above_ma200",
+        "support_near"
+      ],
+      "risk_flags": [
+        "data_partial",
+        "earnings_date_unverified"
+      ],
+      "data_quality": {
+        "status": "partial",
+        "warnings_count": 7
+      },
+      "interest_status": "none_declared",
+      "levels": {
+        "entry_low": 161.79,
+        "entry_high": 163.31,
+        "stop": 157.57,
+        "target": 174.79,
+        "horizon_sessions": 30,
+        "fib": {
+          "anchors": {
+            "a": {
+              "date": "2026-09-22",
+              "price": 155.85
+            },
+            "b": {
+              "date": "2026-10-30",
+              "price": 188.5
+            },
+            "c": {
+              "date": "2026-11-10",
+              "price": 160.11
+            }
+          },
+          "extensions": [
+            {
+              "ratio": 1.0,
+              "price": 192.76
+            },
+            {
+              "ratio": 1.272,
+              "price": 201.64
+            },
+            {
+              "ratio": 1.618,
+              "price": 212.94
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 5,
       "ticker": "ABBV",
       "name": "AbbVie Inc.",
       "sector": "Health Care",
-      "as_of": "2026-12-08T14:30:00Z",
+      "as_of": "2026-12-09T14:30:00Z",
       "quote": {
-        "price": 290.91,
+        "price": 291.54,
         "currency": "USD",
         "source": "yahoo",
         "source_url": "https://finance.yahoo.com/quote/ABBV",
-        "as_of": "2026-12-08T14:30:00Z"
+        "as_of": "2026-12-09T14:30:00Z"
       },
       "setup": {
         "type": "trend_pullback_v1",
@@ -261,10 +331,10 @@
       },
       "interest_status": "none_declared",
       "levels": {
-        "entry_low": 289.11,
-        "entry_high": 290.91,
-        "stop": 281.12,
-        "target": 310.48,
+        "entry_low": 289.02,
+        "entry_high": 291.54,
+        "stop": 281.18,
+        "target": 312.27,
         "horizon_sessions": 30,
         "fib": {
           "anchors": {
@@ -293,76 +363,6 @@
             {
               "ratio": 1.618,
               "price": 320.75
-            }
-          ]
-        }
-      }
-    },
-    {
-      "rank": 5,
-      "ticker": "AMT",
-      "name": "American Tower Corporation",
-      "sector": "Real Estate",
-      "as_of": "2026-12-08T14:30:00Z",
-      "quote": {
-        "price": 186.76,
-        "currency": "USD",
-        "source": "yahoo",
-        "source_url": "https://finance.yahoo.com/quote/AMT",
-        "as_of": "2026-12-08T14:30:00Z"
-      },
-      "setup": {
-        "type": "trend_pullback_v1",
-        "readiness": "in_zone",
-        "distance_to_zone_pct": 0.0
-      },
-      "rule_hits": [
-        "weekly_uptrend",
-        "above_ma200",
-        "support_near"
-      ],
-      "risk_flags": [
-        "data_partial",
-        "earnings_date_unverified"
-      ],
-      "data_quality": {
-        "status": "partial",
-        "warnings_count": 12
-      },
-      "interest_status": "none_declared",
-      "levels": {
-        "entry_low": 185.16,
-        "entry_high": 186.76,
-        "stop": 179.5,
-        "target": 201.28,
-        "horizon_sessions": 30,
-        "fib": {
-          "anchors": {
-            "a": {
-              "date": "2026-10-28",
-              "price": 175.78
-            },
-            "b": {
-              "date": "2026-11-16",
-              "price": 193.74
-            },
-            "c": {
-              "date": "2026-11-24",
-              "price": 178.21
-            }
-          },
-          "extensions": [
-            {
-              "ratio": 1.0,
-              "price": 196.17
-            },
-            {
-              "ratio": 1.272,
-              "price": 201.06
-            },
-            {
-              "ratio": 1.618,
-              "price": 207.27
             }
           ]
         }
