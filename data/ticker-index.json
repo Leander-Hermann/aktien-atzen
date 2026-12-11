@@ -1,6 +1,622 @@
 {
- "updated": "2026-12-10T19:35:35.742136+00:00",
+ "updated": "2026-12-11T07:34:17.589513+00:00",
  "ticker": {
+  "NVDA": {
+   "name": "Nvidia",
+   "auftritte": [
+    {
+     "date": "2026-12-11",
+     "video_id": "eI6Y3HYWTms",
+     "url": "https://www.youtube.com/watch?v=eI6Y3HYWTms&t=177s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Nvidia erwägt, KI-Systeme künftig zu vermieten statt sie vollständig zu verkaufen, um Umleitungen der Chips nach China und möglichen Schmuggel besser zu kontrollieren. Die Aktie verlor gestern 5,5 Pr…",
+     "einordnung": "Der Kursdruck zeigt, wie empfindlich Nvidia inzwischen auf jede Nachricht reagiert, die Lieferketten, China-Geschäft oder die Monetarisierung der KI-Infrastruktur betrifft. Das Vermietungsmodell könn…",
+     "figures": "-5,5 Prozent gestern, -1 Prozent vorbörslich"
+    },
+    {
+     "date": "2026-12-10",
+     "video_id": "-AAo2CQs4SM",
+     "url": "https://www.youtube.com/watch?v=-AAo2CQs4SM&t=3050s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Nvidia veröffentlicht laut Host einen 10-Q-Bericht ohne Bilanzkorrekturen. Der operative Gewinn steigt dynamisch, rechtliche Risiken bleiben jedoch bestehen; bei der Aktie wird Geduld empfohlen.",
+     "einordnung": "Die unveränderte Bilanz ist für die Vertrauensbasis positiv, beseitigt aber weder Bewertungs- noch geopolitische Risiken. Bei einem dominanten KI-Wert entscheidet weniger die vergangene Gewinnsteiger…",
+     "figures": "KGV 9, erwarteter operativer Gewinn 278/472/607 Mrd. US-Dollar, Kundenforderungen 81 Mrd. US-Dollar, Aktie aktuell um 220–240 US-Dollar."
+    },
+    {
+     "date": "2026-12-09",
+     "video_id": "LZg-QzCSXa4",
+     "url": "https://www.youtube.com/watch?v=LZg-QzCSXa4&t=151s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Gegen drei Personen wird in den USA wegen mutmaßlichen Schmuggels im Zusammenhang mit Megaspeed ermittelt; zwei davon sind laut Host auf der Flucht. Zusätzlich sprach der Host von einer möglichen Bes…",
+     "einordnung": "Die Meldungen erhöhen den politischen und rechtlichen Nachrichtenrisikofaktor bei Nvidia, ohne für sich genommen bereits eine operative Gewinnwarnung darzustellen. Bei einem derart marktprägenden Tec…",
+     "figures": "Die Aktie fiel gestern um 0,77 Prozent und nachbörslich um 1 Prozent."
+    },
+    {
+     "date": "2026-12-09",
+     "video_id": "dlot8D6wXjU",
+     "url": "https://www.youtube.com/watch?v=dlot8D6wXjU&t=941s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "news",
+     "note": "Nvidia musste bis 23:30 Uhr deutscher Zeit den Quartalsbericht vorlegen. Egmond verwies auf Gerüchte über einen möglichen Rückzug von PwC als Wirtschaftsprüfer und riet zu besonderer Skepsis.",
+     "einordnung": "Bei Nvidia treffen außergewöhnlich hohe Erwartungen an das KI-Wachstum auf mögliche Governance- und Vertrauensfragen. Selbst starke operative Zahlen könnten deshalb von einem vorsichtigen Ausblick od…"
+    },
+    {
+     "date": "2026-12-08",
+     "video_id": "z0N8vUDL2JE",
+     "url": "https://www.youtube.com/watch?v=z0N8vUDL2JE&t=249s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "chartanalyse",
+     "note": "Nvidia gab weiter nach, unterbot dabei aber das letzte Tief nicht. Der Philadelphia Semiconductor Index verlor 4 Prozent; außerdem steht die Unternehmensführung in der Kritik.",
+     "einordnung": "Dass das letzte Tief hält, ist charttechnisch zunächst konstruktiv, aber noch kein belastbares Kaufsignal. Nach der starken KI-Rally dürfte der Markt besonders empfindlich auf Bewertungs-, Wettbewerb…",
+     "figures": "Philadelphia Semiconductor Index -4%"
+    },
+    {
+     "date": "2026-12-08",
+     "video_id": "FVEnuDEOYYQ",
+     "url": "https://www.youtube.com/watch?v=FVEnuDEOYYQ&t=633s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Die Aktie drehte nach Börsenöffnung nach oben. Die Kongressanhörung von Jensen Huang brachte laut Egmond wenig neue Erkenntnisse und wirkte peinlich; den 10-Q-Bericht hält er für kritisch. Er erwarte…",
+     "einordnung": "Die genannten Kursziele sind eine sehr aggressive Bärenposition und stehen einer weiterhin enormen Marktstellung Nvidias gegenüber. Entscheidend ist, ob Gewinnwachstum und Investitionsausgaben der Ku…",
+     "figures": "Börsenwert von 3,2 Billionen Dollar"
+    },
+    {
+     "date": "2026-12-08",
+     "video_id": "Zb7jqH9Yk4g",
+     "url": "https://www.youtube.com/watch?v=Zb7jqH9Yk4g&t=2337s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Nvidia ist deutlich gefallen, während Analysten ihre Kursziele teilweise senken. Der anstehende Quartalsbericht gilt als entscheidend; fundamental erscheint die Aktie laut Host trotz des Kursrückgang…",
+     "einordnung": "Die niedrige Gewinnbewertung steht und fällt mit der Nachhaltigkeit des außergewöhnlichen Wachstums. Vor den Zahlen ist die Zurückhaltung nachvollziehbar, weil selbst kleine Hinweise auf eine Normali…",
+     "figures": "Kursrückgang von 240 auf 130 $; Konsenskursziel 236 $ und damit 80,8 % Potenzial; KGV unter 10; UBS-Kursziel 170 $; erwartetes Umsatzwachstum 70–80 %; erwartetes Gewinnwachstum in ähnlicher Größenord…"
+    },
+    {
+     "date": "2026-12-07",
+     "video_id": "VYnzO0lqTRY",
+     "url": "https://www.youtube.com/watch?v=VYnzO0lqTRY&t=255s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Nvidia steht wegen der angekündigten Neuprüfung von Lieferverträgen für Taiwan unter US-Recht unter Druck. Operativ läuft das Geschäft laut Host weiterhin gut, doch die Aktie leidet unter den aktuell…",
+     "einordnung": "Bei Nvidia prallen derzeit starke operative Perspektiven und eine hohe politische sowie bewertungsbedingte Fallhöhe aufeinander. Gerade bei einem dominierenden KI-Wert reicht eine neue Unsicherheit,…"
+    },
+    {
+     "date": "2026-12-07",
+     "video_id": "4Yarsja2A_8",
+     "url": "https://www.youtube.com/watch?v=4Yarsja2A_8&t=2502s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Nvidia verlor am Freitag 7,8% und vorbörslich weitere 6%. Der 10-Q-Bericht verzögert sich wegen interner Kontrollschwächen; zugleich wachsen die Kundenforderungen deutlich schneller als der Umsatz.",
+     "einordnung": "Die Kombination aus verzögertem Bericht und schneller wachsenden Forderungen beschädigt kurzfristig das Vertrauen, selbst wenn die Nachfrageprognose angehoben wurde. Die niedrige KGV-Angabe wirkt nur…",
+     "figures": "Aktie 131 Dollar; -7,8% am Freitag und weitere -6% vorbörslich; Quartalsumsatz 115,8 Mrd. Dollar; Kundenforderungen 81 Mrd. Dollar; Umsatzwachstum +103%; Forderungswachstum +142%; Zahlungsfrist 60 Ta…"
+    },
+    {
+     "date": "2026-12-03",
+     "video_id": "Aq8LqlCeCq0",
+     "url": "https://www.youtube.com/watch?v=Aq8LqlCeCq0&t=527s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Die Nvidia-Aktie blieb schwächer. Aus der Anhörung ergaben sich laut Host keine aufhellenden Details; insbesondere die mangelnde Transparenz belastet.",
+     "einordnung": "Bei Nvidia ist die operative Fantasie weiterhin groß, doch politische und regulatorische Unsicherheit verhindern derzeit eine unbelastete Neubewertung. Nach einer starken Aufwärtsbewegung reicht bere…"
+    },
+    {
+     "date": "2026-12-03",
+     "video_id": "CKjlBdwo0dg",
+     "url": "https://www.youtube.com/watch?v=CKjlBdwo0dg&t=2599s",
+     "channel": "onvista",
+     "kategorie": "news",
+     "note": "Nvidia steht wegen einer möglichen Chip-Schmuggel-Affäre im Fokus. Das US-Justizministerium bestätigt laut Host lediglich den Zeugenstatus und keine eigenen Ermittlungen gegen Nvidia; Jensen Huang so…",
+     "einordnung": "Das operative KI-Narrativ bleibt intakt, doch politische und regulatorische Unsicherheit kann die Bewertungsprämie vorübergehend drücken. Gerade bei einem Marktführer reicht mangelnde Transparenz, um…"
+    },
+    {
+     "date": "2026-12-02",
+     "video_id": "cksIp4DzcOw",
+     "url": "https://www.youtube.com/watch?v=cksIp4DzcOw&t=213s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Nvidia-Chef Jensen Huang sagte vor dem US-Kongress aus und räumte Fehler ein, bestritt jedoch illegale Chip-Exporte nach China. Zudem erwägt Donald Trump laut Host einen Staatseinstieg bei Nvidia. Di…",
+     "einordnung": "Die Erholung wirkt angesichts des politischen Gegenwinds zunächst wie eine technische Reaktion, nicht wie eine Lösung der zentralen Risiken. Exportkontrollen, mögliche Ermittlungen und staatliche Ein…",
+     "figures": "+2,7%"
+    }
+   ]
+  },
+  "TTWO": {
+   "name": "Take-Two Interactive",
+   "auftritte": [
+    {
+     "date": "2026-12-11",
+     "video_id": "eI6Y3HYWTms",
+     "url": "https://www.youtube.com/watch?v=eI6Y3HYWTms&t=291s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "GTA VI gewann acht Game Awards und erzielte am ersten Tag 3,79 Milliarden Dollar. Dennoch verlor die Aktie gestern 6,1 Prozent, nachdem eine Verkaufsempfehlung veröffentlicht worden war; vorbörslich…",
+     "einordnung": "Bei Take-Two prallen herausragende Produktfantasie und hohe Erwartungen aufeinander. Selbst starke Nachrichten reichen dann nicht zwingend für steigende Kurse, wenn der Markt bereits einen Großteil d…",
+     "figures": "3,79 Milliarden Dollar am ersten Tag, Net Bookings 8 bis 8,2 Milliarden Dollar im Geschäftsjahr 2027, 3,35 bis 3,5 Milliarden Dollar im dritten Quartal, -6,1 Prozent gestern, -0,5 Prozent vorbörslich"
+    },
+    {
+     "date": "2026-11-24",
+     "video_id": "i6hLFUQiit4",
+     "url": "https://www.youtube.com/watch?v=i6hLFUQiit4",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "sonstiges",
+     "note": "Take-Two wird in der Videobeschreibung genannt, im vorliegenden Auszug jedoch nicht näher besprochen.",
+     "einordnung": "Mangels konkreter Host-Aussage lässt sich aus dieser Sendung keine belastbare Einschätzung zu Take-Two ableiten."
+    },
+    {
+     "date": "2026-11-23",
+     "video_id": "UXteJI11ejI",
+     "url": "https://www.youtube.com/watch?v=UXteJI11ejI&t=318s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Der Start von GTA 6 erreichte laut Host am ersten Tag einen Umsatz von 3,79 Milliarden Dollar bei 32,5 Millionen Vorbestellungen. Trotz dieser Rekordzahlen legte die Aktie am Freitag nur 0,65 Prozent…",
+     "einordnung": "Die operative Resonanz auf GTA 6 ist außergewöhnlich, doch ein Teil der Erfolgserwartungen dürfte bereits im Aktienkurs enthalten sein. Entscheidend wird nun, ob die hohen Anfangserlöse in nachhaltig…",
+     "figures": "3,79 Milliarden Dollar Umsatz am ersten Tag, 32,5 Millionen Vorbestellungen, etwa 1 Milliarde Dollar Entwicklungskosten, +0,65 Prozent am Freitag"
+    },
+    {
+     "date": "2026-11-20",
+     "video_id": "82zo7ubwkik",
+     "url": "https://www.youtube.com/watch?v=82zo7ubwkik&t=636s",
+     "channel": "BerneckerTV",
+     "kategorie": "fundamental",
+     "note": "Take-Two Interactive steht nach 13 Jahren Wartezeit vor dem GTA-6-Effekt. Der Host erwartet Rekordverkäufe und bezeichnet die Aktie trotz des bereits gestiegenen Kurses als Kaufkandidaten.",
+     "einordnung": "Die GTA-Marke liefert einen außergewöhnlich starken Katalysator und macht die Ergebnisplanung greifbarer als bei vielen anderen Spieleentwicklern. Gleichzeitig ist ein Teil der Euphorie bereits im Ku…",
+     "figures": "Metacritic 99 von 100, 17 Mio. Vorbestellungen für 1,65 Mrd. USD, Nettobuchungen 8,0 bis 8,2 Mrd. USD, KGV 2027 etwa 31, KGV 2028 etwa 22, Aktie bei 217 USD, plus 14 Prozent seit Ende Oktober, Analys…"
+    },
+    {
+     "date": "2026-11-19",
+     "video_id": "vLRU8QPz_IA",
+     "url": "https://www.youtube.com/watch?v=vLRU8QPz_IA&t=1063s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Die bevorstehende Veröffentlichung von GTA 6 sorgt für Rückenwind. Erste Kritiken liegen laut Host bei 99 von 100 Punkten, die Aktie schloss 6,22 Prozent höher.",
+     "einordnung": "GTA 6 ist für Take-Two ein außergewöhnlich wichtiger Einzelproduktzyklus und kann Umsatz, wiederkehrende In-Game-Erlöse und die Wahrnehmung des Konzerns zugleich treiben. Bei einem derart teuren und…",
+     "figures": "Kurs +6,22 Prozent; Metacritic 99 von 100 Punkten; geschätzte Entwicklungskosten 1 bis 2 Milliarden Dollar."
+    },
+    {
+     "date": "2026-11-18",
+     "video_id": "AdEidUND0pE",
+     "url": "https://www.youtube.com/watch?v=AdEidUND0pE&t=1052s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Bei Take-Two Interactive richtet sich der Fokus auf die Veröffentlichung von GTA 6. Die Quartalszahlen fielen gemischt aus: Der Umsatz lag unter den Erwartungen, der Gewinn jedoch über dem Konsens; z…",
+     "einordnung": "Bei Take-Two überlagert der erwartete GTA-6-Release die kurzfristige Quartalsbetrachtung. Das schafft erhebliches Kurspotenzial bei erfolgreicher Veröffentlichung, erhöht aber ebenso das Enttäuschung…",
+     "figures": "Umsatz unter den Erwartungen; Gewinn über dem Konsens"
+    },
+    {
+     "date": "2026-11-17",
+     "video_id": "WXKbkkrDRr0",
+     "url": "https://www.youtube.com/watch?v=WXKbkkrDRr0&t=293s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Vor dem für Donnerstag erwarteten GTA-6-Release fiel die Aktie um 6,3 Prozent. Trotz des langfristig erwarteten Hypes warnt der Host vor technischen Problemen und einem möglichen Sell-the-News-Effekt.",
+     "einordnung": "Bei einem derart stark erwarteten Spieletitel wird nicht nur die Veröffentlichung, sondern bereits ein großer Teil des Erfolgs vorweggenommen. Die negative Reaktion trotz des Hypes zeigt, wie empfind…",
+     "figures": "Aktie am Vortag: -6,3 Prozent; GTA-6-Release: Donnerstag"
+    },
+    {
+     "date": "2026-11-11",
+     "video_id": "NQmfOCOovUA",
+     "url": "https://www.youtube.com/watch?v=NQmfOCOovUA&t=895s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "fundamental",
+     "note": "Die Quartalszahlen fielen gemischt aus: Der Umsatz lag unter den Erwartungen, der Gewinn je Aktie darüber. Ein angehobener Ausblick für das Geschäftsjahr 2027 und die Perspektive auf GTA 6 gaben der…",
+     "einordnung": "Der Markt blickt bei Take-Two über die schwächeren laufenden Kennzahlen hinweg und bewertet die künftige Produktpipeline höher. Das ist nachvollziehbar, erhöht aber zugleich die Fallhöhe, falls GTA 6…",
+     "figures": "Umsatz 1,5 Mrd. USD statt erwarteter 1,58 Mrd. USD; Net Bookings -18 Prozent auf 1,6 Mrd. USD; EPS 0,99 USD; Ausblick Geschäftsjahr 2027: 8 bis 8,2 Mrd. USD; Aktie laut Marktdaten +8,3 Prozent"
+    },
+    {
+     "date": "2026-11-10",
+     "video_id": "pFfOJoCEKSc",
+     "url": "https://www.youtube.com/watch?v=pFfOJoCEKSc&t=306s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "fundamental",
+     "note": "Take-Two meldete einen Umsatz von 1,5 Milliarden Dollar und Net Bookings von 1,6 Milliarden Dollar, die 18 Prozent unter dem Vorjahreswert lagen. Das bereinigte Ergebnis je Aktie von 0,99 Dollar über…",
+     "einordnung": "Das Zahlenbild ist zweigeteilt: Die operative Gewinnüberraschung und die angehobene Prognose sprechen für Zuversicht, während der Rückgang der Net Bookings die kurzfristige Nachfragequalität infrage…",
+     "figures": "Umsatz 1,5 Mrd. Dollar, Net Bookings 1,6 Mrd. Dollar, -18 Prozent zum Vorjahr, wiederkehrende Ausgaben -9 Prozent, bereinigtes EPS 0,99 Dollar, EPS-Erwartung 0,55 Dollar, Net-Bookings-Prognose 8,0 bi…"
+    },
+    {
+     "date": "2026-10-14",
+     "video_id": "8tKeAjCb13E",
+     "url": "https://www.youtube.com/watch?v=8tKeAjCb13E&t=1822s",
+     "channel": "onvista",
+     "kategorie": "chartanalyse",
+     "note": "Take-Two wartet auf den geplanten GTA-6-Impuls, während die Aktie in einer Seitwärtsphase fällt. Wells Fargo rechnet mit 50 Mio. Einheiten zu 90 USD; der Host nennt den Bereich um 188 bis 194 USD als…",
+     "einordnung": "Die Aktie lebt stark von einem einzelnen Produktzyklus, weshalb Erwartungen bereits weit vor dem Veröffentlichungstermin im Kurs stecken können. Das macht die technische Seitwärtsphase besonders rele…",
+     "figures": "50 Mio. Einheiten, 90 USD, 33 Mio. Einheiten, 80 USD, 188 USD, 194 USD, 184 USD, 300 USD Kursziel, 5. November"
+    },
+    {
+     "date": "2026-09-04",
+     "video_id": "u0-oaApCPpE",
+     "url": "https://www.youtube.com/watch?v=u0-oaApCPpE&t=0s",
+     "channel": "BerneckerTV",
+     "kategorie": "fundamental",
+     "note": "Der Host erwartet den Release von GTA 6 am 19. November und hält einen kumulierten Umsatz von 35 bis 50 Milliarden US-Dollar für möglich. Nach der Korrektur sei die Aktie günstiger bewertet; Analyste…",
+     "einordnung": "Meine Einordnung: Die Aktie bietet erhebliches operatives Potenzial, aber ein großer Teil der Zukunftsfantasie dürfte bereits im Kurs stecken. Entscheidend ist daher weniger der bloße Erfolg des Spie…",
+     "figures": "GTA 6 soll am 19. November erscheinen; GTA 5 verkaufte sich 230 Millionen Mal; für GTA 6 werden Preise von 80 beziehungsweise 100 US-Dollar genannt; Analystenziele: 300 US-Dollar bei Wedbush und 280…"
+    }
+   ]
+  },
+  "COST": {
+   "name": "Costco",
+   "auftritte": [
+    {
+     "date": "2026-12-11",
+     "video_id": "eI6Y3HYWTms",
+     "url": "https://www.youtube.com/watch?v=eI6Y3HYWTms&t=425s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Panikkäufe trieben den Quartalsumsatz um 12,7 Prozent auf 74,36 Milliarden Dollar. Die Aktie fiel gestern dennoch 1,4 Prozent, lag vorbörslich aber 0,4 Prozent im Plus.",
+     "einordnung": "Costco zeigt operative Stärke und profitiert von seinem defensiven Geschäftsmodell, doch ein starker Quartalsbericht schützt in einem nervösen Markt nicht automatisch vor Kursverlusten. Die vorbörsli…",
+     "figures": "+12,7 Prozent Umsatz auf 74,36 Milliarden Dollar, +11 Prozent vergleichbarer Umsatz, -1,4 Prozent gestern, +0,4 Prozent vorbörslich"
+    },
+    {
+     "date": "2026-11-24",
+     "video_id": "i6hLFUQiit4",
+     "url": "https://www.youtube.com/watch?v=i6hLFUQiit4&t=1941s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Costco wird als defensive Aktie genannt, in die Investoren aus Chip- und KI-Werten flüchten. Egmond empfiehlt den Titel als Gegengewicht zum Gesamtmarkt.",
+     "einordnung": "Costco passt grundsätzlich in ein Umfeld, in dem Anleger Zyklik und hohe Wachstumsbewertungen reduzieren. Die Defensive schützt allerdings nicht vor einer zu hohen Bewertung; auch Qualitätsaktien kön…"
+    },
+    {
+     "date": "2026-09-25",
+     "video_id": "97EQOzIFgsg",
+     "url": "https://www.youtube.com/watch?v=97EQOzIFgsg&t=422s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "chartanalyse",
+     "note": "Costco steigert im vierten Quartal den Umsatz deutlich, verfehlt damit aber die Erwartungen. Das Ergebnis je Aktie liegt hingegen 15 Prozent über den Erwartungen, während die vergleichbaren Umsätze b…",
+     "einordnung": "Operativ bleibt Costco robust, doch bei einem Qualitäts- und Konsumtitel zählt auch die Bewertung der Erwartungen. Der charttechnische Schaden verschärft die kurzfristige Vorsicht, obwohl die Nachfra…",
+     "figures": "Umsatz plus 11,2 Prozent auf 93,9 Milliarden Dollar, EPS 15 Prozent über den Erwartungen"
+    },
+    {
+     "date": "2026-07-20",
+     "video_id": "hcmndcPAbxk",
+     "url": "https://www.youtube.com/watch?v=hcmndcPAbxk&t=2110s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Costco testet eigenständige Tankstellen ohne angeschlossenes Warenhaus. Der Host hält die Aktie mit einem KGV von 43 für zu teuer und rät von einem Kauf ab; zudem bewegt sie sich seit Anfang 2025 sei…",
+     "einordnung": "Costco bleibt ein starkes Geschäftsmodell, doch die Qualität ist im Kurs bereits mitbezahlt. Bei einer hohen Bewertung wird aus einer normalen Wachstumsverlangsamung schnell ein Kursproblem.",
+     "figures": "KGV 43; Seitwärtsbewegung seit Anfang 2025"
+    }
+   ]
+  },
+  "NBIS": {
+   "name": "Nebius",
+   "auftritte": [
+    {
+     "date": "2026-12-11",
+     "video_id": "eI6Y3HYWTms",
+     "url": "https://www.youtube.com/watch?v=eI6Y3HYWTms&t=560s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Der Baustopp eines Rechenzentrums von EnScale, das für Anthropic vorgesehen ist, wird mit Finanzierungsproblemen in Verbindung gebracht. Nebius verlor gestern fast 10 Prozent und lag vorbörslich weit…",
+     "einordnung": "Nebius steht exemplarisch für das Finanzierungsrisiko hinter dem KI-Infrastrukturboom. Wenn der Ausbau von Rechenzentren an Kapital oder Finanzierungspartnern hängt, können Verzögerungen die Wachstum…",
+     "figures": "-10 Prozent gestern, -2,5 Prozent vorbörslich"
+    },
+    {
+     "date": "2026-12-02",
+     "video_id": "Eq4ctbBkXKs",
+     "url": "https://www.youtube.com/watch?v=Eq4ctbBkXKs&t=1641s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Nebius investiert massiv in den Ausbau der Infrastruktur, während die Aktie stark gefallen ist. Der Host hält die Bewertung beim Vierfachen des Umsatzes für interessant und bleibt langfristig optimis…",
+     "einordnung": "Die niedrige Umsatzbewertung allein macht das Unternehmen noch nicht günstig, weil die geplanten Investitionen zunächst hohe Mittel binden. Der entscheidende Prüfstein ist, ob aus der Kapazität tatsä…",
+     "figures": "CAPEX 40 Mrd. $ bis 45 Mrd. $, Enterprise Value zu Umsatz 4x, Liquidität 7,5 Mrd. $, Kursrückgang von 300 $ auf 75 $"
+    },
+    {
+     "date": "2026-11-26",
+     "video_id": "K9UDgUwObLo",
+     "url": "https://www.youtube.com/watch?v=K9UDgUwObLo&t=3643s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "In den Zuschauerfragen geht es um den starken Kursrückgang von Nebius. Der Host hält die Aktie bei 85 USD und einer Marktkapitalisierung von 21 Mrd. € für unterbewertet und verweist auf erwartete Ums…",
+     "einordnung": "Die Bewertung hängt fast vollständig davon ab, ob Nebius seine hohen Umsatzerwartungen tatsächlich realisieren kann. Bei einem stark gefallenen Wachstumswert ist die niedrige Kursbasis allein kein au…",
+     "figures": "85 USD; Marktkapitalisierung 21 Mrd. €; erwarteter Umsatz 2027: 12 bis 13 Mrd. USD"
+    },
+    {
+     "date": "2026-11-24",
+     "video_id": "N-mFHx4Dszg",
+     "url": "https://www.youtube.com/watch?v=N-mFHx4Dszg&t=3766s",
+     "channel": "onvista",
+     "kategorie": "chartanalyse",
+     "note": "Nebius kämpft um den EMA 200 Woche. Oberhalb von 110 Dollar sieht der Host ein Signal für eine mögliche Rally; Analystenziele liegen deutlich höher.",
+     "einordnung": "Die große Spanne zwischen Kursbereich und Analystenzielen zeigt die hohe spekulative Erwartung. Ohne bestätigte Trendwende ist das Chance-Risiko-Verhältnis stark von Momentum und Nachrichten abhängig.",
+     "figures": "Kursbereich 81 bis 110 Dollar; Analystenziele 200 bis 230 Dollar; A. Davidson neutral bei 125 Dollar"
+    },
+    {
+     "date": "2026-11-19",
+     "video_id": "_3CAFJZaJGo",
+     "url": "https://www.youtube.com/watch?v=_3CAFJZaJGo&t=1756s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Nebius wächst stark, benötigt für den Ausbau der KI-Infrastruktur aber enorme Investitionen und weist einen negativen freien Cashflow auf. Der Host stuft die Aktie deshalb als hochriskant ein.",
+     "einordnung": "Nebius ist ein Hebel auf den KI-Infrastrukturboom, aber zugleich ein Finanzierungsfall. Hohe Auftragsbestände sind nur dann wertvoll, wenn sie mit vertretbarem Kapitaleinsatz und positivem Cashflow a…",
+     "figures": "Umsatzwachstum 571%, Investitionen 7,3 Mrd. $, Plan 27 Mrd. $ für 2026 und 40 bis 45 Mrd. $ für 2027, EBIT 466 Mio. $, Verlust 38 Mio. $, Cashflow 273 Mio. $, freier Cashflow 7,6 Mrd. $, Vorauszahlun…"
+    },
+    {
+     "date": "2026-11-13",
+     "video_id": "TAyK_gCkRXw",
+     "url": "https://www.youtube.com/watch?v=TAyK_gCkRXw&t=252s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Nebius verlor nach schwachen Zahlen und einem enttäuschenden Ausblick zwischenzeitlich mehr als 20 Prozent und schloss 17 Prozent tiefer.",
+     "einordnung": "Nebius steht exemplarisch für die hohe Nervosität bei kapitalintensiven KI-Infrastrukturwerten. Laut Marktdaten zählt die Aktie mit 16,8 Prozent Minus erneut zu den größten Verlierern.",
+     "figures": "-17 Prozent zum Schlusskurs, zwischenzeitlich mehr als -20 Prozent"
+    },
+    {
+     "date": "2026-11-13",
+     "video_id": "6CcX_0yMONM",
+     "url": "https://www.youtube.com/watch?v=6CcX_0yMONM&t=3103s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Nebius meldet ein Rekordwachstum von 571%, doch die Aktie fällt deutlich, weil der Ausbau der KI-Infrastruktur mehr Investitionen erfordert als bisher erwartet und Umsätze verschoben werden müssen.",
+     "einordnung": "Der Kursrutsch ist ein Lehrstück dafür, dass bei KI-Infrastruktur die Finanzierung des Wachstums wichtiger werden kann als die aktuelle Gewinnrate. Die Chancen bleiben groß, doch der erhöhte Kapitalb…",
+     "figures": "Kurs -17%, Gewinnwachstum +571%, Non-GAAP-Gewinn 29 Cent je Aktie, Verlust 13 Cent je Aktie gegenüber erwarteten 14 Cent, Kurs von 150 $ auf unter 120 $, Investitionen 27 Mrd. $ nach zuvor 20 bis 25…"
+    },
+    {
+     "date": "2026-11-12",
+     "video_id": "ial69rmYKs8",
+     "url": "https://www.youtube.com/watch?v=ial69rmYKs8&t=282s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Nebius legte um mehr als 15 Prozent zu. Das Unternehmen erwartet einen Umsatz von 907,2 Millionen US-Dollar nach 582,3 Millionen US-Dollar im zweiten Quartal; die Analystenmehrheit ist positiv.",
+     "einordnung": "Die Analystenstimmen und das starke Jahresplus spiegeln hohe Erwartungen an Nebius als KI-Infrastrukturwert wider. Das macht die Aktie chancenreich, aber auch anfällig für Gewinnmitnahmen, falls das…",
+     "figures": "Nebius mehr als +15%, erwarteter Umsatz 907,2 Mio. USD, Q2 582,3 Mio. USD, 9 Kaufen, 3 Halten, 1 Verkaufen, mittleres Kursziel 296,73 Cent, +74% auf Jahressicht; aktuell laut Marktdaten +15,4%"
+    },
+    {
+     "date": "2026-11-06",
+     "video_id": "0koj6--8Ias",
+     "url": "https://www.youtube.com/watch?v=0koj6--8Ias",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "fundamental",
+     "note": "Nebius wurde als weiterer Neocloud-Anbieter genannt, der bereits unter Druck stand und durch steigende Zinsen und Finanzierungskosten zusätzlich belastet wird.",
+     "einordnung": "Nebius gehört damit zu jener besonders zinssensiblen Gruppe, bei der Wachstum zunächst mit erheblichem Kapitalaufwand erkauft wird. In einem Risikoabbau werden solche Geschäftsmodelle gewöhnlich stär…"
+    },
+    {
+     "date": "2026-10-13",
+     "video_id": "hpNlbenh6Gw",
+     "url": "https://www.youtube.com/watch?v=hpNlbenh6Gw&t=2675s",
+     "channel": "onvista",
+     "kategorie": "chartanalyse",
+     "note": "Nebius geriet wegen Sorgen über die Bewertung von KI-Unternehmen und die finanzielle Tragfähigkeit der Rechenzentrumsausgaben unter Druck. Der Host verweist außerdem auf einen Umsatzdämpfer bei OpenA…",
+     "einordnung": "Nebius ist besonders empfindlich gegenüber steigenden Kapitalkosten, weil der Ausbau von KI-Rechenzentren hohe Vorleistungen verlangt. Die breite Staffelung der Abwärtsziele unterstreicht, dass der H…",
+     "figures": "Unterstützung 225 USD; mögliche Ziele 193, 183, 164, 155 und 140 USD"
+    },
+    {
+     "date": "2026-10-06",
+     "video_id": "GtrRTN1P-RM",
+     "url": "https://www.youtube.com/watch?v=GtrRTN1P-RM&t=1313s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "chartanalyse",
+     "note": "Nebius führt laut Host die Gewinnerliste der genannten Chip- und KI-Werte mit einem Plus von 8,7 Prozent an.",
+     "einordnung": "Die Bewegung zeigt die hohe Risikobereitschaft in KI-Nebenwerten. Solche Titel reagieren meist stärker auf Liquidität und Sentiment als auf kurzfristig belastbare Gewinnkennzahlen.",
+     "figures": "+8,7 Prozent"
+    },
+    {
+     "date": "2026-10-06",
+     "video_id": "_8Jge1nuuHs",
+     "url": "https://www.youtube.com/watch?v=_8Jge1nuuHs&t=3590s",
+     "channel": "onvista",
+     "kategorie": "chartanalyse",
+     "note": "Der Host relativiert den Verkauf von 17% der Aktien durch den CEO und sieht bei Nebius langfristig Potenzial bis 450 US-Dollar. Über 250 US-Dollar würde er das Chartbild wieder als bullisch einschätz…",
+     "einordnung": "Insiderverkäufe sind nicht automatisch ein fundamentales Warnsignal, können aber das Sentiment belasten. Die Marke von 250 US-Dollar ist daher als Bestätigungsschwelle wichtiger als das weit entfernt…",
+     "figures": "CEO-Verkauf von 17%; Kursziel bis 450 US-Dollar; bullische Schwelle 250 US-Dollar"
+    }
+   ]
+  },
+  "MBG.DE": {
+   "name": "Mercedes-Benz",
+   "auftritte": [
+    {
+     "date": "2026-12-11",
+     "video_id": "eI6Y3HYWTms",
+     "url": "https://www.youtube.com/watch?v=eI6Y3HYWTms&t=667s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Mercedes-Benz und die IG Metall einigten sich auf eine Erhöhung der Arbeitszeit von 35 auf 37,5 Stunden bei gleichem Lohn. Werksschließungen sollen vermieden werden, zugleich sind Investitionen von 7…",
+     "einordnung": "Die Vereinbarung verbessert die Flexibilität der deutschen Standorte, beseitigt aber nicht die strukturellen Kosten- und Wettbewerbsprobleme der europäischen Autoindustrie. Positiv ist die Planungssi…",
+     "figures": "35 auf 37,5 Stunden, 7 Milliarden Euro Investitionen, -1,9 Prozent gestern"
+    },
+    {
+     "date": "2026-12-10",
+     "video_id": "2bTesKfn4wk",
+     "url": "https://www.youtube.com/watch?v=2bTesKfn4wk&t=628s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Mercedes-Benz leidet unter einer schwachen Nachfrage aus China und Unsicherheiten rund um die Elektromobilität. Der Kurs liegt laut Host auf dem Niveau von vor fünf bis sechs Jahren.",
+     "einordnung": "Die Aktie verbindet zwei Belastungen: die zyklische Abhängigkeit vom chinesischen Automarkt und die hohen Investitionsanforderungen des elektrischen Umbaus. Ein historisch gedrücktes Kursniveau allei…"
+    },
+    {
+     "date": "2026-12-08",
+     "video_id": "FVEnuDEOYYQ",
+     "url": "https://www.youtube.com/watch?v=FVEnuDEOYYQ&t=1209s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Mercedes-Benz einigte sich mit der Gewerkschaft auf ein Zukunftspaket für die deutschen Standorte. Egmond hält die Kostensenkung für viel zu gering und erwartet, dass die Aktie weiter fällt.",
+     "einordnung": "Das Paket verbindet hohe Investitionen mit vergleichsweise begrenzten Einsparungen, sodass der Markt an der Geschwindigkeit der Sanierung zweifeln kann. Gleichzeitig ist die Aktie stark von China, de…",
+     "figures": "Investitionen von über 7 Milliarden Euro, maximale Kostensenkung von 8,6 Prozent"
+    },
+    {
+     "date": "2026-12-07",
+     "video_id": "VYnzO0lqTRY",
+     "url": "https://www.youtube.com/watch?v=VYnzO0lqTRY&t=446s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Mercedes-Benz hat mit Gesamtmetall einen Tarifabschluss erzielt. Vereinbart wurden Investitionen von 7 Milliarden Euro, Jobgarantien bis 2031 und eine längere Arbeitszeit; für den Aktienkurs ist das…",
+     "einordnung": "Der Abschluss schafft zwar mehr Planungssicherheit, verändert aber nicht automatisch die zentralen Herausforderungen des Automobilgeschäfts. Für die Aktie bleiben Absatz, Margen und die Wettbewerbsfä…",
+     "figures": "7 Milliarden Euro Investitionen; Jobgarantien bis 2031"
+    },
+    {
+     "date": "2026-12-01",
+     "video_id": "zHc_uQVz8X4",
+     "url": "https://www.youtube.com/watch?v=zHc_uQVz8X4",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "sonstiges",
+     "note": "Mercedes-Benz wird in der Videobeschreibung als besprochener Wert genannt, im Rohmaterial jedoch nicht näher analysiert.",
+     "einordnung": "Als zyklischer Automobilwert wäre Mercedes-Benz besonders von Konsum, China-Nachfrage und Finanzierungskosten abhängig. Eine belastbare Einordnung ist auf Basis des vorliegenden Materials nicht mögli…"
+    },
+    {
+     "date": "2026-11-17",
+     "video_id": "CnEStLtZP4I",
+     "url": "https://www.youtube.com/watch?v=CnEStLtZP4I&t=1042s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Mercedes-Benz legt laut Host alle Investitionen in Deutschland auf Eis. Er wertet dies als Zeichen für den Niedergang der deutschen Wirtschaft und bleibt bei seiner Verkaufsempfehlung für die Aktie.",
+     "einordnung": "Die Aussage verweist auf strukturelle Standortprobleme, sollte aber nicht automatisch mit der globalen Ertragskraft des Konzerns gleichgesetzt werden. Für die Aktie bleibt entscheidend, ob Kostensenk…"
+    },
+    {
+     "date": "2026-10-27",
+     "video_id": "xtu2UzowK7c",
+     "url": "https://www.youtube.com/watch?v=xtu2UzowK7c&t=1613s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Mercedes-Benz senkt laut Host die Prognose für die Umsatzrendite auf 2 bis 3 % nach zuvor 3 bis 5 %. Die Aktie könne auf 20 Euro fallen und befinde sich klar auf Talfahrt.",
+     "einordnung": "Die Prognosesenkung trifft einen zyklischen Wert an einer empfindlichen Stelle: sinkende Margen und hohe China- sowie Transformationsrisiken lassen eine niedrige Gewinnbasis schnell weiter schrumpfen…",
+     "figures": "Neue Umsatzrendite: 2 bis 3 %; vorher: 3 bis 5 %; Aktienkurs laut Host: etwa 40 Euro"
+    },
+    {
+     "date": "2026-10-13",
+     "video_id": "DpbDS3UHiOE",
+     "url": "https://www.youtube.com/watch?v=DpbDS3UHiOE&t=524s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Mercedes meldet schwache Absatzdaten für das dritte Quartal. Besonders deutlich fällt das Geschäft in China und bei hochpreisigen Fahrzeugen zurück.",
+     "einordnung": "Meine Einschätzung: Der Rückgang im chinesischen Markt trifft Mercedes an einer besonders profitablen Stelle der Modellpalette. Das spricht eher für ein strukturelles Wettbewerbs- und Nachfrageproble…",
+     "figures": "Q3-Absatz Pkw und Vans: 491.700; Autosparte: 407.200, minus 8%; China: 86.800, minus 31%; hochpreisige Fahrzeuge: minus 21%"
+    },
+    {
+     "date": "2026-10-12",
+     "video_id": "ndIevt5yveg",
+     "url": "https://www.youtube.com/watch?v=ndIevt5yveg&t=982s",
+     "channel": "onvista",
+     "kategorie": "chartanalyse",
+     "note": "Mehrere Analysten senken ihre Kursziele für Mercedes-Benz: HSBC bleibt mit 61 Euro bei Kaufen, UBS stuft die Aktie mit 45 Euro auf Neutral und Exane mit 38,60 Euro auf Underperform ein. Der Host sieh…",
+     "einordnung": "Das niedrige KGV allein ist kein ausreichender Boden, wenn die Gewinnschätzungen wegen der konjunkturellen und regionalen Auto-Risiken weiter sinken. Die große Spanne der Kursziele zeigt, wie stark d…",
+     "figures": "HSBC 63 auf 61 Euro; UBS 50 auf 45 Euro; Exane 46 auf 38,60 Euro; KGV 6,5; letztes Hoch 78 Euro im Februar 2022"
+    },
+    {
+     "date": "2026-09-30",
+     "video_id": "Bg0A3ucDL6M",
+     "url": "https://www.youtube.com/watch?v=Bg0A3ucDL6M&t=371s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Mercedes-Benz gehört laut Host zu den zyklischen Aktien, bei denen der Verkaufsdruck zunimmt.",
+     "einordnung": "Der Premiumcharakter kann Margen stabilisieren, beseitigt aber nicht die Abhängigkeit von globaler Nachfrage und Finanzierungskosten. In einer Risikoaversion werden auch Qualitätszykliker zunächst ve…"
+    },
+    {
+     "date": "2026-09-24",
+     "video_id": "2cMV_yHIT84",
+     "url": "https://www.youtube.com/watch?v=2cMV_yHIT84&t=299s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Mercedes-Benz konnte im August im europäischen Automarkt um 7 Prozent zulegen und überraschte damit positiv, nachdem der Juli nur leicht im Plus lag.",
+     "einordnung": "Der August ist ein gutes Signal, aber noch kein Beweis für eine nachhaltige Trendwende. Gegenüber BYD muss Mercedes zeigen, dass die positive Entwicklung nicht nur von einem einzelnen starken Monat g…",
+     "figures": "Mercedes-Benz im Juli leicht im Plus, im August +7 Prozent; EU-Automarkt Januar bis August +5,3 Prozent, August +4,5 Prozent."
+    },
+    {
+     "date": "2026-09-22",
+     "video_id": "pEX7lfvtQ7I",
+     "url": "https://www.youtube.com/watch?v=pEX7lfvtQ7I&t=1682s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Der Produktionsvorstand erhöht den Druck auf die deutschen Standorte und droht bei ausbleibenden Kostensenkungen mit Werksschließungen. Die Aktie ist charttechnisch stark angeschlagen; die Dividende…",
+     "einordnung": "Ein niedriges KGV und eine hohe Dividendenrendite sind bei einem strukturell unter Druck stehenden Autobauer kein verlässliches Sicherheitsnetz. Der Markt diskontiert offenbar nicht nur die aktuelle…",
+     "figures": "Aktie von 60 auf 43 Euro gefallen; KGV 7,2 und damit über dem Fünfjahresdurchschnitt; Dividendenrendite 7 Prozent; mögliches Abwärtsziel bei 40 bis 39 Euro"
+    }
+   ]
+  },
+  "DHL.DE": {
+   "name": "DHL Group",
+   "auftritte": [
+    {
+     "date": "2026-12-11",
+     "video_id": "eI6Y3HYWTms",
+     "url": "https://www.youtube.com/watch?v=eI6Y3HYWTms&t=759s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Bei DHL Group kam es zu einem unbefugten Zugriff auf Kundendaten, der als unkritisch eingestuft wurde. Die Aktie befindet sich laut Host in einem Aufwärtstrend, gab gestern jedoch 2 Prozent nach.",
+     "einordnung": "Der Vorfall belastet kurzfristig das Vertrauen, scheint nach der vorliegenden Einschätzung aber keine unmittelbare operative Krise auszulösen. In einem schwachen Gesamtmarkt kann selbst eine begrenzt…",
+     "figures": "-2 Prozent gestern"
+    },
+    {
+     "date": "2026-11-09",
+     "video_id": "mrV7Oatlozw",
+     "url": "https://www.youtube.com/watch?v=mrV7Oatlozw&t=497s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "DHL Group meldete robuste Zahlen, enttäuschte beim Free Cashflow jedoch wegen der Belastungen durch US-Zölle. Ohne diese Zollbelastungen hätten die Ergebnisse laut Host über den Erwartungen gelegen.",
+     "einordnung": "Der Fall zeigt die hohe Sensibilität des Logistikgeschäfts für Handelshemmnisse und grenzüberschreitende Kosten. Operative Stärke und ein enttäuschender Cashflow können bei einem Logistiker kurzfrist…"
+    },
+    {
+     "date": "2026-10-20",
+     "video_id": "qV0UIKOOY7c",
+     "url": "https://www.youtube.com/watch?v=qV0UIKOOY7c&t=1169s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "DHL meldet starke Zahlen für das dritte Quartal, hebt die Jahresprognose an und profitiert laut Host von Problemen in den Lieferketten.",
+     "einordnung": "DHL liefert im Gegensatz zu den hoch bewerteten KI-Werten einen klassischen Ergebnis- und Cashflow-Beleg. Die Kombination aus Wachstum, Prognoseanhebung und hoher Cashflow-Generierung ist im aktuelle…",
+     "figures": "Umsatz plus 12 Prozent auf 22,6 Milliarden Euro; EBIT plus 16 Prozent auf 1,7 Milliarden Euro; EBIT-Prognose über 7 Milliarden Euro; Free Cashflow über 3,2 Milliarden Euro"
+    },
+    {
+     "date": "2026-10-19",
+     "video_id": "csVCxBeER-0",
+     "url": "https://www.youtube.com/watch?v=csVCxBeER-0&t=1154s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "DHL meldete solide Quartalszahlen mit zweistelligem Umsatz- und EBIT-Wachstum und hob die Prognose an. Trotzdem gab die Aktie nach anfänglichen Gewinnen nach; charttechnisch bleibt die Unterstützung…",
+     "einordnung": "Die negative Kursreaktion trotz besserer Zahlen zeigt, dass der Markt bereits hohe Erwartungen eingepreist haben kann. Charttechnisch liegt hier ein klar definiertes Entscheidungsniveau vor, während…",
+     "figures": "Quartalsumsatz 22,6 Mrd. € beziehungsweise +12 %; Konzern-EBIT 1,7 Mrd. € beziehungsweise +16 %; EBIT-Prognose über 7 Mrd. €, zuvor über 6,1 Mrd. €; im Zahlenblock zusätzlich EBIT-Prognose 6,4 Mrd. €…"
+    },
+    {
+     "date": "2026-10-09",
+     "video_id": "d_0ExwDRTuU",
+     "url": "https://www.youtube.com/watch?v=d_0ExwDRTuU&t=375s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "DHL Group wurde in einem positiven Analystenranking als 'Positive Catalyst' auf die Empfehlungsliste gesetzt; zugleich wurde das Kursziel angehoben.",
+     "einordnung": "Das ist ein konstruktives Signal, bleibt aber zunächst eine Analystenindikation und kein Beweis für eine operative Trendwende. Positiv ist vor allem, dass DHL im schwachen Marktumfeld einen eigenen K…"
+    },
+    {
+     "date": "2026-10-02",
+     "video_id": "JgUJN3izL5s",
+     "url": "https://www.youtube.com/watch?v=JgUJN3izL5s&t=775s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "fundamental",
+     "note": "DHL Group wird positiv bewertet, insbesondere wegen des Ausbaus des Paketautomatennetzes durch eine Übernahme. Bis 2030 soll das Netz auf 50.000 Automaten wachsen.",
+     "einordnung": "DHL verbindet mit dem Ausbau der Automaten ein strukturelles Digitalisierungsthema mit der wachsenden Bedeutung effizienter Zustellmodelle. Das positive Votum ist plausibel, bleibt aber davon abhängi…",
+     "figures": "Kursziel 64 Euro, Stopp 42 Euro, Ziel von 50.000 Paketautomaten bis 2030"
+    },
+    {
+     "date": "2026-08-13",
+     "video_id": "mH0gLyCp4xk",
+     "url": "https://www.youtube.com/watch?v=mH0gLyCp4xk&t=459s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Analysten stufen DHL Group auf 'Neutral' zurück, nachdem die Aktie von knapp über 40 auf nahezu 60 Euro gestiegen ist. Vorbörslich lag der Wert 1,5 Prozent im Minus.",
+     "einordnung": "Die Abstufung ist vor allem eine Bewertungs- und Momentum-Bremse, kein Beleg für einen operativen Einbruch. Nach dem kräftigen Anstieg genügt bereits ein weniger optimistischer Analystenton, um kurzf…",
+     "figures": "Anstieg von knapp über 40 auf nahezu 60 Euro; vorbörslich minus 1,5 Prozent"
+    },
+    {
+     "date": "2026-08-05",
+     "video_id": "EGrlj8Bmvr0",
+     "url": "https://www.youtube.com/watch?v=EGrlj8Bmvr0&t=1006s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Die Aktie fällt trotz sauberer Zahlen um 2,4 %. Umsatz und Ergebnis wachsen deutlich, die operative Marge verbessert sich und der Aktienrückkauf wird ausgeweitet. Goldman Sachs sieht ein Kursziel von…",
+     "einordnung": "Die operative Verbesserung ist überzeugend, wird aber bereits mit einem Bewertungsaufschlag gegenüber der eigenen Historie bezahlt. Der Kursrückgang trotz guter Zahlen ist daher eher eine Bewertungs-…",
+     "figures": "Umsatz +13 % auf 22 Mrd. Euro; EBIT +30 % auf 1,9 Mrd. Euro; Nettogewinn +25 % auf 1 Mrd. Euro; EBIT-Marge 8,3 %, zuvor 7,2 %; Free Cashflow 3 Mrd. Euro im Jahr 2026; Aktienrückkauf 6,5 Mrd. Euro; Go…"
+    },
+    {
+     "date": "2026-07-31",
+     "video_id": "SQ7RGehrHSw",
+     "url": "https://www.youtube.com/watch?v=SQ7RGehrHSw&t=474s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Der Host sieht die Logistikbranche gut aufgestellt. Positive Zahlen von UPS stützen dabei auch die Einschätzung für DHL Group.",
+     "einordnung": "Die Ableitung von UPS auf DHL ist als Sektorindikator plausibel, ersetzt aber keine Prüfung der regionalen Nachfrage, der Frachtpreise und der Margenentwicklung bei DHL. Positiv ist vor allem die Bra…"
+    }
+   ]
+  },
   "BTC-USD": {
    "name": "Bitcoin",
    "auftritte": [
@@ -854,127 +1470,6 @@
     }
    ]
   },
-  "MBG.DE": {
-   "name": "Mercedes-Benz",
-   "auftritte": [
-    {
-     "date": "2026-12-10",
-     "video_id": "2bTesKfn4wk",
-     "url": "https://www.youtube.com/watch?v=2bTesKfn4wk&t=628s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Mercedes-Benz leidet unter einer schwachen Nachfrage aus China und Unsicherheiten rund um die Elektromobilität. Der Kurs liegt laut Host auf dem Niveau von vor fünf bis sechs Jahren.",
-     "einordnung": "Die Aktie verbindet zwei Belastungen: die zyklische Abhängigkeit vom chinesischen Automarkt und die hohen Investitionsanforderungen des elektrischen Umbaus. Ein historisch gedrücktes Kursniveau allei…"
-    },
-    {
-     "date": "2026-12-08",
-     "video_id": "FVEnuDEOYYQ",
-     "url": "https://www.youtube.com/watch?v=FVEnuDEOYYQ&t=1209s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Mercedes-Benz einigte sich mit der Gewerkschaft auf ein Zukunftspaket für die deutschen Standorte. Egmond hält die Kostensenkung für viel zu gering und erwartet, dass die Aktie weiter fällt.",
-     "einordnung": "Das Paket verbindet hohe Investitionen mit vergleichsweise begrenzten Einsparungen, sodass der Markt an der Geschwindigkeit der Sanierung zweifeln kann. Gleichzeitig ist die Aktie stark von China, de…",
-     "figures": "Investitionen von über 7 Milliarden Euro, maximale Kostensenkung von 8,6 Prozent"
-    },
-    {
-     "date": "2026-12-07",
-     "video_id": "VYnzO0lqTRY",
-     "url": "https://www.youtube.com/watch?v=VYnzO0lqTRY&t=446s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Mercedes-Benz hat mit Gesamtmetall einen Tarifabschluss erzielt. Vereinbart wurden Investitionen von 7 Milliarden Euro, Jobgarantien bis 2031 und eine längere Arbeitszeit; für den Aktienkurs ist das…",
-     "einordnung": "Der Abschluss schafft zwar mehr Planungssicherheit, verändert aber nicht automatisch die zentralen Herausforderungen des Automobilgeschäfts. Für die Aktie bleiben Absatz, Margen und die Wettbewerbsfä…",
-     "figures": "7 Milliarden Euro Investitionen; Jobgarantien bis 2031"
-    },
-    {
-     "date": "2026-12-01",
-     "video_id": "zHc_uQVz8X4",
-     "url": "https://www.youtube.com/watch?v=zHc_uQVz8X4",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "sonstiges",
-     "note": "Mercedes-Benz wird in der Videobeschreibung als besprochener Wert genannt, im Rohmaterial jedoch nicht näher analysiert.",
-     "einordnung": "Als zyklischer Automobilwert wäre Mercedes-Benz besonders von Konsum, China-Nachfrage und Finanzierungskosten abhängig. Eine belastbare Einordnung ist auf Basis des vorliegenden Materials nicht mögli…"
-    },
-    {
-     "date": "2026-11-17",
-     "video_id": "CnEStLtZP4I",
-     "url": "https://www.youtube.com/watch?v=CnEStLtZP4I&t=1042s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Mercedes-Benz legt laut Host alle Investitionen in Deutschland auf Eis. Er wertet dies als Zeichen für den Niedergang der deutschen Wirtschaft und bleibt bei seiner Verkaufsempfehlung für die Aktie.",
-     "einordnung": "Die Aussage verweist auf strukturelle Standortprobleme, sollte aber nicht automatisch mit der globalen Ertragskraft des Konzerns gleichgesetzt werden. Für die Aktie bleibt entscheidend, ob Kostensenk…"
-    },
-    {
-     "date": "2026-10-27",
-     "video_id": "xtu2UzowK7c",
-     "url": "https://www.youtube.com/watch?v=xtu2UzowK7c&t=1613s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Mercedes-Benz senkt laut Host die Prognose für die Umsatzrendite auf 2 bis 3 % nach zuvor 3 bis 5 %. Die Aktie könne auf 20 Euro fallen und befinde sich klar auf Talfahrt.",
-     "einordnung": "Die Prognosesenkung trifft einen zyklischen Wert an einer empfindlichen Stelle: sinkende Margen und hohe China- sowie Transformationsrisiken lassen eine niedrige Gewinnbasis schnell weiter schrumpfen…",
-     "figures": "Neue Umsatzrendite: 2 bis 3 %; vorher: 3 bis 5 %; Aktienkurs laut Host: etwa 40 Euro"
-    },
-    {
-     "date": "2026-10-13",
-     "video_id": "DpbDS3UHiOE",
-     "url": "https://www.youtube.com/watch?v=DpbDS3UHiOE&t=524s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Mercedes meldet schwache Absatzdaten für das dritte Quartal. Besonders deutlich fällt das Geschäft in China und bei hochpreisigen Fahrzeugen zurück.",
-     "einordnung": "Meine Einschätzung: Der Rückgang im chinesischen Markt trifft Mercedes an einer besonders profitablen Stelle der Modellpalette. Das spricht eher für ein strukturelles Wettbewerbs- und Nachfrageproble…",
-     "figures": "Q3-Absatz Pkw und Vans: 491.700; Autosparte: 407.200, minus 8%; China: 86.800, minus 31%; hochpreisige Fahrzeuge: minus 21%"
-    },
-    {
-     "date": "2026-10-12",
-     "video_id": "ndIevt5yveg",
-     "url": "https://www.youtube.com/watch?v=ndIevt5yveg&t=982s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Mehrere Analysten senken ihre Kursziele für Mercedes-Benz: HSBC bleibt mit 61 Euro bei Kaufen, UBS stuft die Aktie mit 45 Euro auf Neutral und Exane mit 38,60 Euro auf Underperform ein. Der Host sieh…",
-     "einordnung": "Das niedrige KGV allein ist kein ausreichender Boden, wenn die Gewinnschätzungen wegen der konjunkturellen und regionalen Auto-Risiken weiter sinken. Die große Spanne der Kursziele zeigt, wie stark d…",
-     "figures": "HSBC 63 auf 61 Euro; UBS 50 auf 45 Euro; Exane 46 auf 38,60 Euro; KGV 6,5; letztes Hoch 78 Euro im Februar 2022"
-    },
-    {
-     "date": "2026-09-30",
-     "video_id": "Bg0A3ucDL6M",
-     "url": "https://www.youtube.com/watch?v=Bg0A3ucDL6M&t=371s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Mercedes-Benz gehört laut Host zu den zyklischen Aktien, bei denen der Verkaufsdruck zunimmt.",
-     "einordnung": "Der Premiumcharakter kann Margen stabilisieren, beseitigt aber nicht die Abhängigkeit von globaler Nachfrage und Finanzierungskosten. In einer Risikoaversion werden auch Qualitätszykliker zunächst ve…"
-    },
-    {
-     "date": "2026-09-24",
-     "video_id": "2cMV_yHIT84",
-     "url": "https://www.youtube.com/watch?v=2cMV_yHIT84&t=299s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Mercedes-Benz konnte im August im europäischen Automarkt um 7 Prozent zulegen und überraschte damit positiv, nachdem der Juli nur leicht im Plus lag.",
-     "einordnung": "Der August ist ein gutes Signal, aber noch kein Beweis für eine nachhaltige Trendwende. Gegenüber BYD muss Mercedes zeigen, dass die positive Entwicklung nicht nur von einem einzelnen starken Monat g…",
-     "figures": "Mercedes-Benz im Juli leicht im Plus, im August +7 Prozent; EU-Automarkt Januar bis August +5,3 Prozent, August +4,5 Prozent."
-    },
-    {
-     "date": "2026-09-22",
-     "video_id": "pEX7lfvtQ7I",
-     "url": "https://www.youtube.com/watch?v=pEX7lfvtQ7I&t=1682s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Der Produktionsvorstand erhöht den Druck auf die deutschen Standorte und droht bei ausbleibenden Kostensenkungen mit Werksschließungen. Die Aktie ist charttechnisch stark angeschlagen; die Dividende…",
-     "einordnung": "Ein niedriges KGV und eine hohe Dividendenrendite sind bei einem strukturell unter Druck stehenden Autobauer kein verlässliches Sicherheitsnetz. Der Markt diskontiert offenbar nicht nur die aktuelle…",
-     "figures": "Aktie von 60 auf 43 Euro gefallen; KGV 7,2 und damit über dem Fünfjahresdurchschnitt; Dividendenrendite 7 Prozent; mögliches Abwärtsziel bei 40 bis 39 Euro"
-    },
-    {
-     "date": "2026-07-28",
-     "video_id": "ldobjNsL7sM",
-     "url": "https://www.youtube.com/watch?v=ldobjNsL7sM&t=467s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "fundamental",
-     "note": "Eine Umsatzwarnung belastet Mercedes-Benz, dennoch wird die Aktie im Tagesverlauf stärker gesehen. Die Profitabilität fiel dank des Vans-Geschäfts und der Finanzdienstleistungen besser aus als erwart…",
-     "einordnung": "Meine Einordnung: Die bessere Profitabilität zeigt, dass Mercedes kurzfristig nicht allein vom Absatz abhängt; die Umsatzwarnung bleibt jedoch ein Signal für ein anspruchsvolles Umfeld bei Nachfrage…",
-     "figures": "500.000 Fahrzeuge abgesetzt; 10 Prozent Elektroautos"
-    }
-   ]
-  },
   "TGT": {
    "name": "Target",
    "auftritte": [
@@ -1263,127 +1758,6 @@
      "note": "Micron erhält von Davidson ein neues Kursziel von 3.000 Dollar. Der Host sieht den KI-Trade damit noch nicht als beendet an.",
      "einordnung": "Das Kursziel signalisiert außerordentlichen Optimismus gegenüber dem KI-Speicherzyklus. Gerade bei Speicherherstellern bleibt aber die Zyklik ein Gegengewicht, weil hohe Preise und Kapazitätsausbau s…",
      "figures": "Kursziel 3.000 $"
-    }
-   ]
-  },
-  "NVDA": {
-   "name": "Nvidia",
-   "auftritte": [
-    {
-     "date": "2026-12-10",
-     "video_id": "-AAo2CQs4SM",
-     "url": "https://www.youtube.com/watch?v=-AAo2CQs4SM&t=3050s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Nvidia veröffentlicht laut Host einen 10-Q-Bericht ohne Bilanzkorrekturen. Der operative Gewinn steigt dynamisch, rechtliche Risiken bleiben jedoch bestehen; bei der Aktie wird Geduld empfohlen.",
-     "einordnung": "Die unveränderte Bilanz ist für die Vertrauensbasis positiv, beseitigt aber weder Bewertungs- noch geopolitische Risiken. Bei einem dominanten KI-Wert entscheidet weniger die vergangene Gewinnsteiger…",
-     "figures": "KGV 9, erwarteter operativer Gewinn 278/472/607 Mrd. US-Dollar, Kundenforderungen 81 Mrd. US-Dollar, Aktie aktuell um 220–240 US-Dollar."
-    },
-    {
-     "date": "2026-12-09",
-     "video_id": "LZg-QzCSXa4",
-     "url": "https://www.youtube.com/watch?v=LZg-QzCSXa4&t=151s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Gegen drei Personen wird in den USA wegen mutmaßlichen Schmuggels im Zusammenhang mit Megaspeed ermittelt; zwei davon sind laut Host auf der Flucht. Zusätzlich sprach der Host von einer möglichen Bes…",
-     "einordnung": "Die Meldungen erhöhen den politischen und rechtlichen Nachrichtenrisikofaktor bei Nvidia, ohne für sich genommen bereits eine operative Gewinnwarnung darzustellen. Bei einem derart marktprägenden Tec…",
-     "figures": "Die Aktie fiel gestern um 0,77 Prozent und nachbörslich um 1 Prozent."
-    },
-    {
-     "date": "2026-12-09",
-     "video_id": "dlot8D6wXjU",
-     "url": "https://www.youtube.com/watch?v=dlot8D6wXjU&t=941s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "news",
-     "note": "Nvidia musste bis 23:30 Uhr deutscher Zeit den Quartalsbericht vorlegen. Egmond verwies auf Gerüchte über einen möglichen Rückzug von PwC als Wirtschaftsprüfer und riet zu besonderer Skepsis.",
-     "einordnung": "Bei Nvidia treffen außergewöhnlich hohe Erwartungen an das KI-Wachstum auf mögliche Governance- und Vertrauensfragen. Selbst starke operative Zahlen könnten deshalb von einem vorsichtigen Ausblick od…"
-    },
-    {
-     "date": "2026-12-08",
-     "video_id": "z0N8vUDL2JE",
-     "url": "https://www.youtube.com/watch?v=z0N8vUDL2JE&t=249s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "chartanalyse",
-     "note": "Nvidia gab weiter nach, unterbot dabei aber das letzte Tief nicht. Der Philadelphia Semiconductor Index verlor 4 Prozent; außerdem steht die Unternehmensführung in der Kritik.",
-     "einordnung": "Dass das letzte Tief hält, ist charttechnisch zunächst konstruktiv, aber noch kein belastbares Kaufsignal. Nach der starken KI-Rally dürfte der Markt besonders empfindlich auf Bewertungs-, Wettbewerb…",
-     "figures": "Philadelphia Semiconductor Index -4%"
-    },
-    {
-     "date": "2026-12-08",
-     "video_id": "FVEnuDEOYYQ",
-     "url": "https://www.youtube.com/watch?v=FVEnuDEOYYQ&t=633s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Die Aktie drehte nach Börsenöffnung nach oben. Die Kongressanhörung von Jensen Huang brachte laut Egmond wenig neue Erkenntnisse und wirkte peinlich; den 10-Q-Bericht hält er für kritisch. Er erwarte…",
-     "einordnung": "Die genannten Kursziele sind eine sehr aggressive Bärenposition und stehen einer weiterhin enormen Marktstellung Nvidias gegenüber. Entscheidend ist, ob Gewinnwachstum und Investitionsausgaben der Ku…",
-     "figures": "Börsenwert von 3,2 Billionen Dollar"
-    },
-    {
-     "date": "2026-12-08",
-     "video_id": "Zb7jqH9Yk4g",
-     "url": "https://www.youtube.com/watch?v=Zb7jqH9Yk4g&t=2337s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Nvidia ist deutlich gefallen, während Analysten ihre Kursziele teilweise senken. Der anstehende Quartalsbericht gilt als entscheidend; fundamental erscheint die Aktie laut Host trotz des Kursrückgang…",
-     "einordnung": "Die niedrige Gewinnbewertung steht und fällt mit der Nachhaltigkeit des außergewöhnlichen Wachstums. Vor den Zahlen ist die Zurückhaltung nachvollziehbar, weil selbst kleine Hinweise auf eine Normali…",
-     "figures": "Kursrückgang von 240 auf 130 $; Konsenskursziel 236 $ und damit 80,8 % Potenzial; KGV unter 10; UBS-Kursziel 170 $; erwartetes Umsatzwachstum 70–80 %; erwartetes Gewinnwachstum in ähnlicher Größenord…"
-    },
-    {
-     "date": "2026-12-07",
-     "video_id": "VYnzO0lqTRY",
-     "url": "https://www.youtube.com/watch?v=VYnzO0lqTRY&t=255s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Nvidia steht wegen der angekündigten Neuprüfung von Lieferverträgen für Taiwan unter US-Recht unter Druck. Operativ läuft das Geschäft laut Host weiterhin gut, doch die Aktie leidet unter den aktuell…",
-     "einordnung": "Bei Nvidia prallen derzeit starke operative Perspektiven und eine hohe politische sowie bewertungsbedingte Fallhöhe aufeinander. Gerade bei einem dominierenden KI-Wert reicht eine neue Unsicherheit,…"
-    },
-    {
-     "date": "2026-12-07",
-     "video_id": "4Yarsja2A_8",
-     "url": "https://www.youtube.com/watch?v=4Yarsja2A_8&t=2502s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Nvidia verlor am Freitag 7,8% und vorbörslich weitere 6%. Der 10-Q-Bericht verzögert sich wegen interner Kontrollschwächen; zugleich wachsen die Kundenforderungen deutlich schneller als der Umsatz.",
-     "einordnung": "Die Kombination aus verzögertem Bericht und schneller wachsenden Forderungen beschädigt kurzfristig das Vertrauen, selbst wenn die Nachfrageprognose angehoben wurde. Die niedrige KGV-Angabe wirkt nur…",
-     "figures": "Aktie 131 Dollar; -7,8% am Freitag und weitere -6% vorbörslich; Quartalsumsatz 115,8 Mrd. Dollar; Kundenforderungen 81 Mrd. Dollar; Umsatzwachstum +103%; Forderungswachstum +142%; Zahlungsfrist 60 Ta…"
-    },
-    {
-     "date": "2026-12-03",
-     "video_id": "Aq8LqlCeCq0",
-     "url": "https://www.youtube.com/watch?v=Aq8LqlCeCq0&t=527s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Die Nvidia-Aktie blieb schwächer. Aus der Anhörung ergaben sich laut Host keine aufhellenden Details; insbesondere die mangelnde Transparenz belastet.",
-     "einordnung": "Bei Nvidia ist die operative Fantasie weiterhin groß, doch politische und regulatorische Unsicherheit verhindern derzeit eine unbelastete Neubewertung. Nach einer starken Aufwärtsbewegung reicht bere…"
-    },
-    {
-     "date": "2026-12-03",
-     "video_id": "CKjlBdwo0dg",
-     "url": "https://www.youtube.com/watch?v=CKjlBdwo0dg&t=2599s",
-     "channel": "onvista",
-     "kategorie": "news",
-     "note": "Nvidia steht wegen einer möglichen Chip-Schmuggel-Affäre im Fokus. Das US-Justizministerium bestätigt laut Host lediglich den Zeugenstatus und keine eigenen Ermittlungen gegen Nvidia; Jensen Huang so…",
-     "einordnung": "Das operative KI-Narrativ bleibt intakt, doch politische und regulatorische Unsicherheit kann die Bewertungsprämie vorübergehend drücken. Gerade bei einem Marktführer reicht mangelnde Transparenz, um…"
-    },
-    {
-     "date": "2026-12-02",
-     "video_id": "cksIp4DzcOw",
-     "url": "https://www.youtube.com/watch?v=cksIp4DzcOw&t=213s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Nvidia-Chef Jensen Huang sagte vor dem US-Kongress aus und räumte Fehler ein, bestritt jedoch illegale Chip-Exporte nach China. Zudem erwägt Donald Trump laut Host einen Staatseinstieg bei Nvidia. Di…",
-     "einordnung": "Die Erholung wirkt angesichts des politischen Gegenwinds zunächst wie eine technische Reaktion, nicht wie eine Lösung der zentralen Risiken. Exportkontrollen, mögliche Ermittlungen und staatliche Ein…",
-     "figures": "+2,7%"
-    },
-    {
-     "date": "2026-12-02",
-     "video_id": "Eq4ctbBkXKs",
-     "url": "https://www.youtube.com/watch?v=Eq4ctbBkXKs&t=2004s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Nvidia ist deutlich vom Hoch gefallen. Jensen Huang steht wegen des Themas Chip-Schmuggel unter Druck, gleichzeitig sieht der Host charttechnisch die Möglichkeit einer Bodenbildung.",
-     "einordnung": "Die politische Unsicherheit kommt zu einer ohnehin hohen Erwartungshaltung im KI-Sektor hinzu. Charttechnische Erholungschancen bestehen, sind aber erst belastbarer, wenn der Widerstandsbereich tatsä…",
-     "figures": "Hoch 216 €, Tief 114 €, in US-Dollar Hoch 244 $, Tief 125 $, Kursziel 200 $"
     }
    ]
   },
@@ -7594,130 +7968,6 @@
     }
    ]
   },
-  "NBIS": {
-   "name": "Nebius",
-   "auftritte": [
-    {
-     "date": "2026-12-02",
-     "video_id": "Eq4ctbBkXKs",
-     "url": "https://www.youtube.com/watch?v=Eq4ctbBkXKs&t=1641s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Nebius investiert massiv in den Ausbau der Infrastruktur, während die Aktie stark gefallen ist. Der Host hält die Bewertung beim Vierfachen des Umsatzes für interessant und bleibt langfristig optimis…",
-     "einordnung": "Die niedrige Umsatzbewertung allein macht das Unternehmen noch nicht günstig, weil die geplanten Investitionen zunächst hohe Mittel binden. Der entscheidende Prüfstein ist, ob aus der Kapazität tatsä…",
-     "figures": "CAPEX 40 Mrd. $ bis 45 Mrd. $, Enterprise Value zu Umsatz 4x, Liquidität 7,5 Mrd. $, Kursrückgang von 300 $ auf 75 $"
-    },
-    {
-     "date": "2026-11-26",
-     "video_id": "K9UDgUwObLo",
-     "url": "https://www.youtube.com/watch?v=K9UDgUwObLo&t=3643s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "In den Zuschauerfragen geht es um den starken Kursrückgang von Nebius. Der Host hält die Aktie bei 85 USD und einer Marktkapitalisierung von 21 Mrd. € für unterbewertet und verweist auf erwartete Ums…",
-     "einordnung": "Die Bewertung hängt fast vollständig davon ab, ob Nebius seine hohen Umsatzerwartungen tatsächlich realisieren kann. Bei einem stark gefallenen Wachstumswert ist die niedrige Kursbasis allein kein au…",
-     "figures": "85 USD; Marktkapitalisierung 21 Mrd. €; erwarteter Umsatz 2027: 12 bis 13 Mrd. USD"
-    },
-    {
-     "date": "2026-11-24",
-     "video_id": "N-mFHx4Dszg",
-     "url": "https://www.youtube.com/watch?v=N-mFHx4Dszg&t=3766s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Nebius kämpft um den EMA 200 Woche. Oberhalb von 110 Dollar sieht der Host ein Signal für eine mögliche Rally; Analystenziele liegen deutlich höher.",
-     "einordnung": "Die große Spanne zwischen Kursbereich und Analystenzielen zeigt die hohe spekulative Erwartung. Ohne bestätigte Trendwende ist das Chance-Risiko-Verhältnis stark von Momentum und Nachrichten abhängig.",
-     "figures": "Kursbereich 81 bis 110 Dollar; Analystenziele 200 bis 230 Dollar; A. Davidson neutral bei 125 Dollar"
-    },
-    {
-     "date": "2026-11-19",
-     "video_id": "_3CAFJZaJGo",
-     "url": "https://www.youtube.com/watch?v=_3CAFJZaJGo&t=1756s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Nebius wächst stark, benötigt für den Ausbau der KI-Infrastruktur aber enorme Investitionen und weist einen negativen freien Cashflow auf. Der Host stuft die Aktie deshalb als hochriskant ein.",
-     "einordnung": "Nebius ist ein Hebel auf den KI-Infrastrukturboom, aber zugleich ein Finanzierungsfall. Hohe Auftragsbestände sind nur dann wertvoll, wenn sie mit vertretbarem Kapitaleinsatz und positivem Cashflow a…",
-     "figures": "Umsatzwachstum 571%, Investitionen 7,3 Mrd. $, Plan 27 Mrd. $ für 2026 und 40 bis 45 Mrd. $ für 2027, EBIT 466 Mio. $, Verlust 38 Mio. $, Cashflow 273 Mio. $, freier Cashflow 7,6 Mrd. $, Vorauszahlun…"
-    },
-    {
-     "date": "2026-11-13",
-     "video_id": "TAyK_gCkRXw",
-     "url": "https://www.youtube.com/watch?v=TAyK_gCkRXw&t=252s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Nebius verlor nach schwachen Zahlen und einem enttäuschenden Ausblick zwischenzeitlich mehr als 20 Prozent und schloss 17 Prozent tiefer.",
-     "einordnung": "Nebius steht exemplarisch für die hohe Nervosität bei kapitalintensiven KI-Infrastrukturwerten. Laut Marktdaten zählt die Aktie mit 16,8 Prozent Minus erneut zu den größten Verlierern.",
-     "figures": "-17 Prozent zum Schlusskurs, zwischenzeitlich mehr als -20 Prozent"
-    },
-    {
-     "date": "2026-11-13",
-     "video_id": "6CcX_0yMONM",
-     "url": "https://www.youtube.com/watch?v=6CcX_0yMONM&t=3103s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Nebius meldet ein Rekordwachstum von 571%, doch die Aktie fällt deutlich, weil der Ausbau der KI-Infrastruktur mehr Investitionen erfordert als bisher erwartet und Umsätze verschoben werden müssen.",
-     "einordnung": "Der Kursrutsch ist ein Lehrstück dafür, dass bei KI-Infrastruktur die Finanzierung des Wachstums wichtiger werden kann als die aktuelle Gewinnrate. Die Chancen bleiben groß, doch der erhöhte Kapitalb…",
-     "figures": "Kurs -17%, Gewinnwachstum +571%, Non-GAAP-Gewinn 29 Cent je Aktie, Verlust 13 Cent je Aktie gegenüber erwarteten 14 Cent, Kurs von 150 $ auf unter 120 $, Investitionen 27 Mrd. $ nach zuvor 20 bis 25…"
-    },
-    {
-     "date": "2026-11-12",
-     "video_id": "ial69rmYKs8",
-     "url": "https://www.youtube.com/watch?v=ial69rmYKs8&t=282s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Nebius legte um mehr als 15 Prozent zu. Das Unternehmen erwartet einen Umsatz von 907,2 Millionen US-Dollar nach 582,3 Millionen US-Dollar im zweiten Quartal; die Analystenmehrheit ist positiv.",
-     "einordnung": "Die Analystenstimmen und das starke Jahresplus spiegeln hohe Erwartungen an Nebius als KI-Infrastrukturwert wider. Das macht die Aktie chancenreich, aber auch anfällig für Gewinnmitnahmen, falls das…",
-     "figures": "Nebius mehr als +15%, erwarteter Umsatz 907,2 Mio. USD, Q2 582,3 Mio. USD, 9 Kaufen, 3 Halten, 1 Verkaufen, mittleres Kursziel 296,73 Cent, +74% auf Jahressicht; aktuell laut Marktdaten +15,4%"
-    },
-    {
-     "date": "2026-11-06",
-     "video_id": "0koj6--8Ias",
-     "url": "https://www.youtube.com/watch?v=0koj6--8Ias",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "fundamental",
-     "note": "Nebius wurde als weiterer Neocloud-Anbieter genannt, der bereits unter Druck stand und durch steigende Zinsen und Finanzierungskosten zusätzlich belastet wird.",
-     "einordnung": "Nebius gehört damit zu jener besonders zinssensiblen Gruppe, bei der Wachstum zunächst mit erheblichem Kapitalaufwand erkauft wird. In einem Risikoabbau werden solche Geschäftsmodelle gewöhnlich stär…"
-    },
-    {
-     "date": "2026-10-13",
-     "video_id": "hpNlbenh6Gw",
-     "url": "https://www.youtube.com/watch?v=hpNlbenh6Gw&t=2675s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Nebius geriet wegen Sorgen über die Bewertung von KI-Unternehmen und die finanzielle Tragfähigkeit der Rechenzentrumsausgaben unter Druck. Der Host verweist außerdem auf einen Umsatzdämpfer bei OpenA…",
-     "einordnung": "Nebius ist besonders empfindlich gegenüber steigenden Kapitalkosten, weil der Ausbau von KI-Rechenzentren hohe Vorleistungen verlangt. Die breite Staffelung der Abwärtsziele unterstreicht, dass der H…",
-     "figures": "Unterstützung 225 USD; mögliche Ziele 193, 183, 164, 155 und 140 USD"
-    },
-    {
-     "date": "2026-10-06",
-     "video_id": "GtrRTN1P-RM",
-     "url": "https://www.youtube.com/watch?v=GtrRTN1P-RM&t=1313s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "chartanalyse",
-     "note": "Nebius führt laut Host die Gewinnerliste der genannten Chip- und KI-Werte mit einem Plus von 8,7 Prozent an.",
-     "einordnung": "Die Bewegung zeigt die hohe Risikobereitschaft in KI-Nebenwerten. Solche Titel reagieren meist stärker auf Liquidität und Sentiment als auf kurzfristig belastbare Gewinnkennzahlen.",
-     "figures": "+8,7 Prozent"
-    },
-    {
-     "date": "2026-10-06",
-     "video_id": "_8Jge1nuuHs",
-     "url": "https://www.youtube.com/watch?v=_8Jge1nuuHs&t=3590s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Der Host relativiert den Verkauf von 17% der Aktien durch den CEO und sieht bei Nebius langfristig Potenzial bis 450 US-Dollar. Über 250 US-Dollar würde er das Chartbild wieder als bullisch einschätz…",
-     "einordnung": "Insiderverkäufe sind nicht automatisch ein fundamentales Warnsignal, können aber das Sentiment belasten. Die Marke von 250 US-Dollar ist daher als Bestätigungsschwelle wichtiger als das weit entfernt…",
-     "figures": "CEO-Verkauf von 17%; Kursziel bis 450 US-Dollar; bullische Schwelle 250 US-Dollar"
-    },
-    {
-     "date": "2026-09-17",
-     "video_id": "YxE1PtFR_38",
-     "url": "https://www.youtube.com/watch?v=YxE1PtFR_38&t=2860s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Nebius erhöht ab Oktober die On-Demand-Preise für GPUs und CPUs deutlich. Der Host wertet dies als Beleg für außergewöhnlich hohe Nachfrage nach KI-Rechenleistung; die Aktie steigt vorbörslich um 9 P…",
-     "einordnung": "Preiserhöhungen in dieser Größenordnung belegen zunächst starke Nachfrage und können die Umsatzqualität verbessern. Die Kehrseite ist, dass Kunden bei anhaltend hohen Preisen auf alternative Anbieter…",
-     "figures": "Vorbörsliches Plus 9 Prozent; H100 von 3,85 auf 4,50 US-Dollar je Einheit, plus 17 Prozent; H200 von 4,50 auf 5,40 US-Dollar, plus 20 Prozent; B200 von 7,15 auf 8,50 US-Dollar, plus 19 Prozent; B300…"
-    }
-   ]
-  },
   "GTLB": {
    "name": "GitLab",
    "auftritte": [
@@ -10136,144 +10386,6 @@
      "kategorie": "news",
      "note": "Analysehaus Baird sieht günstige Bewertungen bei Zoom und weiteren Softwarewerten.",
      "einordnung": "Zoom ist ein klassischer Post-Pandemie-Wert, der seit dem Hoch massiv korrigiert hat — 'günstig' kann hier tatsächlich mean reversion-Potenzial bedeuten. Die Frage ist, ob das Wachstum wieder ansprin…"
-    }
-   ]
-  },
-  "COST": {
-   "name": "Costco Wholesale",
-   "auftritte": [
-    {
-     "date": "2026-11-24",
-     "video_id": "i6hLFUQiit4",
-     "url": "https://www.youtube.com/watch?v=i6hLFUQiit4&t=1941s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Costco wird als defensive Aktie genannt, in die Investoren aus Chip- und KI-Werten flüchten. Egmond empfiehlt den Titel als Gegengewicht zum Gesamtmarkt.",
-     "einordnung": "Costco passt grundsätzlich in ein Umfeld, in dem Anleger Zyklik und hohe Wachstumsbewertungen reduzieren. Die Defensive schützt allerdings nicht vor einer zu hohen Bewertung; auch Qualitätsaktien kön…"
-    },
-    {
-     "date": "2026-09-25",
-     "video_id": "97EQOzIFgsg",
-     "url": "https://www.youtube.com/watch?v=97EQOzIFgsg&t=422s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "chartanalyse",
-     "note": "Costco steigert im vierten Quartal den Umsatz deutlich, verfehlt damit aber die Erwartungen. Das Ergebnis je Aktie liegt hingegen 15 Prozent über den Erwartungen, während die vergleichbaren Umsätze b…",
-     "einordnung": "Operativ bleibt Costco robust, doch bei einem Qualitäts- und Konsumtitel zählt auch die Bewertung der Erwartungen. Der charttechnische Schaden verschärft die kurzfristige Vorsicht, obwohl die Nachfra…",
-     "figures": "Umsatz plus 11,2 Prozent auf 93,9 Milliarden Dollar, EPS 15 Prozent über den Erwartungen"
-    },
-    {
-     "date": "2026-07-20",
-     "video_id": "hcmndcPAbxk",
-     "url": "https://www.youtube.com/watch?v=hcmndcPAbxk&t=2110s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Costco testet eigenständige Tankstellen ohne angeschlossenes Warenhaus. Der Host hält die Aktie mit einem KGV von 43 für zu teuer und rät von einem Kauf ab; zudem bewegt sie sich seit Anfang 2025 sei…",
-     "einordnung": "Costco bleibt ein starkes Geschäftsmodell, doch die Qualität ist im Kurs bereits mitbezahlt. Bei einer hohen Bewertung wird aus einer normalen Wachstumsverlangsamung schnell ein Kursproblem.",
-     "figures": "KGV 43; Seitwärtsbewegung seit Anfang 2025"
-    }
-   ]
-  },
-  "TTWO": {
-   "name": "Take-Two",
-   "auftritte": [
-    {
-     "date": "2026-11-24",
-     "video_id": "i6hLFUQiit4",
-     "url": "https://www.youtube.com/watch?v=i6hLFUQiit4",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "sonstiges",
-     "note": "Take-Two wird in der Videobeschreibung genannt, im vorliegenden Auszug jedoch nicht näher besprochen.",
-     "einordnung": "Mangels konkreter Host-Aussage lässt sich aus dieser Sendung keine belastbare Einschätzung zu Take-Two ableiten."
-    },
-    {
-     "date": "2026-11-23",
-     "video_id": "UXteJI11ejI",
-     "url": "https://www.youtube.com/watch?v=UXteJI11ejI&t=318s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Der Start von GTA 6 erreichte laut Host am ersten Tag einen Umsatz von 3,79 Milliarden Dollar bei 32,5 Millionen Vorbestellungen. Trotz dieser Rekordzahlen legte die Aktie am Freitag nur 0,65 Prozent…",
-     "einordnung": "Die operative Resonanz auf GTA 6 ist außergewöhnlich, doch ein Teil der Erfolgserwartungen dürfte bereits im Aktienkurs enthalten sein. Entscheidend wird nun, ob die hohen Anfangserlöse in nachhaltig…",
-     "figures": "3,79 Milliarden Dollar Umsatz am ersten Tag, 32,5 Millionen Vorbestellungen, etwa 1 Milliarde Dollar Entwicklungskosten, +0,65 Prozent am Freitag"
-    },
-    {
-     "date": "2026-11-20",
-     "video_id": "82zo7ubwkik",
-     "url": "https://www.youtube.com/watch?v=82zo7ubwkik&t=636s",
-     "channel": "BerneckerTV",
-     "kategorie": "fundamental",
-     "note": "Take-Two Interactive steht nach 13 Jahren Wartezeit vor dem GTA-6-Effekt. Der Host erwartet Rekordverkäufe und bezeichnet die Aktie trotz des bereits gestiegenen Kurses als Kaufkandidaten.",
-     "einordnung": "Die GTA-Marke liefert einen außergewöhnlich starken Katalysator und macht die Ergebnisplanung greifbarer als bei vielen anderen Spieleentwicklern. Gleichzeitig ist ein Teil der Euphorie bereits im Ku…",
-     "figures": "Metacritic 99 von 100, 17 Mio. Vorbestellungen für 1,65 Mrd. USD, Nettobuchungen 8,0 bis 8,2 Mrd. USD, KGV 2027 etwa 31, KGV 2028 etwa 22, Aktie bei 217 USD, plus 14 Prozent seit Ende Oktober, Analys…"
-    },
-    {
-     "date": "2026-11-19",
-     "video_id": "vLRU8QPz_IA",
-     "url": "https://www.youtube.com/watch?v=vLRU8QPz_IA&t=1063s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Die bevorstehende Veröffentlichung von GTA 6 sorgt für Rückenwind. Erste Kritiken liegen laut Host bei 99 von 100 Punkten, die Aktie schloss 6,22 Prozent höher.",
-     "einordnung": "GTA 6 ist für Take-Two ein außergewöhnlich wichtiger Einzelproduktzyklus und kann Umsatz, wiederkehrende In-Game-Erlöse und die Wahrnehmung des Konzerns zugleich treiben. Bei einem derart teuren und…",
-     "figures": "Kurs +6,22 Prozent; Metacritic 99 von 100 Punkten; geschätzte Entwicklungskosten 1 bis 2 Milliarden Dollar."
-    },
-    {
-     "date": "2026-11-18",
-     "video_id": "AdEidUND0pE",
-     "url": "https://www.youtube.com/watch?v=AdEidUND0pE&t=1052s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Bei Take-Two Interactive richtet sich der Fokus auf die Veröffentlichung von GTA 6. Die Quartalszahlen fielen gemischt aus: Der Umsatz lag unter den Erwartungen, der Gewinn jedoch über dem Konsens; z…",
-     "einordnung": "Bei Take-Two überlagert der erwartete GTA-6-Release die kurzfristige Quartalsbetrachtung. Das schafft erhebliches Kurspotenzial bei erfolgreicher Veröffentlichung, erhöht aber ebenso das Enttäuschung…",
-     "figures": "Umsatz unter den Erwartungen; Gewinn über dem Konsens"
-    },
-    {
-     "date": "2026-11-17",
-     "video_id": "WXKbkkrDRr0",
-     "url": "https://www.youtube.com/watch?v=WXKbkkrDRr0&t=293s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Vor dem für Donnerstag erwarteten GTA-6-Release fiel die Aktie um 6,3 Prozent. Trotz des langfristig erwarteten Hypes warnt der Host vor technischen Problemen und einem möglichen Sell-the-News-Effekt.",
-     "einordnung": "Bei einem derart stark erwarteten Spieletitel wird nicht nur die Veröffentlichung, sondern bereits ein großer Teil des Erfolgs vorweggenommen. Die negative Reaktion trotz des Hypes zeigt, wie empfind…",
-     "figures": "Aktie am Vortag: -6,3 Prozent; GTA-6-Release: Donnerstag"
-    },
-    {
-     "date": "2026-11-11",
-     "video_id": "NQmfOCOovUA",
-     "url": "https://www.youtube.com/watch?v=NQmfOCOovUA&t=895s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "fundamental",
-     "note": "Die Quartalszahlen fielen gemischt aus: Der Umsatz lag unter den Erwartungen, der Gewinn je Aktie darüber. Ein angehobener Ausblick für das Geschäftsjahr 2027 und die Perspektive auf GTA 6 gaben der…",
-     "einordnung": "Der Markt blickt bei Take-Two über die schwächeren laufenden Kennzahlen hinweg und bewertet die künftige Produktpipeline höher. Das ist nachvollziehbar, erhöht aber zugleich die Fallhöhe, falls GTA 6…",
-     "figures": "Umsatz 1,5 Mrd. USD statt erwarteter 1,58 Mrd. USD; Net Bookings -18 Prozent auf 1,6 Mrd. USD; EPS 0,99 USD; Ausblick Geschäftsjahr 2027: 8 bis 8,2 Mrd. USD; Aktie laut Marktdaten +8,3 Prozent"
-    },
-    {
-     "date": "2026-11-10",
-     "video_id": "pFfOJoCEKSc",
-     "url": "https://www.youtube.com/watch?v=pFfOJoCEKSc&t=306s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "fundamental",
-     "note": "Take-Two meldete einen Umsatz von 1,5 Milliarden Dollar und Net Bookings von 1,6 Milliarden Dollar, die 18 Prozent unter dem Vorjahreswert lagen. Das bereinigte Ergebnis je Aktie von 0,99 Dollar über…",
-     "einordnung": "Das Zahlenbild ist zweigeteilt: Die operative Gewinnüberraschung und die angehobene Prognose sprechen für Zuversicht, während der Rückgang der Net Bookings die kurzfristige Nachfragequalität infrage…",
-     "figures": "Umsatz 1,5 Mrd. Dollar, Net Bookings 1,6 Mrd. Dollar, -18 Prozent zum Vorjahr, wiederkehrende Ausgaben -9 Prozent, bereinigtes EPS 0,99 Dollar, EPS-Erwartung 0,55 Dollar, Net-Bookings-Prognose 8,0 bi…"
-    },
-    {
-     "date": "2026-10-14",
-     "video_id": "8tKeAjCb13E",
-     "url": "https://www.youtube.com/watch?v=8tKeAjCb13E&t=1822s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Take-Two wartet auf den geplanten GTA-6-Impuls, während die Aktie in einer Seitwärtsphase fällt. Wells Fargo rechnet mit 50 Mio. Einheiten zu 90 USD; der Host nennt den Bereich um 188 bis 194 USD als…",
-     "einordnung": "Die Aktie lebt stark von einem einzelnen Produktzyklus, weshalb Erwartungen bereits weit vor dem Veröffentlichungstermin im Kurs stecken können. Das macht die technische Seitwärtsphase besonders rele…",
-     "figures": "50 Mio. Einheiten, 90 USD, 33 Mio. Einheiten, 80 USD, 188 USD, 194 USD, 184 USD, 300 USD Kursziel, 5. November"
-    },
-    {
-     "date": "2026-09-04",
-     "video_id": "u0-oaApCPpE",
-     "url": "https://www.youtube.com/watch?v=u0-oaApCPpE&t=0s",
-     "channel": "BerneckerTV",
-     "kategorie": "fundamental",
-     "note": "Der Host erwartet den Release von GTA 6 am 19. November und hält einen kumulierten Umsatz von 35 bis 50 Milliarden US-Dollar für möglich. Nach der Korrektur sei die Aktie günstiger bewertet; Analyste…",
-     "einordnung": "Meine Einordnung: Die Aktie bietet erhebliches operatives Potenzial, aber ein großer Teil der Zukunftsfantasie dürfte bereits im Kurs stecken. Entscheidend ist daher weniger der bloße Erfolg des Spie…",
-     "figures": "GTA 6 soll am 19. November erscheinen; GTA 5 verkaufte sich 230 Millionen Mal; für GTA 6 werden Preise von 80 beziehungsweise 100 US-Dollar genannt; Analystenziele: 300 US-Dollar bei Wedbush und 280…"
     }
    ]
   },
@@ -14503,88 +14615,6 @@
      "kategorie": "news",
      "note": "Centene, ein Krankenversicherer, legte nach dem Wahlsieg der Demokraten deutlich zu.",
      "einordnung": "Die Reaktion zeigt eine politische Sektorrotation, nicht zwingend eine Veränderung der operativen Ertragskraft. Bei Krankenversicherern können Änderungen der staatlichen Gesundheitsprogramme die Gewi…"
-    }
-   ]
-  },
-  "DHL.DE": {
-   "name": "DHL Group",
-   "auftritte": [
-    {
-     "date": "2026-11-09",
-     "video_id": "mrV7Oatlozw",
-     "url": "https://www.youtube.com/watch?v=mrV7Oatlozw&t=497s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "DHL Group meldete robuste Zahlen, enttäuschte beim Free Cashflow jedoch wegen der Belastungen durch US-Zölle. Ohne diese Zollbelastungen hätten die Ergebnisse laut Host über den Erwartungen gelegen.",
-     "einordnung": "Der Fall zeigt die hohe Sensibilität des Logistikgeschäfts für Handelshemmnisse und grenzüberschreitende Kosten. Operative Stärke und ein enttäuschender Cashflow können bei einem Logistiker kurzfrist…"
-    },
-    {
-     "date": "2026-10-20",
-     "video_id": "qV0UIKOOY7c",
-     "url": "https://www.youtube.com/watch?v=qV0UIKOOY7c&t=1169s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "DHL meldet starke Zahlen für das dritte Quartal, hebt die Jahresprognose an und profitiert laut Host von Problemen in den Lieferketten.",
-     "einordnung": "DHL liefert im Gegensatz zu den hoch bewerteten KI-Werten einen klassischen Ergebnis- und Cashflow-Beleg. Die Kombination aus Wachstum, Prognoseanhebung und hoher Cashflow-Generierung ist im aktuelle…",
-     "figures": "Umsatz plus 12 Prozent auf 22,6 Milliarden Euro; EBIT plus 16 Prozent auf 1,7 Milliarden Euro; EBIT-Prognose über 7 Milliarden Euro; Free Cashflow über 3,2 Milliarden Euro"
-    },
-    {
-     "date": "2026-10-19",
-     "video_id": "csVCxBeER-0",
-     "url": "https://www.youtube.com/watch?v=csVCxBeER-0&t=1154s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "DHL meldete solide Quartalszahlen mit zweistelligem Umsatz- und EBIT-Wachstum und hob die Prognose an. Trotzdem gab die Aktie nach anfänglichen Gewinnen nach; charttechnisch bleibt die Unterstützung…",
-     "einordnung": "Die negative Kursreaktion trotz besserer Zahlen zeigt, dass der Markt bereits hohe Erwartungen eingepreist haben kann. Charttechnisch liegt hier ein klar definiertes Entscheidungsniveau vor, während…",
-     "figures": "Quartalsumsatz 22,6 Mrd. € beziehungsweise +12 %; Konzern-EBIT 1,7 Mrd. € beziehungsweise +16 %; EBIT-Prognose über 7 Mrd. €, zuvor über 6,1 Mrd. €; im Zahlenblock zusätzlich EBIT-Prognose 6,4 Mrd. €…"
-    },
-    {
-     "date": "2026-10-09",
-     "video_id": "d_0ExwDRTuU",
-     "url": "https://www.youtube.com/watch?v=d_0ExwDRTuU&t=375s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "DHL Group wurde in einem positiven Analystenranking als 'Positive Catalyst' auf die Empfehlungsliste gesetzt; zugleich wurde das Kursziel angehoben.",
-     "einordnung": "Das ist ein konstruktives Signal, bleibt aber zunächst eine Analystenindikation und kein Beweis für eine operative Trendwende. Positiv ist vor allem, dass DHL im schwachen Marktumfeld einen eigenen K…"
-    },
-    {
-     "date": "2026-10-02",
-     "video_id": "JgUJN3izL5s",
-     "url": "https://www.youtube.com/watch?v=JgUJN3izL5s&t=775s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "fundamental",
-     "note": "DHL Group wird positiv bewertet, insbesondere wegen des Ausbaus des Paketautomatennetzes durch eine Übernahme. Bis 2030 soll das Netz auf 50.000 Automaten wachsen.",
-     "einordnung": "DHL verbindet mit dem Ausbau der Automaten ein strukturelles Digitalisierungsthema mit der wachsenden Bedeutung effizienter Zustellmodelle. Das positive Votum ist plausibel, bleibt aber davon abhängi…",
-     "figures": "Kursziel 64 Euro, Stopp 42 Euro, Ziel von 50.000 Paketautomaten bis 2030"
-    },
-    {
-     "date": "2026-08-13",
-     "video_id": "mH0gLyCp4xk",
-     "url": "https://www.youtube.com/watch?v=mH0gLyCp4xk&t=459s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Analysten stufen DHL Group auf 'Neutral' zurück, nachdem die Aktie von knapp über 40 auf nahezu 60 Euro gestiegen ist. Vorbörslich lag der Wert 1,5 Prozent im Minus.",
-     "einordnung": "Die Abstufung ist vor allem eine Bewertungs- und Momentum-Bremse, kein Beleg für einen operativen Einbruch. Nach dem kräftigen Anstieg genügt bereits ein weniger optimistischer Analystenton, um kurzf…",
-     "figures": "Anstieg von knapp über 40 auf nahezu 60 Euro; vorbörslich minus 1,5 Prozent"
-    },
-    {
-     "date": "2026-08-05",
-     "video_id": "EGrlj8Bmvr0",
-     "url": "https://www.youtube.com/watch?v=EGrlj8Bmvr0&t=1006s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Die Aktie fällt trotz sauberer Zahlen um 2,4 %. Umsatz und Ergebnis wachsen deutlich, die operative Marge verbessert sich und der Aktienrückkauf wird ausgeweitet. Goldman Sachs sieht ein Kursziel von…",
-     "einordnung": "Die operative Verbesserung ist überzeugend, wird aber bereits mit einem Bewertungsaufschlag gegenüber der eigenen Historie bezahlt. Der Kursrückgang trotz guter Zahlen ist daher eher eine Bewertungs-…",
-     "figures": "Umsatz +13 % auf 22 Mrd. Euro; EBIT +30 % auf 1,9 Mrd. Euro; Nettogewinn +25 % auf 1 Mrd. Euro; EBIT-Marge 8,3 %, zuvor 7,2 %; Free Cashflow 3 Mrd. Euro im Jahr 2026; Aktienrückkauf 6,5 Mrd. Euro; Go…"
-    },
-    {
-     "date": "2026-07-31",
-     "video_id": "SQ7RGehrHSw",
-     "url": "https://www.youtube.com/watch?v=SQ7RGehrHSw&t=474s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Der Host sieht die Logistikbranche gut aufgestellt. Positive Zahlen von UPS stützen dabei auch die Einschätzung für DHL Group.",
-     "einordnung": "Die Ableitung von UPS auf DHL ist als Sektorindikator plausibel, ersetzt aber keine Prüfung der regionalen Nachfrage, der Frachtpreise und der Margenentwicklung bei DHL. Positiv ist vor allem die Bra…"
     }
    ]
   },
