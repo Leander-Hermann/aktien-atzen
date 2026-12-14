@@ -1,6 +1,222 @@
 {
- "updated": "2026-12-13T19:33:04.438818+00:00",
+ "updated": "2026-12-14T07:34:26.864061+00:00",
  "videos": [
+  {
+   "channel": "Der Aktionär - Märkte am Morgen",
+   "playlist": "Märkte am Morgen",
+   "id": "oJ7ivY7_YAs",
+   "title": "Märkte am Morgen: Öl, Oracle, Strategy, Bayer, Lufthansa, TUI, Daimler Truck, Zalando, Puma",
+   "date": "20261214",
+   "url": "https://www.youtube.com/watch?v=oJ7ivY7_YAs",
+   "thumbnail": "https://i.ytimg.com/vi/oJ7ivY7_YAs/hqdefault.jpg",
+   "summarized_at": "2026-12-14T07:34:26.863864+00:00",
+   "summary": "Der DAX hat eine schwache Woche hinter sich und schloss am Freitag bei 25.315 Punkten, während die US-Technologiewerte und wichtige asiatische Börsen eine Gegenbewegung zeigten. Im Mittelpunkt stehen sinkende Ölpreise, deren Nachhaltigkeit wegen der geopolitischen Risiken im Nahen Osten offen bleibt. Bei den Einzelwerten reicht die Spanne von KI- und Bitcoin-Skepsis bei Oracle und Strategy bis zu charttechnischen Chancen bei Daimler Truck und Zalando sowie einer Belastung für Puma.",
+   "items": [
+    {
+     "name": "Öl",
+     "ticker": "BZ=F",
+     "note": "Der Host führt den deutlichen Rückgang der Ölpreise auf Entspannungssignale im Nahen Osten, einen Regierungswechsel in Israel sowie bessere als befürchtete Füllmengen und Förderwege laut Internationaler Energieagentur zurück.",
+     "figures": "Brent aktuell laut Marktdaten 83,63 US-Dollar, Tagesveränderung -1,34 Prozent",
+     "tip": "Der Host warnt vor zu früher Freude, da noch kein endgültiger Frieden erreicht ist.",
+     "einordnung": "Der Preisrückgang entlastet zunächst Transport- und energieintensive Unternehmen. Die Nachrichtenlage bleibt jedoch fragil, sodass geopolitische Risikoprämien jederzeit zurückkehren können.",
+     "detail": "Die Ursache-Wirkungskette ist klar: Weniger befürchtete Angebotsausfälle senken die Risikoprämie, und ein niedrigerer Ölpreis verbessert zugleich die Margen von Airlines. Der Bärenpunkt bleibt die Möglichkeit einer abrupten Angebotsstörung; Tages-News berichten von drei nach Minentreffern lahmgelegten Tankern bei Hormus, wobei die Angaben teilweise unbestätigt sind. Zusätzlich deutete Trump eine mögliche Offensive gegen Iran an. Damit steht die aktuelle Ölberuhigung auf geopolitisch dünnem Eis.",
+     "cross_refs": [
+      {
+       "typ": "news",
+       "quelle": "Tages-News",
+       "url": "",
+       "bezug": "Berichtet wird über mögliche Störungen des Tankerverkehrs bei Hormus sowie über eine angedeutete mögliche Offensive gegen Iran, was den Ölpreis wieder unter Aufwärtsdruck setzen könnte."
+      }
+     ],
+     "chart_info": "",
+     "kategorie": "makro",
+     "sec": 68,
+     "t": "01:08",
+     "tlink": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=68s",
+     "tv_symbol": "TVC:UKOIL"
+    },
+    {
+     "name": "US-Indizes",
+     "ticker": null,
+     "note": "Die US-Börsen zeigen ein gemischtes Bild: Der Nasdaq 100 erholte sich deutlich, während der Dow Jones leicht nachgab. Der Host verweist zugleich auf schwache Dezember-Bilanzen und ein technisches Verkaufssignal durch die Kreuzung des gleitenden 50- und 200-Tage-Durchschnitts.",
+     "figures": "S&P 500 seit Jahresbeginn +3,2 Prozent, im Dezember -3,8 Prozent; Dow Jones seit Jahresbeginn +1,9 Prozent, im Dezember -3,6 Prozent; Nasdaq seit Jahresbeginn +4,2 Prozent, im Dezember -2,8 Prozent; Nasdaq-100-Future laut Marktdaten 26.485 Punkte, +0,62 Prozent; S&P-500-Future 7.118 Punkte, +0,69 Prozent",
+     "tip": "Das technische Verkaufssignal sollte beachtet werden.",
+     "einordnung": "Die Erholung der Futures wirkt zunächst wie eine Gegenbewegung innerhalb eines angeschlagenen Dezemberverlaufs. Besonders bei Technologiewerten treffen hohe Erwartungen auf Zins- und Investitionsrisiken.",
+     "detail": "Die Divergenz zwischen freundlichen Futures und schwacher Monatsbilanz ist typisch für eine nervöse Marktphase: Gute Einzelnachrichten lösen Käufe aus, ändern aber noch nicht automatisch den übergeordneten Trend. Die Tages-News verweisen zudem auf Zinssorgen an der US-Anleihekurve und eine eher technische Erholung der Tech-Aktien in Asien. Das spricht gegen eine vorbehaltlose Rückkehr der Risikofreude.",
+     "cross_refs": [
+      {
+       "typ": "news",
+       "quelle": "Tages-News",
+       "url": "",
+       "bezug": "Zinssorgen an der US-Anleihekurve und die Tech-Erholung in Asien werden als zentrale Einflussfaktoren für die aktuelle Marktbewegung genannt."
+      }
+     ],
+     "chart_info": "",
+     "kategorie": "chartanalyse",
+     "sec": 225,
+     "t": "03:45",
+     "tlink": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=225s"
+    },
+    {
+     "name": "Oracle",
+     "ticker": "ORCL",
+     "note": "Oracle steht vor der Veröffentlichung seiner Zahlen nach US-Börsenschluss. Im Mittelpunkt stehen die hohen KI-Investitionen und die Frage, ob sich dieser Kapitaleinsatz tatsächlich auszahlt; die Aktie zählt laut Host zu den größeren Verlierern des Jahres.",
+     "figures": "",
+     "tip": "",
+     "einordnung": "Bei Oracle ist der Markt weniger an der bloßen Umsatzentwicklung als an der Rendite der KI-Investitionen interessiert. Gute Zahlen könnten daher trotzdem enttäuschen, wenn der Ausblick den hohen Kapitaleinsatz nicht rechtfertigt.",
+     "detail": "Oracle befindet sich in einem klassischen Investitionszyklus: Erst steigen die Ausgaben für Rechenzentren und Infrastruktur, später muss die Nachfrage diese Vorleistungen in Ergebnis und Cashflow übersetzen. Der Bull-Case setzt voraus, dass die KI-Nachfrage die Kapazität schnell auslastet; der Bear-Case sieht Überkapazitäten, steigende Finanzierungskosten und einen längeren Rückflusszeitraum. Der Host macht damit implizit die Investitionsrendite zum entscheidenden Prüfstein der Zahlen.",
+     "cross_refs": [],
+     "chart_info": "",
+     "kategorie": "fundamental",
+     "sec": 381,
+     "t": "06:21",
+     "tlink": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=381s",
+     "tv_symbol": ""
+    },
+    {
+     "name": "Strategy",
+     "ticker": "MSTR",
+     "note": "Strategy leidet unter dem Bitcoin-Absturz. Michael Saylor kauft nach Einschätzung des Hosts nur noch kleinere Bestände zu, was als Hinweis auf fehlende Liquidität oder nachlassendes Vertrauen gewertet wird.",
+     "figures": "",
+     "tip": "",
+     "einordnung": "Strategy bleibt ein gehebeltes Bitcoin-Engagement und ist daher deutlich schwankungsanfälliger als der zugrunde liegende Bitcoin selbst. Kleinere Zukäufe sind für sich genommen kein belastbares Signal, zeigen aber, wie stark die Finanzierungsbedingungen die Strategie beeinflussen.",
+     "detail": "Der zentrale Mechanismus ist die Abhängigkeit zwischen Aktienkurs, Kapitalaufnahme und Bitcoin-Käufen: Fällt die Aktie, wird neues Kapital tendenziell teurer und die Möglichkeit weiterer Käufe eingeschränkt. Das verstärkt die prozyklische Wirkung. Der Bull-Case beruht auf einer Bitcoin-Erholung und wieder besseren Finanzierungsmöglichkeiten; der Bear-Case auf weiterem Kursdruck, Verwässerung oder einer Reduzierung der Kaufaktivität.",
+     "cross_refs": [],
+     "chart_info": "",
+     "kategorie": "fundamental",
+     "sec": 419,
+     "t": "06:59",
+     "tlink": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=419s",
+     "tv_symbol": ""
+    },
+    {
+     "name": "DAX",
+     "ticker": "^GDAXI",
+     "note": "Der DAX beendete die vergangene Woche 2,3 Prozent tiefer und rutschte am Freitag zeitweise unter 24.900 Punkte. Der Schlussstand lag bei 25.315 Punkten, heute wird ein schwächerer Start erwartet; zugleich ist der deutsche Leitindex weniger technologieabhängig als die US-Börsen.",
+     "figures": "Woche -2,3 Prozent; Freitag zeitweise unter 24.900 Punkten; Schlussstand laut Host 25.315 Punkte, laut Marktdaten 25.316 Punkte; Tagesveränderung -1,13 Prozent; seit Jahresbeginn +3,4 Prozent; Dezember -0,5 Prozent",
+     "tip": "",
+     "einordnung": "Die relative Robustheit auf Monatssicht darf nicht überbewertet werden, denn der Wochendruck zeigt eine klare Abkühlung. Die geringere Technologiegewichtung schützt zwar vor einem reinen KI-Ausverkauf, macht den DAX aber stärker von Industrie-, Auto- und Konjunkturwerten abhängig.",
+     "detail": "Die unterschiedliche Struktur erklärt, warum der DAX nicht eins zu eins dem Nasdaq folgt: Seine Entwicklung hängt stärker an zyklischer Industrie und globalem Welthandel. Das kann bei sinkenden Energiepreisen helfen, wenn dadurch Kosten sinken, bleibt aber bei einer Konjunkturabkühlung ein Risiko. Der Markt befindet sich damit zwischen einer noch positiven Jahresbilanz und einer kurzfristig deutlich vorsichtigeren Positionierung.",
+     "cross_refs": [],
+     "chart_info": "",
+     "kategorie": "chartanalyse",
+     "sec": 465,
+     "t": "07:45",
+     "tlink": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=465s",
+     "tv_symbol": "XETR:DAX"
+    },
+    {
+     "name": "Bayer",
+     "ticker": "BAYN.DE",
+     "note": "Bayer war zuletzt einer der größeren Gewinner im DAX und wird vom Host als ordentlich bewertet eingeschätzt. Ob man der Aktie auf dem erhöhten Niveau noch hinterherlaufen müsse, stellt er jedoch infrage.",
+     "figures": "",
+     "tip": "Der Host rät, nicht mehr hinterherzulaufen und zunächst abzuwarten.",
+     "einordnung": "Nach einer starken Erholung ist das Chance-Risiko-Verhältnis naturgemäß weniger komfortabel als am Ausgangspunkt der Bewegung. Eine solide Bewertung allein ist kein Grund, einem bereits gelaufenen Kurs kurzfristig nachzusetzen.",
+     "detail": "",
+     "cross_refs": [],
+     "chart_info": "",
+     "kategorie": "chartanalyse",
+     "sec": 516,
+     "t": "08:36",
+     "tlink": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=516s",
+     "tv_symbol": "XETR:BAYN"
+    },
+    {
+     "name": "Lufthansa",
+     "ticker": "LHA.DE",
+     "note": "Lufthansa profitiert von sinkenden Ölpreisen, weil Kerosin einen wesentlichen Kostenfaktor darstellt. Der Host beobachtet eine ähnliche positive Reaktion auch bei US-Fluggesellschaften.",
+     "figures": "",
+     "tip": "",
+     "einordnung": "Der Ölpreis ist für Airlines ein wichtiger Margenhebel, aber kein alleiniger Kurstreiber. Auslastung, Ticketpreise, Währung und die Absicherung des Kerosinbedarfs können den unmittelbaren Vorteil deutlich abschwächen.",
+     "detail": "Der positive Börsenimpuls entsteht, weil ein niedrigerer Treibstoffpreis direkt auf die Kostenbasis zielt. Allerdings wird der Vorteil bei vielen Fluggesellschaften durch Hedging zeitlich verzögert sichtbar; zudem kann ein schwächeres konjunkturelles Umfeld die Nachfrage und die Ticketpreise belasten. Für Lufthansa ist der Ölpreis daher eher ein Rückenwind als eine vollständige Investmentthese.",
+     "cross_refs": [],
+     "chart_info": "",
+     "kategorie": "news",
+     "sec": 538,
+     "t": "08:58",
+     "tlink": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=538s",
+     "tv_symbol": "XETR:LHA"
+    },
+    {
+     "name": "TUI",
+     "ticker": "TUI1.DE",
+     "note": "TUI profitiert indirekt von sinkenden Ölpreisen und vom bevorstehenden Sommerprogramm. Die Aktie hat sich zuletzt positiv entwickelt.",
+     "figures": "",
+     "tip": "",
+     "einordnung": "Bei TUI wirkt der Ölpreis über Flug- und Transportkosten, während die Buchungslage und die Preissetzungsmacht für die operative Entwicklung entscheidender bleiben. Der saisonale Ausblick stützt das Sentiment, beseitigt aber nicht die Zyklik des Reisegeschäfts.",
+     "detail": "Der Markt preist bei Reiseveranstaltern häufig früh die kommende Sommersaison ein. Sinkende Treibstoffkosten können die Profitabilität verbessern, sofern TUI den Vorteil nicht vollständig über niedrigere Preise an die Kunden weitergeben muss. Das positive Bild bleibt deshalb abhängig von Nachfrage, Kapazitätsauslastung und der Fähigkeit, höhere Reisepreise durchzusetzen.",
+     "cross_refs": [],
+     "chart_info": "",
+     "kategorie": "news",
+     "sec": 573,
+     "t": "09:33",
+     "tlink": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=573s",
+     "tv_symbol": "XETR:TUI1"
+    },
+    {
+     "name": "Daimler Truck",
+     "ticker": "DTG.DE",
+     "note": "Daimler Truck ist im Dezember der große Gewinner und stieg laut Host von 40 auf 45 Euro. Bei einem Ausbruch über 46 Euro könnte sich der Weg bis 50 Euro öffnen.",
+     "figures": "Dezember +8 Prozent; Kursanstieg von 40 auf 45 Euro; Ausbruchsschwelle 46 Euro; Ziel 50 Euro",
+     "tip": "Der Host sieht bei einem Ausbruch über 46 Euro Potenzial bis 50 Euro und weist darauf hin, dass sich die Bewegung mit Derivaten stärker hebeln lässt, allerdings bei höherem Risiko.",
+     "einordnung": "Das Chartbild ist konstruktiv, aber nach einem Anstieg von 40 auf 45 Euro steigt auch das Rückschlagrisiko an einer Ausbruchsschwelle. Entscheidend wäre, ob ein Sprung über 46 Euro von anhaltendem Volumen und einem tragfähigen Konjunkturausblick begleitet wird.",
+     "detail": "Die Marke von 46 Euro fungiert als technischer Entscheidungspunkt: Ein Überwinden würde Anschlusskäufe und eine Neubewertung des kurzfristigen Trends auslösen, ein Scheitern dagegen Gewinnmitnahmen nach dem starken Dezemberanstieg. Fundamental bleibt Daimler Truck ein zyklischer Nutzfahrzeugwert, dessen Perspektive von Investitionsbereitschaft, Transportvolumen und regionalen Lkw-Märkten abhängt. Der Derivatehinweis erhöht die Hebelwirkung in beide Richtungen und ist deshalb kein Ersatz für eine Bestätigung des Ausbruchs.",
+     "cross_refs": [],
+     "chart_info": "",
+     "kategorie": "chartanalyse",
+     "sec": 635,
+     "t": "10:35",
+     "tlink": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=635s",
+     "tv_symbol": "XETR:DTG"
+    },
+    {
+     "name": "Zalando",
+     "ticker": "ZAL.DE",
+     "note": "Zalando hat sich in den vergangenen Wochen verbessert und bewegt sich in Richtung 30 Euro. Der Host sieht bei einem Sprung über diese Marke plus 3 Prozent Potenzial in Richtung 35 bis 36 Euro, verweist aber auf den intensiven Wettbewerb und den Kostendruck.",
+     "figures": "Ausbruch über 30 Euro plus 3 Prozent; mögliches Kursziel 35 bis 36 Euro",
+     "tip": "Der Host empfiehlt abzuwarten. Ein Kaufsignal sieht er erst bei einem Sprung über 30 Euro zuzüglich 3 Prozent; danach sei ein Anstieg auf 35 bis 36 Euro möglich.",
+     "einordnung": "Die charttechnische Schwelle ist klar definiert, doch der fundamentale Wettbewerb begrenzt die Fehlertoleranz. Ein Ausbruch wäre erst dann überzeugender, wenn er nicht nur vom Gesamtmarkt, sondern auch von einer stabileren Kosten- und Margenentwicklung getragen wird.",
+     "detail": "Bei Zalando treffen Plattformvorteile und Skaleneffekte auf hohen Wettbewerbsdruck, der sich vor allem bei Marketing, Logistik und Preisen zeigt. Der technische Ansatz des Hosts setzt voraus, dass die Marke von 30 Euro genügend Nachfrage bündelt und dadurch Anschlusskäufe auslöst. Der Bullenfall ist ein verbessertes Konsumumfeld mit steigender Profitabilität; der Bärenfall besteht in anhaltendem Preisdruck, hohen Retouren- und Akquisitionskosten sowie einer fehlenden Bestätigung des Ausbruchs.",
+     "cross_refs": [],
+     "chart_info": "",
+     "kategorie": "chartanalyse",
+     "sec": 673,
+     "t": "11:13",
+     "tlink": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=673s",
+     "tv_symbol": "XETR:ZAL"
+    },
+    {
+     "name": "Puma",
+     "ticker": "PUM.DE",
+     "note": "Puma musste eine Abschreibung von 30 Millionen Euro auf einen Lizenznehmer verbuchen. Dadurch fällt das operative Ergebnis schlechter aus als erwartet.",
+     "figures": "Abschreibung 30 Millionen Euro",
+     "tip": "Der Host rät abzuwarten, ob die Markenstärke hält.",
+     "einordnung": "Die Abschreibung ist zunächst ein konkreter Ergebnisschock, wichtiger ist aber die Frage, ob sie ein isolierter Sonderfall oder ein Symptom schwächerer Marken- und Vertriebskraft ist. In einem ohnehin umkämpften Sportartikelmarkt sollte die operative Trendwende belastbar bestätigt werden.",
+     "detail": "Eine Abschreibung belastet das Ergebnis unmittelbar, muss aber von einem dauerhaften Mittelabfluss unterschieden werden. Für die Börsenbewertung entscheidend ist daher, ob die zugrunde liegende Geschäftsbeziehung künftig weniger Ertrag liefert und ob Puma dies durch eigene Markenstärke und effizienteren Vertrieb kompensieren kann. Der Host verschiebt den Fokus folgerichtig von der einmaligen Zahl auf die Nachhaltigkeit der Marke.",
+     "cross_refs": [],
+     "chart_info": "",
+     "kategorie": "fundamental",
+     "sec": 732,
+     "t": "12:12",
+     "tlink": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=732s",
+     "tv_symbol": "XETR:PUM"
+    }
+   ],
+   "macro": [
+    {
+     "text": "Sinkende Ölpreise entlasten zunächst Airlines und andere energieintensive Branchen, doch mögliche Störungen des Tankerverkehrs bei Hormus und eine denkbare Eskalation mit Iran halten das geopolitische Aufwärtsrisiko für den Ölpreis aufrecht.",
+     "sec": 68,
+     "t": "01:08",
+     "tlink": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=68s"
+    },
+    {
+     "text": "Hohe Zinsen, geopolitische Konflikte und Zweifel an der Rendite des KI-Investitionszyklus belasten die US-Indizes, deren Dezemberbilanz trotz der aktuellen Tech-Erholung deutlich negativ ist.",
+     "sec": 225,
+     "t": "03:45",
+     "tlink": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=225s"
+    }
+   ]
+  },
   {
    "channel": "onvista",
    "playlist": "Börse & Märkte LIVE",
