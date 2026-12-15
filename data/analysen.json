@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "generated_at": "2026-12-15T07:33:08+00:00",
+  "generated_at": "2026-12-15T19:33:29+00:00",
   "status": "partial",
   "schema_version": "1.0",
   "quellen": [
@@ -12,6 +12,19 @@
   ]
  },
  "analysen": [
+  {
+   "id": "lynx-rss-2cff72db508b",
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "veroeffentlicht": "2026-12-15T15:57:50+00:00",
+   "autor": "Tobias Krieg",
+   "kategorie": "Aktienanalysen",
+   "quelle": {
+    "name": "LYNX",
+    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
+    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/nvidia-aktie/nvidia-analyse/#nvidia-wird-die-sache-langsam-bedenklich"
+   }
+  },
   {
    "id": "lynx-rss-5e1fa55fdebf",
    "symbol": "NBIS",
