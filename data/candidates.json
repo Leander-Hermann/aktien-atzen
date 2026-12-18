@@ -1,8 +1,8 @@
 {
   "_meta": {
     "schema_version": "1.1",
-    "generated_at": "2026-12-17T10:29:32.001355Z",
-    "trading_day": "2026-12-16",
+    "generated_at": "2026-12-18T10:10:42.604305Z",
+    "trading_day": "2026-12-17",
     "status": "fresh",
     "partial": false,
     "ranking_basis": "setup_readiness_v1",
@@ -15,7 +15,7 @@
     "contact_url": "https://leander-hermann.github.io/aktien-atzen/",
     "methodology": "Regelbasiertes Setup-Readiness-Ranking aus Point-in-time-Marktdaten; keine individuelle Eignungsprüfung. Die Beobachtungszone liegt am nächsten technischen Referenzniveau unter dem Kurs (Unterstützung, Fibonacci-Retracement, Volumen-Schwerpunkt oder gleitender Durchschnitt – je nachdem, welches am höchsten liegt) mit einer Bandbreite von einem Viertel der durchschnittlichen Tagesschwankung (ATR); der Stop-Loss liegt 1,25 ATR darunter, das Kursziel mindestens beim doppelten Chance-Risiko-Verhältnis darüber oder – falls vorhanden – am nächsten früheren Kurswiderstand. Die zusätzlich im Chart gezeigten Fibonacci-Extension-Linien (1,0/1,272/1,618 einer Auf-Ab-Auf-Kursbewegung) sind eine ergänzende Orientierung aus demselben Regelwerk, nicht die Grundlage des Kursziels. Alle Werte sind feste Ergebnisse eines vorab veröffentlichten Regelwerks auf historischen Kursverläufen – keine Vorhersage, keine Erfolgsgarantie.",
     "interests": "Der Betreiber hält derzeit eigene Long-Positionen in AMD und NVIDIA. Die Auswahl und Reihenfolge der Beobachtungskandidaten werden regelbasiert und unabhängig von diesen Positionen ermittelt. Die Positionen werden als mögliche Interessen offengelegt.",
-    "as_of": "2026-12-17T10:29:32.001355Z"
+    "as_of": "2026-12-18T10:10:42.604305Z"
   },
   "items": [
     {
@@ -23,13 +23,13 @@
       "ticker": "ABBV",
       "name": "AbbVie Inc.",
       "sector": "Health Care",
-      "as_of": "2026-12-16T14:30:00Z",
+      "as_of": "2026-12-17T14:30:00Z",
       "quote": {
-        "price": 284.5,
+        "price": 284.88,
         "currency": "USD",
         "source": "yahoo",
         "source_url": "https://finance.yahoo.com/quote/ABBV",
-        "as_of": "2026-12-16T14:30:00Z"
+        "as_of": "2026-12-17T14:30:00Z"
       },
       "setup": {
         "type": "trend_pullback_v1",
@@ -51,10 +51,10 @@
       },
       "interest_status": "none_declared",
       "levels": {
-        "entry_low": 281.68,
-        "entry_high": 284.5,
-        "stop": 273.22,
-        "target": 307.05,
+        "entry_low": 281.7,
+        "entry_high": 284.88,
+        "stop": 273.34,
+        "target": 307.97,
         "horizon_sessions": 30,
         "fib": {
           "anchors": {
@@ -90,16 +90,226 @@
     },
     {
       "rank": 2,
-      "ticker": "TXN",
-      "name": "Texas Instruments Incorporated",
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
       "sector": "Information Technology",
-      "as_of": "2026-12-16T14:30:00Z",
+      "as_of": "2026-12-17T14:30:00Z",
       "quote": {
-        "price": 273.26,
+        "price": 507.18,
         "currency": "USD",
         "source": "yahoo",
-        "source_url": "https://finance.yahoo.com/quote/TXN",
-        "as_of": "2026-12-16T14:30:00Z"
+        "source_url": "https://finance.yahoo.com/quote/AMD",
+        "as_of": "2026-12-17T14:30:00Z"
+      },
+      "setup": {
+        "type": "trend_pullback_v1",
+        "readiness": "in_zone",
+        "distance_to_zone_pct": 0.0
+      },
+      "rule_hits": [
+        "weekly_uptrend",
+        "above_ma200",
+        "support_near"
+      ],
+      "risk_flags": [
+        "data_partial",
+        "earnings_date_unverified"
+      ],
+      "data_quality": {
+        "status": "partial",
+        "warnings_count": 8
+      },
+      "interest_status": "position_or_interest",
+      "levels": {
+        "entry_low": 493.2,
+        "entry_high": 507.18,
+        "stop": 446.21,
+        "target": 629.12,
+        "horizon_sessions": 30,
+        "fib": {
+          "anchors": {
+            "a": {
+              "date": "2026-09-03",
+              "price": 440.5
+            },
+            "b": {
+              "date": "2026-10-06",
+              "price": 658.52
+            },
+            "c": {
+              "date": "2026-10-22",
+              "price": 502.6
+            }
+          },
+          "extensions": [
+            {
+              "ratio": 1.0,
+              "price": 720.62
+            },
+            {
+              "ratio": 1.272,
+              "price": 779.92
+            },
+            {
+              "ratio": 1.618,
+              "price": 855.36
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "ticker": "SBUX",
+      "name": "Starbucks Corporation",
+      "sector": "Consumer Discretionary",
+      "as_of": "2026-12-17T14:30:00Z",
+      "quote": {
+        "price": 102.78,
+        "currency": "USD",
+        "source": "yahoo",
+        "source_url": "https://finance.yahoo.com/quote/SBUX",
+        "as_of": "2026-12-17T14:30:00Z"
+      },
+      "setup": {
+        "type": "trend_pullback_v1",
+        "readiness": "in_zone",
+        "distance_to_zone_pct": 0.0
+      },
+      "rule_hits": [
+        "weekly_uptrend",
+        "above_ma200",
+        "support_near"
+      ],
+      "risk_flags": [
+        "data_partial",
+        "earnings_date_unverified"
+      ],
+      "data_quality": {
+        "status": "partial",
+        "warnings_count": 8
+      },
+      "interest_status": "none_declared",
+      "levels": {
+        "entry_low": 102.02,
+        "entry_high": 102.78,
+        "stop": 98.7,
+        "target": 110.94,
+        "horizon_sessions": 30,
+        "fib": {
+          "anchors": {
+            "a": {
+              "date": "2026-10-08",
+              "price": 87.35
+            },
+            "b": {
+              "date": "2026-11-05",
+              "price": 111.5
+            },
+            "c": {
+              "date": "2026-11-20",
+              "price": 102.68
+            }
+          },
+          "extensions": [
+            {
+              "ratio": 1.0,
+              "price": 126.83
+            },
+            {
+              "ratio": 1.272,
+              "price": 133.4
+            },
+            {
+              "ratio": 1.618,
+              "price": 141.75
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "ticker": "MA",
+      "name": "Mastercard Incorporated",
+      "sector": "Financials",
+      "as_of": "2026-12-17T14:30:00Z",
+      "quote": {
+        "price": 645.77,
+        "currency": "USD",
+        "source": "yahoo",
+        "source_url": "https://finance.yahoo.com/quote/MA",
+        "as_of": "2026-12-17T14:30:00Z"
+      },
+      "setup": {
+        "type": "trend_pullback_v1",
+        "readiness": "in_zone",
+        "distance_to_zone_pct": 0.0
+      },
+      "rule_hits": [
+        "weekly_uptrend",
+        "above_ma200",
+        "support_near"
+      ],
+      "risk_flags": [
+        "data_partial",
+        "earnings_date_unverified"
+      ],
+      "data_quality": {
+        "status": "partial",
+        "warnings_count": 11
+      },
+      "interest_status": "none_declared",
+      "levels": {
+        "entry_low": 641.5,
+        "entry_high": 645.77,
+        "stop": 625.32,
+        "target": 686.68,
+        "horizon_sessions": 30,
+        "fib": {
+          "anchors": {
+            "a": {
+              "date": "2026-10-28",
+              "price": 605.0
+            },
+            "b": {
+              "date": "2026-11-16",
+              "price": 668.31
+            },
+            "c": {
+              "date": "2026-11-20",
+              "price": 624.11
+            }
+          },
+          "extensions": [
+            {
+              "ratio": 1.0,
+              "price": 687.42
+            },
+            {
+              "ratio": 1.272,
+              "price": 704.64
+            },
+            {
+              "ratio": 1.618,
+              "price": 726.55
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "ticker": "COP",
+      "name": "ConocoPhillips",
+      "sector": "Energy",
+      "as_of": "2026-12-17T14:30:00Z",
+      "quote": {
+        "price": 127.07,
+        "currency": "USD",
+        "source": "yahoo",
+        "source_url": "https://finance.yahoo.com/quote/COP",
+        "as_of": "2026-12-17T14:30:00Z"
       },
       "setup": {
         "type": "trend_pullback_v1",
@@ -121,248 +331,38 @@
       },
       "interest_status": "none_declared",
       "levels": {
-        "entry_low": 268.99,
-        "entry_high": 273.26,
-        "stop": 251.65,
-        "target": 316.47,
+        "entry_low": 126.13,
+        "entry_high": 127.07,
+        "stop": 121.69,
+        "target": 141.62,
         "horizon_sessions": 30,
         "fib": {
           "anchors": {
             "a": {
-              "date": "2026-09-03",
-              "price": 248.13
+              "date": "2026-11-10",
+              "price": 131.12
             },
             "b": {
-              "date": "2026-10-06",
-              "price": 298.75
+              "date": "2026-11-17",
+              "price": 143.55
             },
             "c": {
-              "date": "2026-10-20",
-              "price": 272.01
+              "date": "2026-11-23",
+              "price": 131.76
             }
           },
           "extensions": [
             {
               "ratio": 1.0,
-              "price": 322.63
+              "price": 144.19
             },
             {
               "ratio": 1.272,
-              "price": 336.4
+              "price": 147.57
             },
             {
               "ratio": 1.618,
-              "price": 353.91
-            }
-          ]
-        }
-      }
-    },
-    {
-      "rank": 3,
-      "ticker": "AAPL",
-      "name": "Apple Inc.",
-      "sector": "Information Technology",
-      "as_of": "2026-12-16T14:30:00Z",
-      "quote": {
-        "price": 326.57,
-        "currency": "USD",
-        "source": "yahoo",
-        "source_url": "https://finance.yahoo.com/quote/AAPL",
-        "as_of": "2026-12-16T14:30:00Z"
-      },
-      "setup": {
-        "type": "trend_pullback_v1",
-        "readiness": "near",
-        "distance_to_zone_pct": 0.0
-      },
-      "rule_hits": [
-        "weekly_uptrend",
-        "above_ma200",
-        "support_near"
-      ],
-      "risk_flags": [
-        "data_partial",
-        "earnings_date_unverified"
-      ],
-      "data_quality": {
-        "status": "partial",
-        "warnings_count": 6
-      },
-      "interest_status": "none_declared",
-      "levels": {
-        "entry_low": 324.01,
-        "entry_high": 326.57,
-        "stop": 315.0,
-        "target": 349.72,
-        "horizon_sessions": 30,
-        "fib": {
-          "anchors": {
-            "a": {
-              "date": "2026-11-03",
-              "price": 325.33
-            },
-            "b": {
-              "date": "2026-11-13",
-              "price": 360.83
-            },
-            "c": {
-              "date": "2026-11-20",
-              "price": 340.56
-            }
-          },
-          "extensions": [
-            {
-              "ratio": 1.0,
-              "price": 376.06
-            },
-            {
-              "ratio": 1.272,
-              "price": 385.72
-            },
-            {
-              "ratio": 1.618,
-              "price": 398.0
-            }
-          ]
-        }
-      }
-    },
-    {
-      "rank": 4,
-      "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "sector": "Consumer Discretionary",
-      "as_of": "2026-12-16T14:30:00Z",
-      "quote": {
-        "price": 250.29,
-        "currency": "USD",
-        "source": "yahoo",
-        "source_url": "https://finance.yahoo.com/quote/AMZN",
-        "as_of": "2026-12-16T14:30:00Z"
-      },
-      "setup": {
-        "type": "trend_pullback_v1",
-        "readiness": "near",
-        "distance_to_zone_pct": 0.0
-      },
-      "rule_hits": [
-        "weekly_uptrend",
-        "above_ma200",
-        "support_near"
-      ],
-      "risk_flags": [
-        "data_partial",
-        "earnings_date_unverified"
-      ],
-      "data_quality": {
-        "status": "partial",
-        "warnings_count": 7
-      },
-      "interest_status": "none_declared",
-      "levels": {
-        "entry_low": 247.39,
-        "entry_high": 250.29,
-        "stop": 236.98,
-        "target": 276.91,
-        "horizon_sessions": 30,
-        "fib": {
-          "anchors": {
-            "a": {
-              "date": "2026-10-30",
-              "price": 229.36
-            },
-            "b": {
-              "date": "2026-11-19",
-              "price": 274.0
-            },
-            "c": {
-              "date": "2026-11-25",
-              "price": 235.96
-            }
-          },
-          "extensions": [
-            {
-              "ratio": 1.0,
-              "price": 280.6
-            },
-            {
-              "ratio": 1.272,
-              "price": 292.74
-            },
-            {
-              "ratio": 1.618,
-              "price": 308.19
-            }
-          ]
-        }
-      }
-    },
-    {
-      "rank": 5,
-      "ticker": "KO",
-      "name": "The Coca-Cola Company",
-      "sector": "Consumer Staples",
-      "as_of": "2026-12-16T14:30:00Z",
-      "quote": {
-        "price": 93.14,
-        "currency": "USD",
-        "source": "yahoo",
-        "source_url": "https://finance.yahoo.com/quote/KO",
-        "as_of": "2026-12-16T14:30:00Z"
-      },
-      "setup": {
-        "type": "trend_pullback_v1",
-        "readiness": "near",
-        "distance_to_zone_pct": 0.0
-      },
-      "rule_hits": [
-        "weekly_uptrend",
-        "above_ma200",
-        "support_near"
-      ],
-      "risk_flags": [
-        "data_partial",
-        "earnings_date_unverified"
-      ],
-      "data_quality": {
-        "status": "partial",
-        "warnings_count": 7
-      },
-      "interest_status": "none_declared",
-      "levels": {
-        "entry_low": 92.61,
-        "entry_high": 93.14,
-        "stop": 90.52,
-        "target": 100.56,
-        "horizon_sessions": 30,
-        "fib": {
-          "anchors": {
-            "a": {
-              "date": "2026-11-06",
-              "price": 93.0
-            },
-            "b": {
-              "date": "2026-11-16",
-              "price": 100.56
-            },
-            "c": {
-              "date": "2026-12-03",
-              "price": 93.61
-            }
-          },
-          "extensions": [
-            {
-              "ratio": 1.0,
-              "price": 101.17
-            },
-            {
-              "ratio": 1.272,
-              "price": 103.23
-            },
-            {
-              "ratio": 1.618,
-              "price": 105.84
+              "price": 151.87
             }
           ]
         }
