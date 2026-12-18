@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T06:01:49.419874+00:00",
+ "updated": "2026-12-18T06:01:39.088734+00:00",
  "window": {
-  "from": "2026-12-14",
-  "to": "2027-01-07"
+  "from": "2026-12-15",
+  "to": "2027-01-08"
  },
  "universe_meta": {
   "indizes": [
@@ -22,27 +22,6 @@
  },
  "eintraege": [
   {
-   "date": "2026-12-14",
-   "ticker": "ORCL",
-   "name": "Oracle",
-   "index": "S&P 500",
-   "region": "US",
-   "branche": "Software",
-   "zeit": "amc",
-   "periode": "Q2 FY27",
-   "eps_est": 1.9322,
-   "rev_est": 21741804991,
-   "status": "reported",
-   "eps_act": 2.04,
-   "rev_act": 22089000000,
-   "surprise_pct": 5.58,
-   "reaktion_pct": 9.86,
-   "confirmed": true,
-   "source": "finnhub",
-   "source_url": "https://finance.yahoo.com/quote/ORCL",
-   "as_of": "2026-12-17T06:01:46.718736+00:00"
-  },
-  {
    "date": "2026-12-16",
    "ticker": "NKE",
    "name": "Nike",
@@ -61,7 +40,7 @@
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/NKE",
-   "as_of": "2026-12-17T06:01:46.718736+00:00"
+   "as_of": "2026-12-18T06:01:35.859137+00:00"
   },
   {
    "date": "2026-12-17",
@@ -74,15 +53,15 @@
    "periode": "Q1 FY27",
    "eps_est": 39.3884,
    "rev_est": 63849053984,
-   "status": "scheduled",
-   "eps_act": null,
-   "rev_act": null,
-   "surprise_pct": null,
+   "status": "reported",
+   "eps_act": 39.93,
+   "rev_act": 63613000000,
+   "surprise_pct": 1.38,
    "reaktion_pct": null,
    "confirmed": true,
    "source": "finnhub",
    "source_url": "https://finance.yahoo.com/quote/MU",
-   "as_of": "2026-12-17T06:01:46.718736+00:00"
+   "as_of": "2026-12-18T06:01:35.859137+00:00"
   }
  ]
 }
