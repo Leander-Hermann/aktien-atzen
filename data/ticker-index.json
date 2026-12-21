@@ -1,6 +1,952 @@
 {
- "updated": "2026-12-20T19:32:25.482730+00:00",
+ "updated": "2026-12-21T07:33:08.923462+00:00",
  "ticker": {
+  "MU": {
+   "name": "Micron",
+   "auftritte": [
+    {
+     "date": "2026-12-21",
+     "video_id": "5Atyz-RlsK0",
+     "url": "https://www.youtube.com/watch?v=5Atyz-RlsK0&t=125s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Micron verlor rund 6 Prozent, obwohl die vorgelegten Zahlen nicht schlecht waren. Der Ausblick auf das kommende Quartal wurde jedoch als zu schwach bewertet; der KI- und Speicher-Trade bleibt laut Ho…",
+     "einordnung": "Das ist ein klassischer Fall von hohen Erwartungen: Gute Ist-Zahlen reichen nicht, wenn der Ausblick den Konsens verfehlt. Für den Speicherzyklus bleibt damit die Perspektive konstruktiv, kurzfristig…",
+     "figures": "Host: rund minus 6 Prozent; aktuell laut Marktdaten: minus 6,2 Prozent"
+    },
+    {
+     "date": "2026-12-18",
+     "video_id": "79E0qJY7PYc",
+     "url": "https://www.youtube.com/watch?v=79E0qJY7PYc&t=164s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "fundamental",
+     "note": "Micron übertraf die Erwartungen deutlich; der Host nennt dabei einen Umsatz von 63,6 Milliarden US-Dollar und einen Gewinn von rund 40 US-Dollar je Aktie. Nachbörslich verlor die Aktie dennoch 7,2 Pr…",
+     "einordnung": "Die Reaktion zeigt den hohen Anspruch an Halbleiterwerte: Gute Ist-Zahlen genügen nicht, wenn der Ausblick oder die Kostenentwicklung Zweifel weckt. Für den Sektor ist das ein Warnsignal, auch wenn e…",
+     "figures": "Umsatz 63,6 Mrd. USD, Gewinn rund 40 USD je Aktie, nachbörslich -7,2%, Umsatz rund 1 Mrd. USD über den Erwartungen"
+    },
+    {
+     "date": "2026-12-18",
+     "video_id": "kF8b4v-opU8",
+     "url": "https://www.youtube.com/watch?v=kF8b4v-opU8&t=4s",
+     "channel": "onvista",
+     "kategorie": "chartanalyse",
+     "note": "Martin Goersch hebt die hervorragenden Quartalszahlen mit Rekordumsätzen und -gewinnen hervor. Die Aktie reagiert dennoch mit einem Rückgang, weil der Markt eine Wachstumsverlangsamung und die sogena…",
+     "einordnung": "Die niedrige Bewertung wirkt angesichts der genannten Gewinn- und Cashflow-Dynamik auffällig, doch ein KGV von 4,6 ist bei einem stark zyklischen Speicherhersteller kein Selbstläufer. Die negative Ku…",
+     "figures": "Der Umsatz stieg um 366 % auf 63,6 Mrd. USD und lag damit über den erwarteten 62,2 Mrd. USD. Cloud Memory wuchs um 300 % auf 20,9 Mrd. USD, Core Data Center um 780 % auf 20,9 Mrd. USD, Mobile/Client…"
+    },
+    {
+     "date": "2026-12-17",
+     "video_id": "rirsNLu08ZM",
+     "url": "https://www.youtube.com/watch?v=rirsNLu08ZM&t=205s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Micron legt heute Abend Quartalszahlen vor und notiert an der 200-Tage-Linie. Bei guten Zahlen und einem überzeugenden Ausblick hält der Host einen Rebreak über diese Marke für möglich; Analysten beu…",
+     "einordnung": "Micron ist derzeit ein klarer Ereigniswert: Die Zahlen können die kurzfristige Richtung der gesamten Speicher- und KI-Lieferkette prägen. Die hohe Erwartungshaltung erhöht allerdings auch das Risiko…",
+     "figures": "Erwarteter Quartalsgewinn: 38 Dollar, das Neunfache des Vorjahres"
+    },
+    {
+     "date": "2026-12-17",
+     "video_id": "h_Q0t3MZGU8",
+     "url": "https://www.youtube.com/watch?v=h_Q0t3MZGU8&t=480s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Die Anleger warteten auf die Quartalszahlen von Micron am Donnerstagabend. Eine positive Nachricht könnte die laufende Chip- und KI-Rally weiter antreiben.",
+     "einordnung": "Meine Einordnung: Micron ist in diesem Video der kurzfristige Lackmustest für die Halbleiter-Rally. Nicht nur die vergangenen Zahlen, sondern vor allem der Ausblick entscheidet darüber, ob das Moment…"
+    },
+    {
+     "date": "2026-12-15",
+     "video_id": "qh5-VOIo-Jo",
+     "url": "https://www.youtube.com/watch?v=qh5-VOIo-Jo&t=2734s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Micron veröffentlicht die Quartalszahlen nach Börsenschluss in den USA. Egmond erwartet, dass selbst gute Zahlen nur kurzfristig für steigende Kurse sorgen könnten, bevor Insider wieder verkaufen.",
+     "einordnung": "Micron ist ein wichtiger Stimmungstest für den Halbleitersektor, aber gute Zahlen können bei hohen Erwartungen bereits eingepreist sein. Die Marktdiskussion um einen möglichen Gewinnsprung steht dami…"
+    },
+    {
+     "date": "2026-12-15",
+     "video_id": "9r-h9PFmDX0",
+     "url": "https://www.youtube.com/watch?v=9r-h9PFmDX0&t=2733s",
+     "channel": "onvista",
+     "kategorie": "chartanalyse",
+     "note": "Micron zeigt einen Fehlausbruch und anschließend eine ABC-Korrektur. Wedbush erwartet eine Gewinnüberraschung, während die Speicherpreise über den Spotpreisen liegen.",
+     "einordnung": "Die über den Spotpreisen liegenden Speicherpreise liefern einen fundamental positiven Hinweis, ändern aber nichts an der hohen Zyklik des Geschäfts. Der Rückfall unter 800 US-Dollar macht die Rückero…",
+     "figures": "Wedbush-Kursziel 1.200 US-Dollar, zuvor 1.400 US-Dollar; Unterstützung bei 739,65 US-Dollar; Zahlen am 17. Dezember; Speicherpreise über den Spotpreisen"
+    },
+    {
+     "date": "2026-12-14",
+     "video_id": "So-9gdUDhhc",
+     "url": "https://www.youtube.com/watch?v=So-9gdUDhhc&t=2429s",
+     "channel": "Rendezvous mit Harry",
+     "kategorie": "chartanalyse",
+     "note": "Micron hat eine Korrektur von 55 Prozent hinter sich und bildet laut Host einen kleinen inversen Schulter-Kopf-Schulter-Boden. Ein Ausbruch über 850 Dollar wäre ein positives Signal.",
+     "einordnung": "Das Setup ist klar konditioniert: Nicht die vermutete Bodenformation, sondern erst deren Ausbruch liefert die Bestätigung. Bis dahin bleibt Micron trotz des bereits starken Rückgangs ein spekulativer…",
+     "figures": "55 Prozent (Korrektur), 850 Dollar (Ausbruchslevel)"
+    },
+    {
+     "date": "2026-12-11",
+     "video_id": "bgA-zeF2EOo",
+     "url": "https://www.youtube.com/watch?v=bgA-zeF2EOo&t=2786s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Micron verfügt laut Host über hohe Liquidität und plant ein umfangreiches Rückkaufprogramm. Zudem wurden erste LP-DDR6-Speichermuster für Fahrzeuge und Robotik vorgestellt; charttechnisch sieht der H…",
+     "einordnung": "Die Kombination aus hoher Liquidität, starkem Free Cashflow und neuen Speicheranwendungen ist fundamental konstruktiv. Die große Distanz zwischen 730 und 660 Dollar zeigt jedoch, dass der Titel trotz…",
+     "figures": "73 Milliarden Dollar liquide Mittel; 35 Milliarden Dollar genehmigtes Rückkaufvolumen; 33 Milliarden Dollar Free Cashflow; mehr als 100 Milliarden Dollar mögliche Rückkäufe; 80 Prozent mehr Bandbreit…"
+    },
+    {
+     "date": "2026-12-10",
+     "video_id": "-AAo2CQs4SM",
+     "url": "https://www.youtube.com/watch?v=-AAo2CQs4SM&t=2641s",
+     "channel": "onvista",
+     "kategorie": "chartanalyse",
+     "note": "Micron zeigt laut Host eine inverse Schulter-Kopf-Schulter-Formation. Neben starken Finanzkennzahlen wird ein umfangreiches Aktienrückkaufprogramm genannt; charttechnisch erwartet der Host eine Beweg…",
+     "einordnung": "Die Kombination aus niedrigem KGV und starkem Cashflow wirkt attraktiv, ist bei einem Speicherchiphersteller aber ohne Zyklikabschlag kaum zu beurteilen. Die inverse Schulter-Kopf-Schulter-Formation…",
+     "figures": "KGV 4,2, Quartalsumsatz 54,2 Mrd. US-Dollar, Free Cashflow 33,2 Mrd. US-Dollar, Aktienrückkaufvolumen über 35 Mrd. US-Dollar, liquide Mittel 73,5 Mrd. US-Dollar, Kursziel von Bernstein 760 US-Dollar,…"
+    },
+    {
+     "date": "2026-12-01",
+     "video_id": "Y2UQB34KG14",
+     "url": "https://www.youtube.com/watch?v=Y2UQB34KG14&t=2535s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Micron zeigt eine starke Erholung und nach Einschätzung des Hosts fundamentale Stärke mit Rekordumsätzen und hoher Bruttomarge. Der Abverkauf sei angesichts der anhaltend hohen Nachfrage nach Speiche…",
+     "einordnung": "Ein KGV unter 3 wäre selbst für einen zyklischen Speicherchiphersteller außergewöhnlich niedrig, sofern Umsatz und Marge nicht am Zyklushoch stehen. Die sehr hohe genannte Bruttomarge macht die These…",
+     "figures": "Kurs unter 600 US-Dollar; KGV unter 3; Umsatz 61,5 Mrd. US-Dollar; Bruttomarge 87 Prozent; Aktienrückkauf 35 Mrd. US-Dollar"
+    },
+    {
+     "date": "2026-11-30",
+     "video_id": "w_bhij-R5MM",
+     "url": "https://www.youtube.com/watch?v=w_bhij-R5MM&t=3323s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Der Micron-Präsident erwartet eine Verschärfung der DRAM-Versorgung in den Jahren 2027 und 2028. TrendForce sieht die Preise jedoch bereits am Hoch; charttechnisch befindet sich die Aktie im Abwärtst…",
+     "einordnung": "Micron ist ein klassischer Zykliker: Eine erwartete DRAM-Verknappung wäre positiv, doch ein Preisgipfel bei Speicherchips kann der Aktie zunächst den Rückenwind nehmen. Der Chart mahnt deshalb zu meh…",
+     "figures": "Kursziel 800 bis 1.000 USD; nur 50% der Kundennachfrage können bedient werden"
+    }
+   ]
+  },
+  "PANW": {
+   "name": "Palo Alto Networks",
+   "auftritte": [
+    {
+     "date": "2026-12-21",
+     "video_id": "5Atyz-RlsK0",
+     "url": "https://www.youtube.com/watch?v=5Atyz-RlsK0&t=203s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "fundamental",
+     "note": "Palo Alto Networks profitiert vom KI-Trend und von der steigenden Zahl an Cyberangriffen. Die Aktie hat sich in den vergangenen zwölf Jahren verzwölffacht.",
+     "einordnung": "Cybersecurity besitzt im Vergleich zu vielen Technologiethemen einen strukturellen Nachfrageanker, weil Sicherheitsbudgets bei zunehmenden Angriffen schwerer zu kürzen sind. Nach einer solchen Langfr…",
+     "figures": "Verzwölffachung in 12 Jahren"
+    },
+    {
+     "date": "2026-12-08",
+     "video_id": "FVEnuDEOYYQ",
+     "url": "https://www.youtube.com/watch?v=FVEnuDEOYYQ&t=320s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Palo Alto Networks stieg ähnlich wie CrowdStrike nach den NSA-Nachrichten stark. Egmond hält die Aktie für katastrophal überbewertet, sieht aber die Möglichkeit, dass der Aufwärtstrend zunächst anhäl…",
+     "einordnung": "Die Aktie profitiert von einem überzeugenden Sicherheitsnarrativ, doch eine hohe Erwartungshaltung kann selbst bei guten Zahlen zum Problem werden. Der Trend ist kurzfristig stärker als die Bewertung…"
+    },
+    {
+     "date": "2026-12-07",
+     "video_id": "zxiz54diAI4",
+     "url": "https://www.youtube.com/watch?v=zxiz54diAI4",
+     "channel": "Rendezvous mit Harry",
+     "kategorie": "chartanalyse",
+     "note": "Palo Alto Networks wird in der Sendungsbeschreibung als Cybersecurity-Aktie genannt. Eine eigenständige Analyse mit Kurszielen oder charttechnischen Marken ist im vorliegenden Rohmaterial nicht entha…",
+     "einordnung": "Der Sektorhintergrund ist konstruktiv, aber für Palo Alto Networks liegen hier keine ausreichenden Host-Aussagen für eine konkrete Chartbewertung vor."
+    },
+    {
+     "date": "2026-11-20",
+     "video_id": "82zo7ubwkik",
+     "url": "https://www.youtube.com/watch?v=82zo7ubwkik&t=68s",
+     "channel": "BerneckerTV",
+     "kategorie": "fundamental",
+     "note": "Palo Alto Networks entwickelt sich nach Einschätzung des Hosts zum Komplettanbieter für Cybersicherheit und verbindet starkes Umsatzwachstum mit hohen wiederkehrenden Erlösen. Der Wert ist sein Favor…",
+     "einordnung": "Die Plattformbreite rechtfertigt gegenüber kleineren Spezialisten grundsätzlich einen Qualitätsaufschlag. Ein KGV von etwa 89 für 2027 lässt jedoch wenig Raum für Enttäuschungen; selbst ein Favorit b…",
+     "figures": "Umsatz plus 39 Prozent auf 3,44 Mrd. USD, wiederkehrende Umsätze plus 66 Prozent auf 9,73 Mrd. USD, KGV 2027 etwa 89"
+    },
+    {
+     "date": "2026-11-20",
+     "video_id": "kTysvvdJoAk",
+     "url": "https://www.youtube.com/watch?v=kTysvvdJoAk",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Palo Alto Networks wird im Video als weiterer Einzelwert behandelt.",
+     "einordnung": "Cybersicherheit besitzt eine strukturell robustere Nachfrage als viele diskretionäre Technologiethemen. Die Bewertung bleibt dennoch ein wichtiger Prüfstein, insbesondere wenn der Markt Wachstumstite…"
+    },
+    {
+     "date": "2026-11-19",
+     "video_id": "vLRU8QPz_IA",
+     "url": "https://www.youtube.com/watch?v=vLRU8QPz_IA&t=940s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Palo Alto Networks übertraf die Erwartungen, erhöhte die Prognose und kündigte die Übernahme eines KI-Start-ups für 4,5 Milliarden Dollar an. Die Aktie legte 9,9 Prozent zu.",
+     "einordnung": "Hier honoriert der Markt nicht nur das Zahlenwerk, sondern auch die strategische Positionierung im wachsenden Bereich der Cybersicherheit und künstlichen Intelligenz. Der Kurssprung ist allerdings be…",
+     "figures": "Umsatz +39 Prozent auf 3,44 Milliarden Dollar; Gewinn je Aktie 1,05 Dollar; Prognose 14,52 bis 14,57 Milliarden Dollar; Übernahmepreis 4,5 Milliarden Dollar; Kurs +9,9 Prozent."
+    },
+    {
+     "date": "2026-11-16",
+     "video_id": "QJXz3DdN7MI",
+     "url": "https://www.youtube.com/watch?v=QJXz3DdN7MI&t=2740s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Palo Alto Networks profitiert laut Host von steigenden Cybersicherheitsbudgets im Zuge der KI-Entwicklung. Für den 18.11. werden Quartalszahlen erwartet.",
+     "einordnung": "Das Wachstum rechtfertigt einen Qualitätsaufschlag, ein Forward-KGV von 77 lässt aber wenig Raum für Enttäuschungen. Die gestaffelten Einstiegszonen spiegeln das Spannungsfeld zwischen strukturellem…",
+     "figures": "Umsatzerwartung 3,3 Mrd. USD, plus 34 Prozent; Kursziel 380 USD; aktueller Kurs 322 USD; Forward-KGV 77; Pack 4,4."
+    },
+    {
+     "date": "2026-10-06",
+     "video_id": "GtrRTN1P-RM",
+     "url": "https://www.youtube.com/watch?v=GtrRTN1P-RM&t=931s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Palo Alto Networks gehört laut Host zu den Aktien, die im Zuge des KI-Hypes neue Rekordhochs erreichen.",
+     "einordnung": "Die Kombination aus Cybersecurity und KI verleiht dem Titel einen strukturellen Wachstumstreiber. Der Kurs ist jedoch anfällig, wenn sich das Sentiment von Wachstumswerten abkühlt."
+    },
+    {
+     "date": "2026-09-29",
+     "video_id": "WBV4mchWTG8",
+     "url": "https://www.youtube.com/watch?v=WBV4mchWTG8&t=2000s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "BTIG erhöht das Kursziel auf 425 US-Dollar und bestätigt die Kaufempfehlung. Der Host hält die Aktie bei einem KGV von über 90 für zu teuer und sieht keine attraktive Einstiegsmöglichkeit mehr.",
+     "einordnung": "Starkes Gewinnwachstum kann ein hohes KGV rechtfertigen, aber ein Multiple von 93 lässt wenig Raum für operative Enttäuschungen. Die Skepsis des Hosts ist daher eine Bewertungs- und keine Qualitätskr…",
+     "figures": "425 US-Dollar Kursziel; KGV 93; 3,3 Milliarden US-Dollar Übernahme; 500 Millionen US-Dollar ARR; 272 Prozent Gewinnwachstum"
+    },
+    {
+     "date": "2026-09-15",
+     "video_id": "RJtgvUko4k4",
+     "url": "https://www.youtube.com/watch?v=RJtgvUko4k4&t=339s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Cybersecurity-Aktien gehörten zu den großen Gewinnern des Vortags. Der Host führt dies auf die KI-Sorgen und einen gemeldeten Datendiebstahl in Berlin zurück.",
+     "einordnung": "Palo Alto profitiert in diesem Umfeld von einem defensiveren Technologiethema: Sicherheitsausgaben hängen weniger unmittelbar vom kurzfristigen KI-Sentiment ab. Die Kursstärke kann daher sowohl funda…"
+    },
+    {
+     "date": "2026-09-02",
+     "video_id": "dQ9DpBEtuKk",
+     "url": "https://www.youtube.com/watch?v=dQ9DpBEtuKk&t=260s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "fundamental",
+     "note": "Palo Alto Networks hat die Erwartungen bei Zahlen und Ausblick übertroffen. Dennoch gibt die Aktie nachbörslich 1,1 Prozent auf rund 358 Dollar nach; der Host bleibt bei seiner positiven Einschätzung.",
+     "einordnung": "Die negative Reaktion trotz guter Nachrichten zeigt, wie hoch die Erwartungen an den Cybersecurity-Sektor inzwischen liegen. Das Chance-Risiko-Verhältnis bleibt interessant, aber die Bewertung verlan…",
+     "figures": "Kursziel: 486 $; Stopp: 318 $; aktuell etwa 358 $; nachbörslich: -1,1 %"
+    },
+    {
+     "date": "2026-09-02",
+     "video_id": "a2-MQZ_9yBM",
+     "url": "https://www.youtube.com/watch?v=a2-MQZ_9yBM&t=2719s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Palo Alto Networks übertrifft die Umsatz- und Gewinnerwartungen und hebt den Ausblick an. Das Wachstum bleibt hoch, doch die sehr teure Bewertung verhindert laut Host bislang neue Höchststände.",
+     "einordnung": "Fundamental ist Palo Alto Networks stark, aber die Bewertung verlangt weiterhin außergewöhnliche Wachstums- und Margenfortschritte. Ein PEG von über 5 macht deutlich, dass der Markt bereits sehr viel…",
+     "figures": "Umsatz plus 34 % auf 3,4 Mrd. USD; Gewinn plus 7 % auf 1,20 USD; KGV 88; PEG über 5; Umsatzprognose 3,3–3,31 Mrd. USD; EPS-Prognose 0,96–0,98 USD; Jahresprognose 14,1–14,2 Mrd. USD"
+    }
+   ]
+  },
+  "^GDAXI": {
+   "name": "DAX",
+   "auftritte": [
+    {
+     "date": "2026-12-21",
+     "video_id": "5Atyz-RlsK0",
+     "url": "https://www.youtube.com/watch?v=5Atyz-RlsK0&t=299s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "chartanalyse",
+     "note": "Der DAX hat sich oberhalb der Marke von 25.000 Punkten etabliert und könnte die 50-Tage-Linie überwinden. Unterstützung kommt von den freundlichen Vorgaben aus den USA und Asien.",
+     "einordnung": "Der Sprung über 25.000 Punkte verbessert das kurzfristige Chartbild, macht den Index aber nicht automatisch immun gegen Rücksetzer. Die geringe Feiertagsliquidität spricht dafür, Signale erst mit meh…",
+     "figures": "Freitagsschluss: 25.464 Punkte; aktuell laut Marktdaten: 25.465 Punkte, plus 1,15 Prozent"
+    },
+    {
+     "date": "2026-12-18",
+     "video_id": "79E0qJY7PYc",
+     "url": "https://www.youtube.com/watch?v=79E0qJY7PYc&t=387s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "chartanalyse",
+     "note": "Der DAX schloss am Vortag 1,42 Prozent höher und startete laut Host stabil im Bereich von 25.000 Punkten. Die aktuelle Marktdatengrundlage weist den Index mit 25.176 Punkten und ebenfalls 1,42 Prozen…",
+     "einordnung": "Die Erholung ist angesichts der schwachen Anlegerstimmung zunächst positiv, aber noch kein belastbarer Beweis für eine neue Aufwärtsphase. Der Verfallstag kann Kursbewegungen zusätzlich verzerren und…",
+     "figures": "DAX +1,42%, Host: 25.000 Punkte, aktuell laut Marktdaten: 25.176 Punkte"
+    },
+    {
+     "date": "2026-12-17",
+     "video_id": "rirsNLu08ZM",
+     "url": "https://www.youtube.com/watch?v=rirsNLu08ZM&t=478s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "chartanalyse",
+     "note": "Der DAX fiel unter die 25.000-Punkte-Marke und rutschte bereits unter die 200-Tage-Linie. Heute versucht der Leitindex eine Gegenbewegung; entscheidend ist laut Host, dass die alten Verlaufstiefs hal…",
+     "einordnung": "Der Sprung über 25.000 Punkte wäre zunächst nur eine technische Reparatur und noch keine Trendwende. Solange der DAX unter seiner 200-Tage-Linie notiert beziehungsweise die alten Tiefs gefährdet, ble…",
+     "figures": "Schlussstand: 24.823 Punkte; Tagesverlust: 1,27 Prozent; wichtige Marke: 25.000 Punkte"
+    },
+    {
+     "date": "2026-12-15",
+     "video_id": "qh5-VOIo-Jo",
+     "url": "https://www.youtube.com/watch?v=qh5-VOIo-Jo&t=2562s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "chartanalyse",
+     "note": "Der DAX liegt laut Egmond seit Jahresanfang nur 2,48 Prozent im Plus. Das entspreche im Wesentlichen der Dividendenrendite und sei daher keine echte Kursrally.",
+     "einordnung": "Die Kombination aus geringem Jahreskursgewinn und aktuellem Tagesminus bestätigt das vorsichtige Bild. Deutsche Export- und Autowerte bleiben besonders anfällig für schwache globale Nachfrage und die…",
+     "figures": "+2,48% seit Jahresanfang; DAX laut Marktdaten 25.142 Punkte, -0,85%"
+    },
+    {
+     "date": "2026-12-15",
+     "video_id": "9r-h9PFmDX0",
+     "url": "https://www.youtube.com/watch?v=9r-h9PFmDX0&t=0s",
+     "channel": "onvista",
+     "kategorie": "chartanalyse",
+     "note": "Der DAX fällt laut Host um 0,75 Prozent und wird von der Technologieschwäche belastet. Eine Bodenbildung nahe den November-Tiefs bleibt möglich; laut aktuellen Marktdaten liegt der DAX bei minus 0,85…",
+     "einordnung": "Die Kombination aus schwachem DAX und extremer Angst spricht eher für einen fragilen Stabilisierungsversuch als für einen bestätigten Trendwechsel. Die deutlich freundlicheren US-Futures zeigen aller…",
+     "figures": "DAX laut Host -0,75%; DAX laut Marktdaten -0,85%; erwartetes S&P-500-EPS-Wachstum laut Morgan Stanley +14%; durchschnittliches Analystenziel für den S&P 500 +21%; S&P 500 Future +0,31%; Nasdaq 100 Fu…"
+    },
+    {
+     "date": "2026-12-14",
+     "video_id": "oJ7ivY7_YAs",
+     "url": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=465s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "chartanalyse",
+     "note": "Der DAX beendete die vergangene Woche 2,3 Prozent tiefer und rutschte am Freitag zeitweise unter 24.900 Punkte. Der Schlussstand lag bei 25.315 Punkten, heute wird ein schwächerer Start erwartet; zug…",
+     "einordnung": "Die relative Robustheit auf Monatssicht darf nicht überbewertet werden, denn der Wochendruck zeigt eine klare Abkühlung. Die geringere Technologiegewichtung schützt zwar vor einem reinen KI-Ausverkau…",
+     "figures": "Woche -2,3 Prozent; Freitag zeitweise unter 24.900 Punkten; Schlussstand laut Host 25.315 Punkte, laut Marktdaten 25.316 Punkte; Tagesveränderung -1,13 Prozent; seit Jahresbeginn +3,4 Prozent; Dezemb…"
+    },
+    {
+     "date": "2026-12-14",
+     "video_id": "So-9gdUDhhc",
+     "url": "https://www.youtube.com/watch?v=So-9gdUDhhc&t=96s",
+     "channel": "Rendezvous mit Harry",
+     "kategorie": "chartanalyse",
+     "note": "Der DAX bewegt sich seitwärts und bleibt in seiner bisherigen Handelsspanne gefangen. Als mögliche Unterstützung nennt der Host den Wochen-EMA 100 bei 23.758 Punkten.",
+     "einordnung": "Das Chartbild spricht eher für eine Konsolidierung als für einen neuen dynamischen Trend. Angesichts eines aktuellen Datenstands von 25.358 Punkten liegt die genannte Unterstützung deutlich unter dem…",
+     "figures": "23.758 Punkte (Wochen-EMA 100)"
+    },
+    {
+     "date": "2026-12-10",
+     "video_id": "2bTesKfn4wk",
+     "url": "https://www.youtube.com/watch?v=2bTesKfn4wk&t=470s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "chartanalyse",
+     "note": "Der DAX bewegte sich in Richtung der Marke von 26.000 Punkten und schloss bei 25.975 Punkten. Für heute erwartet der Host im Zuge der Fed-Nachwirkungen einen schwächeren Auftakt.",
+     "einordnung": "Der Schluss nahe 26.000 Punkten dokumentiert zunächst relative Stärke, doch der US-Zinsimpuls kann diese Stabilität kurzfristig auf die Probe stellen. Nach einem solchen Anstieg ist die Qualität des…",
+     "figures": "Schlussstand 25.975 Punkte; Tagesplus 0,84 %"
+    },
+    {
+     "date": "2026-12-08",
+     "video_id": "z0N8vUDL2JE",
+     "url": "https://www.youtube.com/watch?v=z0N8vUDL2JE&t=459s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "chartanalyse",
+     "note": "Der DAX hat laut Host die Marke von 26.000 Punkten im Visier und könnte zu seinen Hochs zurückkehren. Gleichzeitig war die Volatilität in den vergangenen Wochen hoch.",
+     "einordnung": "Der Abstand zur genannten Marke ist gering, doch nach dem Rückgang bleibt der Ausbruch nicht automatisch bestätigt. Der DAX braucht für einen nachhaltigen Vorstoß vor allem ein freundlicheres interna…",
+     "figures": "26.000 Punkte; Schlussstand 25.799 Punkte, -0,45%"
+    },
+    {
+     "date": "2026-12-08",
+     "video_id": "FVEnuDEOYYQ",
+     "url": "https://www.youtube.com/watch?v=FVEnuDEOYYQ&t=2733s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "chartanalyse",
+     "note": "Der DAX stieg im Wochenverlauf um 1 Prozent, getragen von Infineon, Siemens Energy, Siemens und Hochtief. Egmond warnt vor einem möglichen Kurseinbruch Anfang 2027.",
+     "einordnung": "Die relative Stärke des DAX gegenüber der US-Technologiebörse wirkt auf den ersten Blick beruhigend, ist aber stark von wenigen thematischen Schwergewichten abhängig. Bei einer Drehung aus Infrastruk…",
+     "figures": "Plus 1 Prozent im Wochenverlauf, Marktkapitalisierung von 2,1 Billionen Euro; DAX aktuell 25.759 Punkte, minus 0,16 Prozent"
+    },
+    {
+     "date": "2026-12-07",
+     "video_id": "zxiz54diAI4",
+     "url": "https://www.youtube.com/watch?v=zxiz54diAI4&t=386s",
+     "channel": "Rendezvous mit Harry",
+     "kategorie": "chartanalyse",
+     "note": "Der Host beschreibt Europa als vergleichsweise stabil, begünstigt durch niedrigere Bewertungen und eine geringere KI-Abhängigkeit als in den USA. Die genannte Unterstützungszone bei rund 4.800 Punkte…",
+     "einordnung": "Die relative Stabilität Europas gegenüber dem US-Technologiesektor ist grundsätzlich plausibel, die genannte DAX-Marke von 4.800 Punkten ist jedoch offensichtlich nicht mit dem aktuellen Indexniveau…",
+     "figures": "Host: Unterstützung bei etwa 4.800 Punkten; Wochen-EMA 100 bei 23.735 Punkten. Aktueller Marktdatenstand: 25.799 Punkte."
+    },
+    {
+     "date": "2026-12-07",
+     "video_id": "4Yarsja2A_8",
+     "url": "https://www.youtube.com/watch?v=4Yarsja2A_8&t=0s",
+     "channel": "onvista",
+     "kategorie": "makro",
+     "note": "Der Host beschreibt den DAX bei rund 25.900 Punkten als seitwärts laufend, während der Nasdaq 100 unter 27.000 Punkten bärisches Momentum zeigt. Schwache US-Arbeitsmarktdaten und die erwartete Fed-Zi…",
+     "einordnung": "Die Divergenz zwischen einem relativ stabilen DAX und dem schwächeren US-Technologiesektor passt zum aktuellen Bewertungs- und KI-Risikothema. Solange der Nasdaq 100 unter 27.000 Punkten bleibt, domi…",
+     "figures": "Host: DAX 25.900 Punkte, Nasdaq 100 unter 27.000 Punkten; Marktdaten: DAX 25.799 Punkte, Nasdaq-100-Future 26.439 Punkte; Nasdaq-100-Unterstützung 25.000 Punkte, Widerstand 27.000 Punkte; erwartete U…"
+    }
+   ]
+  },
+  "IFX.DE": {
+   "name": "Infineon",
+   "auftritte": [
+    {
+     "date": "2026-12-21",
+     "video_id": "5Atyz-RlsK0",
+     "url": "https://www.youtube.com/watch?v=5Atyz-RlsK0&t=323s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "chartanalyse",
+     "note": "Infineon hat die 50-Tage-Linie bei 49,03 Euro überwunden und zeigt kurzfristig einen Aufwärtstrend. Der Host sieht Rückenwind durch die Erholung im US-Technologiesektor.",
+     "einordnung": "Die technische Verbesserung ist zunächst ein Signal für nachlassenden Verkaufsdruck, nicht bereits der Beweis für eine vollständige Erholung. Infineon bleibt als Halbleiterwert von der zyklischen Nac…",
+     "figures": "50-Tage-Linie: 49,03 Euro"
+    },
+    {
+     "date": "2026-12-18",
+     "video_id": "79E0qJY7PYc",
+     "url": "https://www.youtube.com/watch?v=79E0qJY7PYc&t=401s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Infineon legte am Vortag 6 Prozent zu, wurde vorbörslich aber mit 2 Prozent belastet. Als Auslöser nennt der Host den schwachen Ausblick von Micron.",
+     "einordnung": "Die Reaktion zeigt die hohe sektorale Korrelation innerhalb der Halbleiterbranche: Selbst gute eigene Kursmomentum kann durch eine negative Nachricht bei einem wichtigen Branchenwert rasch überlagert…",
+     "figures": "Gestern +6%, vorbörslich -2%"
+    },
+    {
+     "date": "2026-12-08",
+     "video_id": "FVEnuDEOYYQ",
+     "url": "https://www.youtube.com/watch?v=FVEnuDEOYYQ&t=1732s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Infineon gehörte gemeinsam mit Siemens Energy, Hochtief und Siemens zu den größeren Verlierern im DAX. Egmond ordnet diese Aktien als KI-nahe Werte ein, die stark hin- und hergehandelt werden.",
+     "einordnung": "Infineon ist fundamental stärker von Automobil-, Industrie- und Leistungshalbleitern abhängig als von reiner KI. Die Einordnung als KI-Play zeigt daher vor allem, wie weit das Narrativ inzwischen auf…"
+    },
+    {
+     "date": "2026-12-01",
+     "video_id": "Z1A7bdox9v4",
+     "url": "https://www.youtube.com/watch?v=Z1A7bdox9v4&t=440s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Infineon gehört zu den Gewinnern und profitiert von der Erholung im KI-Handel.",
+     "einordnung": "Infineon wird derzeit vor allem als europäischer Mitläufer des KI- und Halbleitertrends gespielt. Das kann den Kurs stützen, macht ihn aber zugleich abhängig von der Stimmung gegenüber dem gesamten C…"
+    },
+    {
+     "date": "2026-12-01",
+     "video_id": "zHc_uQVz8X4",
+     "url": "https://www.youtube.com/watch?v=zHc_uQVz8X4&t=504s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "chartanalyse",
+     "note": "Infineon zählt gemeinsam mit Siemens Energy und Hochtief zu den führenden Gewinnern im DAX. Der Host führt den Anstieg vor allem auf die bullische Stimmung und die staatlichen Markteingriffe zurück;…",
+     "einordnung": "Infineon profitiert als Halbleiterwert besonders stark von einer KI- und Chiprotation, bleibt aber zyklisch und damit anfällig für eine abrupte Neubewertung. Die Kursdynamik ist derzeit überzeugender…"
+    },
+    {
+     "date": "2026-11-30",
+     "video_id": "rER_UiGXHMU",
+     "url": "https://www.youtube.com/watch?v=rER_UiGXHMU&t=434s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "chartanalyse",
+     "note": "Infineon ist technisch angeschlagen, nachdem die Aktie unter die 200-Tage-Linie gefallen ist und auf dem Niveau vom April notiert. Der Host hält in den kommenden Wochen dennoch eine Erholung für mögl…",
+     "einordnung": "Der Bruch der 200-Tage-Linie ist zunächst ein Warnsignal und kein Einstiegssignal. Eine Gegenbewegung ist nach der Schwäche zwar möglich, müsste aber durch eine Rückkehr über wichtige technische Mark…",
+     "figures": "200-Tage-Linie; April-Niveau"
+    },
+    {
+     "date": "2026-11-27",
+     "video_id": "NCfMNE60nDI",
+     "url": "https://www.youtube.com/watch?v=NCfMNE60nDI&t=297s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Infineon lag vorbörslich rund 3,5 Prozent im Plus. Der Host ordnet die Bewegung als Erholung des KI-Trades ein.",
+     "einordnung": "Der Kursimpuls zeigt, wie schnell Halbleiterwerte bei einer besseren Technologiestimmung drehen können. Eine Tageserholung ersetzt jedoch noch keine nachhaltige Nachfragebelebung über die zyklischen…",
+     "figures": "vorbörslich +3,5 %"
+    },
+    {
+     "date": "2026-11-26",
+     "video_id": "tOxytSTlmX0",
+     "url": "https://www.youtube.com/watch?v=tOxytSTlmX0&t=533s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Infineon lag zeitweise 7 Prozent im Plus. Auch die asiatischen Wettbewerber SK Hynix und Samsung waren zunächst stark, gaben ihre Gewinne im weiteren Verlauf aber wieder ab.",
+     "einordnung": "Der Sprung zeigt die hohe Hebelwirkung von Halbleiterwerten auf eine technische Erholung im Sektor. Dass die asiatische Konkurrenz später wieder abverkauft wurde, mahnt allerdings zur Vorsicht gegenü…",
+     "figures": "Infineon zeitweise plus 7 Prozent"
+    },
+    {
+     "date": "2026-11-24",
+     "video_id": "W11kFdFSLpA",
+     "url": "https://www.youtube.com/watch?v=W11kFdFSLpA&t=963s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "fundamental",
+     "note": "Infineon stieg im Sog der KI-Rally um 6,6 Prozent. Das Analystenhaus Rothschild sprach eine Kaufempfehlung mit einem Kursziel von 65 Euro aus; zusätzlich stützt ein Aktienrückkauf. Seit Juni war die…",
+     "einordnung": "Die Erholung ist angesichts des vorherigen Einbruchs kräftig, aber der Kursverfall zeigt zugleich, wie zyklisch der Halbleiterwert wahrgenommen wird. Das Rückkaufprogramm kann den Kurs stabilisieren,…",
+     "figures": "+6,6%, Kursziel 65 Euro, etwa 89 Euro auf 44 Euro, rund -45%"
+    },
+    {
+     "date": "2026-11-24",
+     "video_id": "i6hLFUQiit4",
+     "url": "https://www.youtube.com/watch?v=i6hLFUQiit4&t=348s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "chartanalyse",
+     "note": "Infineon fiel auf 46 Euro. Egmond erwartet, dass die Aktie zum Jahresende unter dem Niveau von Ende 2025 schließt; Erholungen seien daher Verkaufsgelegenheiten.",
+     "einordnung": "Infineon ist als zyklischer Halbleiterwert besonders anfällig für eine Kombination aus Konjunkturschwäche, Lagerkorrekturen und sinkender Risikobereitschaft. Der Kurs zeigt damit eher die Branchen- a…",
+     "figures": "Aktuell 46 Euro, 37,60 Euro zum Jahresende 2025, laut Host noch 15 Prozent bis zum Jahresanfangsniveau"
+    },
+    {
+     "date": "2026-11-17",
+     "video_id": "CnEStLtZP4I",
+     "url": "https://www.youtube.com/watch?v=CnEStLtZP4I&t=366s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Infineon war gemeinsam mit Siemens Energy einer der größten Gewinner im DAX. Der Host hält die Kursgewinne jedoch für nicht nachhaltig und erwartet, dass bis zum Jahresende ein großer Teil davon wied…",
+     "einordnung": "Die Einschätzung passt zu einem zyklischen Halbleiterwert, dessen Kurs stark von Gewinnrevisionen und nicht nur von der aktuellen Unternehmenslage abhängt. Nach einer kräftigen Erholung steigt das Rü…",
+     "figures": "28,3 Prozent Performance seit Jahresanfang, zwischenzeitlich 80 bis 85 EUR, zuletzt unter 50 EUR"
+    },
+    {
+     "date": "2026-11-11",
+     "video_id": "0G2ZbU-tcm8",
+     "url": "https://www.youtube.com/watch?v=0G2ZbU-tcm8&t=1094s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Infineon steigert den Umsatz um 12 % und verdoppelt das Geschäft mit KI-Rechenzentren auf 1,7 Mrd. €. Der Nettogewinn wächst um 50 %; der Host bleibt bullish, obwohl die Analystenziele weit auseinand…",
+     "einordnung": "Die breite Spanne der Kursziele zeigt, wie stark die Bewertung von den Annahmen zur KI-Dynamik abhängt. Operativ spricht das Gewinnwachstum für Rückenwind, doch die niedrigere HSBC-Einschätzung erinn…",
+     "figures": "Umsatz +12 % auf über 16 Mrd. €, KI-Umsatz 1,7 Mrd. €, Nettogewinn +50 % auf 1,5 Mrd. €, Prognose 2026/27: Umsatz 20 Mrd. €, Marge 25 %, Kursziele: HSBC 55 €, Berenberg 100 €, JP Morgan 96 €, Goldman…"
+    }
+   ]
+  },
+  "MTX.DE": {
+   "name": "MTU Aero Engines",
+   "auftritte": [
+    {
+     "date": "2026-12-21",
+     "video_id": "5Atyz-RlsK0",
+     "url": "https://www.youtube.com/watch?v=5Atyz-RlsK0&t=350s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "MTU fiel deutlich, nachdem der Markt eine Übernahme als zu teuer bewertet hatte. Für weitere Einzelheiten verweist der Host auf die Berichterstattung auf deraktionaer.de.",
+     "einordnung": "Der Kursabschlag ist eine unmittelbare Vertrauensprüfung für das Management: Der Markt fürchtet offenbar, dass der strategische Nutzen den gezahlten Preis nicht rechtfertigt. Ohne Angaben zu Kaufprei…"
+    },
+    {
+     "date": "2026-12-02",
+     "video_id": "Eq4ctbBkXKs",
+     "url": "https://www.youtube.com/watch?v=Eq4ctbBkXKs&t=778s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "JPMorgan stuft MTU herab und senkt das Kursziel auf 400 €. Der Reparaturstau bei GTF-Triebwerken belastet die Perspektiven, während der Chart einen Abwärtstrend zeigt.",
+     "einordnung": "Die Belastung ist nicht nur ein kurzfristiges Chartproblem, sondern trifft mit Gewinn und Free Cashflow zwei zentrale Bewertungsgrößen. Solange der Reparaturstau nicht sichtbar abnimmt, bleibt das Ch…",
+     "figures": "Kursziel von 465 € auf 400 € gesenkt, 25% der A320neo-Flotte stillgelegt, Gewinnprognose -2% bis -4%, Free-Cashflow-Prognose -5% bis -15%"
+    },
+    {
+     "date": "2026-12-01",
+     "video_id": "Z1A7bdox9v4",
+     "url": "https://www.youtube.com/watch?v=Z1A7bdox9v4&t=481s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "chartanalyse",
+     "note": "MTU war am Vortag mit einem Minus von 5 Prozent der schwächste DAX-Wert. Die Aktie bewegt sich in einer Seitwärtsrange und kann laut Host innerhalb dieser Spanne gehandelt werden; alternativ soll auf…",
+     "einordnung": "Der Rückgang war ein Belastungsfaktor für den DAX, sagt allein aber noch nichts über einen nachhaltigen Trendwechsel aus. Bei einer Seitwärtsrange ist Disziplin wichtiger als die Jagd nach dem ersten…",
+     "figures": "-5 Prozent"
+    },
+    {
+     "date": "2026-11-30",
+     "video_id": "w_bhij-R5MM",
+     "url": "https://www.youtube.com/watch?v=w_bhij-R5MM&t=2000s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "MTU Aero Engines bestätigt auf dem Kapitalmarkttag die 2030-Ziele. Der Umsatz soll 13 bis 14 Mrd. Euro erreichen, während die Belastungen aus dem GTF-Triebwerk ab 2027 nachlassen und den freien Cashf…",
+     "einordnung": "MTU bietet eine plausible Cashflow-Wende, aber die Investmentstory hängt stark an der Entlastung durch das GTF-Programm. Ein KGV von 17,5 ist für einen Qualitätszulieferer nicht überzogen, verlangt a…",
+     "figures": "Umsatzziel 13 bis 14 Mrd. Euro; EBIT-Marge 14,5 bis 15,5%; EBIT-Potenzial 1,9 bis 2,2 Mrd. Euro; Free Cashflow bis 2030: 1,3 bis 1,5 Mrd. Euro; Ausschüttungsquote bis zu 40%; Dividendenrendite aktuel…"
+    },
+    {
+     "date": "2026-09-24",
+     "video_id": "c34idUqZntQ",
+     "url": "https://www.youtube.com/watch?v=c34idUqZntQ&t=1574s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Citi vollzieht die Kehrtwende und stuft MTU von Verkaufen auf Kaufen hoch. Das neue Kursziel liegt deutlich höher, weil wachsende Serviceverträge eine deutlich bessere Cashflow-Entwicklung erwarten l…",
+     "einordnung": "Die Kombination aus moderatem KGV und strukturell wachsendem Wartungsgeschäft wirkt im Branchenvergleich attraktiv. Entscheidend bleibt, ob die erwartete Cash-Conversion tatsächlich eintritt und nich…",
+     "figures": "Kursziel von 334 auf 445 Euro angehoben, ein Plus von 25 Prozent; Cash Conversion steigt laut Citi von 55 Prozent im Jahr 2026 auf 80 bis 90 Prozent im Jahr 2030; KGV 18; EV/EBIT 14 und damit 30 Proz…"
+    },
+    {
+     "date": "2026-06-25",
+     "video_id": "KTfBNyeb-g4",
+     "url": "https://www.youtube.com/watch?v=KTfBNyeb-g4&t=596s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "MTU führt den DAX an, da sinkende Kerosinpreise die Luftfahrt antreiben und die Aktie charttechnisch die 200-Tage-Linie knackt.",
+     "einordnung": "Niedrigere Ölpreise schaffen einen doppelten Rückenwind für MTU — geringere Inputkosten für das Wartungsgeschäft und höhere Luftverkehrsnachfrage. Der Bruch der 200-Tage-Linie ist charttechnisch ein…",
+     "figures": "25%"
+    },
+    {
+     "date": "2026-06-24",
+     "video_id": "4K4U0fRfM0A",
+     "url": "https://www.youtube.com/watch?v=4K4U0fRfM0A&t=936s",
+     "channel": "onvista",
+     "kategorie": "chartanalyse",
+     "note": "Die Aktie steigt 4,6 Prozent in einem schwachen Markt. JP Morgan sieht 40 Prozent Kurspotenzial innerhalb von 18 Monaten, getrieben von sinkenden Treibstoffkosten und einem starken US-Dollar. Chartte…",
+     "einordnung": "MTU ist ein qualitatives Aerostruktur-Asset, das in schwachen Marktphasen relative Stärke zeigt. Das Kurspotenzial von 40 Prozent ist ambitioniert, aber durch den Triebwerkszyklus und das Aftermarket…",
+     "figures": "+4,6%, Kursziel +40% in 18 Monaten"
+    },
+    {
+     "date": "2026-06-22",
+     "video_id": "9G1WNKY6uuY",
+     "url": "https://www.youtube.com/watch?v=9G1WNKY6uuY&t=1026s",
+     "channel": "Rendezvous mit Harry",
+     "kategorie": "chartanalyse",
+     "note": "MTU zeigt ein Kaufsignal mit langfristigem Aufwärtstrend; Ziel ist 400 Euro, mit potenziellem Weiterlauf bis 475 und 540 Euro.",
+     "einordnung": "MTU ist der klare Gegenpol zu den schwachen Autoaktien – ein Titel mit intaktem Trend und echtem Kaufsignal. Das erinnert an die Qualitätstitel, die in späten Zyklusphasen outperformen, während Zykli…",
+     "figures": "324, 325, 400, 475, 540"
+    },
+    {
+     "date": "2026-05-19",
+     "video_id": "qvNHgD6xSvU",
+     "url": "https://www.youtube.com/watch?v=qvNHgD6xSvU",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "sonstiges",
+     "note": "Im Video als größter DAX-Verlierer seit Jahresanfang erwähnt.",
+     "einordnung": "MTU als größter DAX-Verlierer ist ein klassischer Underperformer, der im Rotationsumfeld kurzfristig profitieren kann – aber das ist ein taktischer Effekt, kein fundamentaler Turnaround."
+    }
+   ]
+  },
+  "ADS.DE": {
+   "name": "Adidas",
+   "auftritte": [
+    {
+     "date": "2026-12-21",
+     "video_id": "5Atyz-RlsK0",
+     "url": "https://www.youtube.com/watch?v=5Atyz-RlsK0&t=371s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "fundamental",
+     "note": "Adidas entwickelt sich stark im Vergleich zu Nike. Nike leidet laut Host unter Problemen in China, den USA und Europa sowie unter Rabattkampagnen; die Aktie erreichte neue Mehrjahrestiefs.",
+     "einordnung": "Der Vergleich spricht für eine bessere operative und markenseitige Dynamik bei Adidas, ist aber kein Freibrief für den gesamten Sportartikelbereich. Entscheidend bleibt, ob die bessere Positionierung…"
+    },
+    {
+     "date": "2026-11-27",
+     "video_id": "NCfMNE60nDI",
+     "url": "https://www.youtube.com/watch?v=NCfMNE60nDI&t=312s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "chartanalyse",
+     "note": "Bei Adidas sind die Analysten uneins: Einige sehen ein niedrigeres Kursziel, während andere die Aktie als beste Anlageidee für 2027 bezeichnen. Der Host erwägt einen Einstieg, sobald die Marke von 18…",
+     "einordnung": "Die 180-Euro-Marke fungiert in der Host-Argumentation als technische Bestätigung und nicht als Fundamentalziel. Der Gegensatz der Analysten zeigt, dass die Erwartungen an die Erholung des Geschäfts b…",
+     "figures": "180 Euro"
+    },
+    {
+     "date": "2026-11-27",
+     "video_id": "7-Tk8Fkvm1c",
+     "url": "https://www.youtube.com/watch?v=7-Tk8Fkvm1c&t=1733s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "JPMorgan senkt das Rating von Overweight auf Neutral und das Kursziel von 230 auf 184 Euro. UBS stuft die Aktie mit Sell und einem Kursziel von 157 Euro ein; Wettbewerb, ein schwächeres Konsumumfeld…",
+     "einordnung": "Hier wird die Diskrepanz zwischen Markenstärke und kurzfristiger Gewinnschätzung sichtbar. Wenn das Umsatzwachstum deutlich hinter dem Konsens zurückbleibt, ist eine hohe Bewertung schwerer zu vertei…",
+     "figures": "JPMorgan-Kursziel 184 Euro, zuvor 230 Euro; UBS-Kursziel 157 Euro; erwartetes Umsatzwachstum 2027 von 5% gegenüber 9% Konsens"
+    },
+    {
+     "date": "2026-11-03",
+     "video_id": "gNArzC1uGgI",
+     "url": "https://www.youtube.com/watch?v=gNArzC1uGgI&t=757s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "fundamental",
+     "note": "Adidas liefert solide Zahlen und berichtet von einem guten Geschäft in China und den USA. Die Nachfrage nach Laufschuhen ist gestiegen; vorbörslich lag die Aktie leicht im Minus, der Host sieht jedoc…",
+     "einordnung": "Die regionale Breite und die Nachfrage nach Laufschuhen sprechen für eine operative Stabilisierung. Dass die Aktie vorbörslich dennoch leicht schwächer notiert, zeigt, dass der Markt bei Konsumwerten…"
+    },
+    {
+     "date": "2026-10-29",
+     "video_id": "JnjRzc89CAM",
+     "url": "https://www.youtube.com/watch?v=JnjRzc89CAM&t=1534s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Adidas erzielt im dritten Quartal einen Rekordgewinn und hebt die Jahresprognose an. Der kräftige Ergebnisanstieg wird jedoch durch eine Zollrückerstattung begünstigt; ohne diesen Sondereffekt zeigt…",
+     "einordnung": "Adidas wirkt fundamental deutlich günstiger als viele hoch bewertete Wachstumswerte, doch der Sondereffekt relativiert den Rekordcharakter des Quartals. Die Qualität der Erholung muss sich an der Ent…",
+     "figures": "Umsatz plus 9 Prozent auf 7,25 Mrd. Euro; EBIT plus 37 Prozent auf über 1 Mrd. Euro; EBIT-Marge 13,9 Prozent nach 11,1 Prozent im Vorjahr; Nettogewinn plus 48 Prozent auf 711 Mio. Euro; Ergebnis je A…"
+    },
+    {
+     "date": "2026-10-21",
+     "video_id": "vHxakiF17JQ",
+     "url": "https://www.youtube.com/watch?v=vHxakiF17JQ&t=619s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Adidas meldete ein Rekordquartal mit kräftigem Umsatz- und Gewinnwachstum und hob die Prognose an. Die Aktie wurde vorbörslich rund 3,5% höher erwartet.",
+     "einordnung": "Adidas liefert derzeit die überzeugendste Kombination aus Wachstum, Margenverbesserung und angehobener Prognose im heutigen Einzelwert-Tableau. Zu beachten ist allerdings, dass die Zollrückerstattung…",
+     "figures": "Umsatz +9% auf 7,25 Mrd. EUR, Bruttomarge +2,5 Prozentpunkte auf 54,3%, Betriebsgewinn +37% auf rund 1 Mrd. EUR einschließlich 200 Mio. USD Zollrückerstattungen, Prognose für das Betriebsergebnis 2,5…"
+    },
+    {
+     "date": "2026-10-12",
+     "video_id": "dygYRkXpB_g",
+     "url": "https://www.youtube.com/watch?v=dygYRkXpB_g&t=450s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "chartanalyse",
+     "note": "Adidas zeigt technisch eine kleine Erholungsbewegung in Richtung 200-Tagelinie. Der Host hält bei ausbleibenden größeren Impulsen von Nike einen Anstieg bis 160 Euro für möglich.",
+     "einordnung": "Das ist primär eine technische Erholungsperspektive und keine neue fundamentale Wachstumsstory. Ohne positive Branchensignale bleibt die 200-Tagelinie der Prüfstein dafür, ob aus dem Gegenimpuls mehr…",
+     "figures": "Mögliches Kursziel: 160 EUR"
+    },
+    {
+     "date": "2026-10-01",
+     "video_id": "yylBKlp7vIg",
+     "url": "https://www.youtube.com/watch?v=yylBKlp7vIg&t=536s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Adidas büßte im dritten Quartal 19 Prozent ein und zählte damit zu den DAX-Flops.",
+     "einordnung": "Der Rückgang zeigt, dass Markenstärke allein in einem vorsichtigeren Konsumumfeld nicht genügt. Für eine bessere Kursentwicklung braucht es wieder steigende Absatzdynamik und verlässliche Margenforts…",
+     "figures": "Q3-Performance -19%"
+    },
+    {
+     "date": "2026-09-23",
+     "video_id": "_DMyTuJrFjQ",
+     "url": "https://www.youtube.com/watch?v=_DMyTuJrFjQ&t=292s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "fundamental",
+     "note": "Adidas startet den zweitägigen Investorentag 'Home of Innovation' mit Fokus auf mittelfristige Strategie, Produkte und Wachstum. Für 2026 werden ein währungsbereinigtes Umsatzwachstum von 9 bis 10% u…",
+     "einordnung": "Der Investorentag kann einen neuen Bewertungsimpuls liefern, sofern Adidas nicht nur Produkte, sondern auch belastbare Margenperspektiven präsentiert. Nach dem jüngsten Kursanstieg bleibt die Aktie a…",
+     "figures": "Prognose 2026: währungsbereinigtes Umsatzwachstum 9 bis 10% und EBIT 2,3 Mrd. Euro; Aktie am Vortag +2,6%"
+    },
+    {
+     "date": "2026-08-17",
+     "video_id": "3DUJ3DYoTx8",
+     "url": "https://www.youtube.com/watch?v=3DUJ3DYoTx8&t=2159s",
+     "channel": "Rendezvous mit Harry",
+     "kategorie": "chartanalyse",
+     "note": "Der Bullkeil bei adidas wurde bei 172 bis 173 Euro ausgelöst, anschließend fiel die Aktie jedoch zurück. Ein neues Kaufsignal sieht der Host erst oberhalb von 190 Euro und bleibt vorsichtig.",
+     "einordnung": "Der Rückfall nach dem Keilausbruch ist ein klassischer Warnhinweis für fehlende Anschlusskäufe. Die 190-Euro-Marke markiert im Host-Szenario die Hürde, an der die Käufer ihre Stärke erneut beweisen m…",
+     "figures": "172 bis 173 Euro Ausbruch; 190 Euro neue Barriere"
+    },
+    {
+     "date": "2026-08-04",
+     "video_id": "F_2Zy0R6i1I",
+     "url": "https://www.youtube.com/watch?v=F_2Zy0R6i1I&t=629s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Adidas steigerte den Umsatz im zweiten Quartal um 13,3 Prozent auf 6,74 Mrd. Euro. Höhere Marketingausgaben belasteten jedoch das Ergebnis: Das EBIT wuchs nur um 5,1 Prozent auf 574 Mio. Euro und lag…",
+     "einordnung": "Der Umsatz wächst ordentlich, aber der deutlich höhere Marketingeinsatz wird nicht ausreichend in operatives Ergebnis übersetzt. Das ist für einen Konsumwert mit starkem Markenanspruch ein Warnsignal…",
+     "figures": "Umsatz 6,74 Mrd. Euro im zweiten Quartal, plus 13,3 Prozent; Marketingausgaben 924 Mio. Euro, plus 30 Prozent; EBIT 574 Mio. Euro, plus 5,1 Prozent; Erwartung 616 Mio. Euro; Marge 8,5 Prozent; Umsatz…"
+    },
+    {
+     "date": "2026-07-31",
+     "video_id": "SQ7RGehrHSw",
+     "url": "https://www.youtube.com/watch?v=SQ7RGehrHSw&t=396s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Adidas eröffnete vier bis fünf Prozent schwächer und erholte sich anschließend. Der Host verweist auf die Belastung durch Zölle, sieht die einmaligen Werbeausgaben rund um die Fußball-Weltmeisterscha…",
+     "einordnung": "Die Erholung spricht für Nachfrage auf dem niedrigeren Niveau, beseitigt aber weder Zollrisiken noch die Unsicherheit über die Kosten der WM-Kampagne. Bei Adidas sollte man daher stärker zwischen ein…",
+     "figures": "Eröffnung minus 4 % bis minus 5 %"
+    }
+   ]
+  },
+  "RHM.DE": {
+   "name": "Rheinmetall",
+   "auftritte": [
+    {
+     "date": "2026-12-21",
+     "video_id": "5Atyz-RlsK0",
+     "url": "https://www.youtube.com/watch?v=5Atyz-RlsK0&t=418s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "fundamental",
+     "note": "Rheinmetall zeigt derzeit wenig Expansion, verfügt laut Host aber über solide Fundamentaldaten, gute Zahlen und einen guten Ausblick. Der Ausbau des US-Geschäfts wird vorangetrieben und könnte eine E…",
+     "einordnung": "Die Kombination aus strukturellem Verteidigungsbedarf und US-Expansion bleibt grundsätzlich überzeugend. Nach der starken Neubewertung des Rüstungssektors muss das Unternehmen jedoch kontinuierlich l…"
+    },
+    {
+     "date": "2026-12-18",
+     "video_id": "RS6MSWHpL4I",
+     "url": "https://www.youtube.com/watch?v=RS6MSWHpL4I&t=3s",
+     "channel": "onvista",
+     "kategorie": "chartanalyse",
+     "note": "Die Aktie gibt die Gewinne des Vortags wieder ab und bleibt unter dem 50-Tage-Durchschnitt. Für den Host ist das ein klares Abwärtssignal, trotz positiver Analystenstimmen.",
+     "einordnung": "Die Analystenziele zeigen zwar erhebliches Erholungspotenzial, zugleich liegt der Bear Case der Citi nahe dem genannten langfristigen Tief. Aus meiner Sicht dominiert damit zunächst das Risiko, dass…",
+     "figures": "Hoch bei knapp 2.000 Euro, Tief unter 700 Euro; 50-Tage-Durchschnitt; Morgan Stanley: Overweight mit Kursziel 1.100 Euro; Citi: Base Case 1.083 Euro, Bear Case 700 Euro, Bull Case 1.500 Euro; Berenbe…"
+    },
+    {
+     "date": "2026-12-16",
+     "video_id": "Dhv5lm8KyGo",
+     "url": "https://www.youtube.com/watch?v=Dhv5lm8KyGo&t=1864s",
+     "channel": "onvista",
+     "kategorie": "chartanalyse",
+     "note": "Rheinmetall gibt die Gewinne des Vortags wieder ab und notiert unter der 50-Tage-Linie. Ein neuer Skyranger-Exportauftrag im hohen zweistelligen Millionenbereich hilft der Aktie kurzfristig nicht; zu…",
+     "einordnung": "Die Kursreaktion ist nachvollziehbar: Ein Auftrag im hohen zweistelligen Millionenbereich verblasst neben den erwarteten Milliardenprogrammen. Solange diese Vorhaben nicht als verbindliche Aufträge m…",
+     "figures": "Morgan-Stanley-Kursziel 1.100 €; Citigroup: Base Case 1.083 €, Bear Case 700 €, Bull Case 1.500 €; Berenberg-Kursziel 900 € bei 'Hold'; Skyranger-Auftrag im hohen zweistelligen Millionenbereich; gepl…"
+    },
+    {
+     "date": "2026-12-01",
+     "video_id": "zHc_uQVz8X4",
+     "url": "https://www.youtube.com/watch?v=zHc_uQVz8X4&t=3585s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Rheinmetall senkte die Umsatzprognose für 2030 nach Darstellung des Hosts deutlich. Egmond bleibt bei der Aktie weiterhin sehr vorsichtig.",
+     "einordnung": "Eine derart deutliche langfristige Prognosekürzung beschädigt die Wachstumsstory und dürfte bei hoher Bewertung besonders schwer wiegen. Der strukturelle Verteidigungsbedarf bleibt zwar bestehen, doc…",
+     "figures": "Umsatzprognose 2030 von 45 Milliarden auf 33 bis 37 Milliarden Euro gesenkt, etwa minus 25 Prozent."
+    },
+    {
+     "date": "2026-11-30",
+     "video_id": "rER_UiGXHMU",
+     "url": "https://www.youtube.com/watch?v=rER_UiGXHMU&t=536s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Rheinmetall war am Freitag mit einem Plus von 3,3 Prozent der stärkste DAX-Gewinner. Das Unternehmen senkte seine langfristige Umsatzperspektive von 45 Milliarden auf 33 bis 37 Milliarden Euro, bestä…",
+     "einordnung": "Der Kursanstieg trotz gesenkter Langfristperspektive zeigt, dass der Markt offenbar stärker auf die bestätigten kurzfristigen Ziele als auf das reduzierte Fernziel blickt. Die Bewertung bleibt anspru…",
+     "figures": "+3,3 %; langfristig 45 Mrd. auf 33–37 Mrd. Euro Umsatz; erste Boxer-Umsätze 2027; 80 Dollar WTI"
+    },
+    {
+     "date": "2026-11-30",
+     "video_id": "w_bhij-R5MM",
+     "url": "https://www.youtube.com/watch?v=w_bhij-R5MM&t=1662s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Rheinmetall senkt den Umsatzausblick für 2030 von 45 Mrd. auf 33 bis 37 Mrd. Euro, liegt damit aber nahe am bisherigen Analystenkonsens. Trotz breiter Kurszielsenkungen bleiben die genannten Ziele ob…",
+     "einordnung": "Die Kürzung des offiziellen Umsatzziels klingt zunächst negativ, ist aber weniger dramatisch, weil der neue Mittelwert dem genannten Konsens entspricht. Die Bewertung setzt weiterhin voraus, dass der…",
+     "figures": "Umsatzziel 2030: 33 bis 37 Mrd. Euro, Mittelwert 35 Mrd. Euro; operativer Gewinn von 2,44 auf 7 Mrd. Euro; KGV 17,6; Kursziele: UBS 1.050 Euro, DZ Bank 1.066 Euro, Morgan Stanley 1.100 Euro, Deutsche…"
+    },
+    {
+     "date": "2026-11-27",
+     "video_id": "NCfMNE60nDI",
+     "url": "https://www.youtube.com/watch?v=NCfMNE60nDI&t=199s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Rheinmetall lag vorbörslich rund 2 bis 2,5 Prozent im Plus. Der Host erwartet für den Rüstungssektor weiterhin gute Geschäfte und empfiehlt, einen Einstieg zu wagen.",
+     "einordnung": "Die strukturelle Nachfrage im europäischen Verteidigungssektor spricht für Rheinmetall, zugleich ist die Aktie stark von Erwartungen und politischer Nachrichtenlage abhängig. Nach kräftigen Bewegunge…",
+     "figures": "vorbörslich etwa +2 bis +2,5 %"
+    },
+    {
+     "date": "2026-11-27",
+     "video_id": "7-Tk8Fkvm1c",
+     "url": "https://www.youtube.com/watch?v=7-Tk8Fkvm1c&t=2242s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Rheinmetall senkt die Langfristziele für 2030 deutlich: Das Umsatzziel fällt von 45 auf 33 bis 37 Mrd. Euro, die operative Marge von über 20 auf rund 20 Prozent und der operative Gewinn von über 9 au…",
+     "einordnung": "Die positive Kursreaktion ist ein Lehrstück für Erwartungsmanagement: Schlechtere Ziele können bei extrem pessimistischer Positionierung trotzdem als Erleichterung wirken. Fundamental ist die entsche…",
+     "figures": "Umsatzziel 2030: 33 bis 37 Mrd. Euro, zuvor 45 Mrd. Euro; operative Marge rund 20%, zuvor über 20%; operativer Gewinn 6,6 bis 7,4 Mrd. Euro, zuvor über 9 Mrd. Euro; KGV 16, bei 1.000 Euro KGV 21; erw…"
+    },
+    {
+     "date": "2026-11-26",
+     "video_id": "tOxytSTlmX0",
+     "url": "https://www.youtube.com/watch?v=tOxytSTlmX0&t=519s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Rheinmetall zeigt vor dem anstehenden Kapitalmarkttag nach der jüngsten Schwäche eine leichte Erholung. Einzelne Analysten sprechen weiterhin Kaufempfehlungen aus.",
+     "einordnung": "Vor einem Kapitalmarkttag werden Erwartungen häufig vorweggenommen, wodurch die Aktie besonders anfällig für Enttäuschungen oder Gewinnmitnahmen ist. Die strukturelle Rüstungsnachfrage bleibt ein Plu…"
+    },
+    {
+     "date": "2026-11-26",
+     "video_id": "K9UDgUwObLo",
+     "url": "https://www.youtube.com/watch?v=K9UDgUwObLo&t=1191s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Vor dem Kapitalmarkttag erwartet der Markt für 2030 Umsatzziele zwischen 35 und 43 Mrd. €. Der Host sieht das eingepreiste Umsatzniveau von 30 Mrd. € als relativ niedrig, ein reduziertes Abwärtsrisik…",
+     "einordnung": "Die These lebt von einer Fortsetzung des europäischen Verteidigungsbooms und einer besseren Visibilität der Aufträge. Bei einem KGV von 16 wirkt die Bewertung nicht exzessiv, doch der Markt wird vor…",
+     "figures": "Erwartete Umsatzziele 2030: 35 bis 43 Mrd. €; eingepreistes Umsatzniveau 30 Mrd. €; KGV 16; Umsatz 50 Mrd. €; Marge 20 %; Insiderkäufe 700.000 €; Analystenziele 1.350 €, 1.340 €, 1.100 €, 1.000 € und…"
+    },
+    {
+     "date": "2026-11-24",
+     "video_id": "i6hLFUQiit4",
+     "url": "https://www.youtube.com/watch?v=i6hLFUQiit4&t=2255s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "news",
+     "note": "Vor dem Kapitalmarkttag am Donnerstag weist Egmond darauf hin, dass Rheinmetall bereits 60 Prozent vom Hoch gefallen ist. Er warnt davor, trotz des starken Kursrückgangs zu bullisch zu werden.",
+     "einordnung": "Ein starker Kursverlust allein macht einen Rüstungswert nicht automatisch günstig. Vor dem Kapitalmarkttag ist die entscheidende Frage, ob neue Ziele und Auftragsaussichten die bereits hohen Erwartun…",
+     "figures": "60 Prozent unter dem Hoch"
+    },
+    {
+     "date": "2026-11-12",
+     "video_id": "xE_TatFj0Pg",
+     "url": "https://www.youtube.com/watch?v=xE_TatFj0Pg&t=1432s",
+     "channel": "onvista",
+     "kategorie": "chartanalyse",
+     "note": "Rheinmetall steht nach Gewinnwarnungen aus der Branche unter Druck; der Kurs fiel von 1.000 auf 800 Euro. Der Host hält die Bewertung mit einem KGV von unter 18 für günstig und sieht insbesondere nac…",
+     "einordnung": "Der Rückgang hat die Bewertung deutlich entlastet, beseitigt aber nicht die zyklischen und politischen Erwartungen, die zuvor im Kurs steckten. Entscheidend wird sein, ob der Kapitalmarkttag neue Wac…",
+     "figures": "Kursrückgang von 1.000 auf 800 Euro, KGV unter 18, rund 20 Prozent niedrigere Kursziele."
+    }
+   ]
+  },
+  "ENR.DE": {
+   "name": "Siemens Energy (Omterra)",
+   "auftritte": [
+    {
+     "date": "2026-12-21",
+     "video_id": "5Atyz-RlsK0",
+     "url": "https://www.youtube.com/watch?v=5Atyz-RlsK0&t=457s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Siemens Energy erhielt aus Ägypten einen Großauftrag für Serviceleistungen an drei Kraftwerken über zwölf Jahre. Der Auftrag dürfte sich positiv auf den Aktienkurs auswirken.",
+     "einordnung": "Lang laufende Serviceverträge sind für einen Anlagenbauer besonders wertvoll, weil sie die Ertragsvisibilität über den ursprünglichen Projektabschluss hinaus erhöhen. Der positive Kurseffekt hängt de…",
+     "figures": "Serviceauftrag für drei Kraftwerke über 12 Jahre"
+    },
+    {
+     "date": "2026-12-08",
+     "video_id": "FVEnuDEOYYQ",
+     "url": "https://www.youtube.com/watch?v=FVEnuDEOYYQ&t=1732s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Siemens Energy gehörte mit Infineon, Hochtief und Siemens zu den größeren DAX-Verlierern und wurde vom Host als KI-naher, stark gehandelter Wert eingeordnet.",
+     "einordnung": "Bei Siemens Energy ist die Verbindung zur KI vor allem indirekt: Rechenzentren benötigen Strominfrastruktur, doch der Börsenkurs kann kurzfristig stärker vom Themenhandel als von Projektmargen bestim…"
+    },
+    {
+     "date": "2026-12-01",
+     "video_id": "zHc_uQVz8X4",
+     "url": "https://www.youtube.com/watch?v=zHc_uQVz8X4&t=504s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Siemens Energy führt gemeinsam mit Infineon und Hochtief die Gewinnerliste im DAX an. Der Host führt die Stärke auf die bullische Marktstimmung und Markteingriffe zurück; fundamental habe sich an die…",
+     "einordnung": "Siemens Energy ist ein Beispiel dafür, wie stark Marktstimmung und Sektorrotation kurzfristig über die Kursentwicklung entscheiden können. Gleichzeitig sprechen Umsatzwachstum und Margenexpansion, di…"
+    },
+    {
+     "date": "2026-12-01",
+     "video_id": "Y2UQB34KG14",
+     "url": "https://www.youtube.com/watch?v=Y2UQB34KG14&t=1440s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Siemens Energy zeigt laut Host ein Umsatzwachstum von 15 Prozent und eine Margenexpansion. Bank of America sieht Kurspotenzial bis 250 Euro.",
+     "einordnung": "Die Kombination aus Wachstum und steigenden Margen ist deutlich belastbarer als eine reine Stimmungsstory, die Bewertung von 19er-KGV verlangt aber operative Lieferung. Nach der starken Marktentwickl…",
+     "figures": "Kursziel 250 Euro; KGV 19; Umsatzwachstum 15 Prozent; Margenziel 20 bis 22 Prozent"
+    },
+    {
+     "date": "2026-11-30",
+     "video_id": "rER_UiGXHMU",
+     "url": "https://www.youtube.com/watch?v=rER_UiGXHMU&t=395s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "news",
+     "note": "Siemens Energy könnte nach Einschätzung des Hosts von der Erholung im KI-Handel und den positiven Vorgaben aus Asien profitieren.",
+     "einordnung": "Der Zusammenhang mit KI ist indirekt, aber nachvollziehbar: Mehr Rechenzentren erhöhen langfristig den Bedarf an Stromerzeugung und Netzinfrastruktur. Kurzfristig bleibt Siemens Energy allerdings sta…"
+    },
+    {
+     "date": "2026-11-24",
+     "video_id": "i6hLFUQiit4",
+     "url": "https://www.youtube.com/watch?v=i6hLFUQiit4&t=348s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "chartanalyse",
+     "note": "Siemens Energy gehört laut Egmond zu den größten Verlierern im DAX. Der übergeordnete Trend sei abwärts gerichtet, die Aktie ein klarer Verkauf.",
+     "einordnung": "Die Aktie verbindet hohe Erwartungen an den Energiewende- und Netzausbau mit einer ausgeprägten Kursdynamik. In einem risk-off geprägten Umfeld werden solche Erwartungen schnell zurückgesetzt, selbst…"
+    },
+    {
+     "date": "2026-11-23",
+     "video_id": "JxUsy_ZmS14",
+     "url": "https://www.youtube.com/watch?v=JxUsy_ZmS14&t=1829s",
+     "channel": "Rendezvous mit Harry",
+     "kategorie": "chartanalyse",
+     "note": "Siemens Energy zeigt laut Host eine bullische Flankenkorrektur und steht vor einem möglichen Ausbruch. Ein Wochenschluss über 141 bis 142 Euro würde die nächste Rally aktivieren.",
+     "einordnung": "Das Setup ist klar definiert, weil Trigger und langfristige Durchschnittslinie dicht beieinanderliegen. Gerade deshalb dürfte ein Fehlausbruch schnell erkennbar werden; die Bestätigung auf Wochenschl…",
+     "figures": "Ausbruchstrigger bei 141 bis 142 Euro auf Wochenschlussbasis; EMA 200 bei etwa 140 Euro."
+    },
+    {
+     "date": "2026-11-20",
+     "video_id": "kTysvvdJoAk",
+     "url": "https://www.youtube.com/watch?v=kTysvvdJoAk",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Siemens Energy wird im Video als weiterer Einzelwert behandelt.",
+     "einordnung": "Siemens Energy ist stärker von Energieinfrastruktur und Investitionszyklen abhängig als vom reinen KI-Sentiment. Der Wert kann deshalb als Kontrast zu den hoch bewerteten Technologietiteln dienen, bl…"
+    },
+    {
+     "date": "2026-11-17",
+     "video_id": "CnEStLtZP4I",
+     "url": "https://www.youtube.com/watch?v=CnEStLtZP4I&t=265s",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Der Host sieht kurzfristig die Möglichkeit einer Erholung, warnt aber vor der starken Abhängigkeit von KI-Nachrichten. Falls nach dem Wahlsieg der US-Demokraten weniger neue Rechenzentren gebaut werd…",
+     "einordnung": "Siemens Energy ist zwar ein Profiteur des Netzausbaus und steigender Strominfrastrukturinvestitionen, doch ein zu enger Fokus auf Rechenzentren erhöht die Zyklik der Story. Die Aussage des Hosts ist…"
+    },
+    {
+     "date": "2026-11-11",
+     "video_id": "0G2ZbU-tcm8",
+     "url": "https://www.youtube.com/watch?v=0G2ZbU-tcm8&t=1616s",
+     "channel": "onvista",
+     "kategorie": "fundamental",
+     "note": "Siemens Energy meldet ein Rekordjahr: Der Umsatz steigt um 15 %, der Nettogewinn mehr als verdoppelt sich und Siemens Gamesa arbeitet wieder profitabel. Die Dividende wird auf 2,30 € erhöht, der Auft…",
+     "einordnung": "Die operative Wende bei Siemens Gamesa und der Auftragsbestand liefern eine deutlich bessere Grundlage als die frühere Krisenerzählung. Bei einem KGV von 20 muss der Konzern allerdings die angekündig…",
+     "figures": "Umsatz +15 % auf über 44 Mrd. €, Nettogewinn über 4 Mrd. €, operative Marge 12,4 %, Dividende 2,30 €, Cashflow 8,8 Mrd. €, Auftragsbestand 164 Mrd. €, KGV 20, Ziel bis 2030: Umsatzwachstum 12–14 %, M…"
+    },
+    {
+     "date": "2026-11-10",
+     "video_id": "KRqHmPKgyFQ",
+     "url": "https://www.youtube.com/watch?v=KRqHmPKgyFQ",
+     "channel": "Fundamentalanalyse mit Egmond",
+     "kategorie": "fundamental",
+     "note": "Siemens Energy wird in der Videobeschreibung als weiterer anstehender Zahlengeber genannt.",
+     "einordnung": "Der Wert ist im Video nur kurz erwähnt. Die Reaktion auf die Zahlen dürfte stark davon abhängen, ob operative Fortschritte und der Auftragseingang die hohe Erwartungshaltung bestätigen."
+    },
+    {
+     "date": "2026-11-09",
+     "video_id": "mrV7Oatlozw",
+     "url": "https://www.youtube.com/watch?v=mrV7Oatlozw&t=660s",
+     "channel": "Der Aktionär - Märkte am Morgen",
+     "kategorie": "fundamental",
+     "note": "Siemens Energy war zuletzt schwach, könnte langfristig aber vom steigenden Energiebedarf durch KI und vom allgemeinen Energieinfrastruktur-Defizit profitieren. Der Host sieht bei Energiewerten einen…",
+     "einordnung": "Die strukturelle Stromnachfrage durch Rechenzentren ist ein plausibler Rückenwind, ersetzt aber keine Prüfung der Projektqualität und Bilanzrisiken. Nach einem Kursrutsch kann das Chance-Risiko-Verhä…"
+    }
+   ]
+  },
   "NVDA": {
    "name": "Nvidia",
    "auftritte": [
@@ -125,129 +1071,6 @@
     }
    ]
   },
-  "MU": {
-   "name": "Micron Technology",
-   "auftritte": [
-    {
-     "date": "2026-12-18",
-     "video_id": "79E0qJY7PYc",
-     "url": "https://www.youtube.com/watch?v=79E0qJY7PYc&t=164s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "fundamental",
-     "note": "Micron übertraf die Erwartungen deutlich; der Host nennt dabei einen Umsatz von 63,6 Milliarden US-Dollar und einen Gewinn von rund 40 US-Dollar je Aktie. Nachbörslich verlor die Aktie dennoch 7,2 Pr…",
-     "einordnung": "Die Reaktion zeigt den hohen Anspruch an Halbleiterwerte: Gute Ist-Zahlen genügen nicht, wenn der Ausblick oder die Kostenentwicklung Zweifel weckt. Für den Sektor ist das ein Warnsignal, auch wenn e…",
-     "figures": "Umsatz 63,6 Mrd. USD, Gewinn rund 40 USD je Aktie, nachbörslich -7,2%, Umsatz rund 1 Mrd. USD über den Erwartungen"
-    },
-    {
-     "date": "2026-12-18",
-     "video_id": "kF8b4v-opU8",
-     "url": "https://www.youtube.com/watch?v=kF8b4v-opU8&t=4s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Martin Goersch hebt die hervorragenden Quartalszahlen mit Rekordumsätzen und -gewinnen hervor. Die Aktie reagiert dennoch mit einem Rückgang, weil der Markt eine Wachstumsverlangsamung und die sogena…",
-     "einordnung": "Die niedrige Bewertung wirkt angesichts der genannten Gewinn- und Cashflow-Dynamik auffällig, doch ein KGV von 4,6 ist bei einem stark zyklischen Speicherhersteller kein Selbstläufer. Die negative Ku…",
-     "figures": "Der Umsatz stieg um 366 % auf 63,6 Mrd. USD und lag damit über den erwarteten 62,2 Mrd. USD. Cloud Memory wuchs um 300 % auf 20,9 Mrd. USD, Core Data Center um 780 % auf 20,9 Mrd. USD, Mobile/Client…"
-    },
-    {
-     "date": "2026-12-17",
-     "video_id": "rirsNLu08ZM",
-     "url": "https://www.youtube.com/watch?v=rirsNLu08ZM&t=205s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Micron legt heute Abend Quartalszahlen vor und notiert an der 200-Tage-Linie. Bei guten Zahlen und einem überzeugenden Ausblick hält der Host einen Rebreak über diese Marke für möglich; Analysten beu…",
-     "einordnung": "Micron ist derzeit ein klarer Ereigniswert: Die Zahlen können die kurzfristige Richtung der gesamten Speicher- und KI-Lieferkette prägen. Die hohe Erwartungshaltung erhöht allerdings auch das Risiko…",
-     "figures": "Erwarteter Quartalsgewinn: 38 Dollar, das Neunfache des Vorjahres"
-    },
-    {
-     "date": "2026-12-17",
-     "video_id": "h_Q0t3MZGU8",
-     "url": "https://www.youtube.com/watch?v=h_Q0t3MZGU8&t=480s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Die Anleger warteten auf die Quartalszahlen von Micron am Donnerstagabend. Eine positive Nachricht könnte die laufende Chip- und KI-Rally weiter antreiben.",
-     "einordnung": "Meine Einordnung: Micron ist in diesem Video der kurzfristige Lackmustest für die Halbleiter-Rally. Nicht nur die vergangenen Zahlen, sondern vor allem der Ausblick entscheidet darüber, ob das Moment…"
-    },
-    {
-     "date": "2026-12-15",
-     "video_id": "qh5-VOIo-Jo",
-     "url": "https://www.youtube.com/watch?v=qh5-VOIo-Jo&t=2734s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Micron veröffentlicht die Quartalszahlen nach Börsenschluss in den USA. Egmond erwartet, dass selbst gute Zahlen nur kurzfristig für steigende Kurse sorgen könnten, bevor Insider wieder verkaufen.",
-     "einordnung": "Micron ist ein wichtiger Stimmungstest für den Halbleitersektor, aber gute Zahlen können bei hohen Erwartungen bereits eingepreist sein. Die Marktdiskussion um einen möglichen Gewinnsprung steht dami…"
-    },
-    {
-     "date": "2026-12-15",
-     "video_id": "9r-h9PFmDX0",
-     "url": "https://www.youtube.com/watch?v=9r-h9PFmDX0&t=2733s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Micron zeigt einen Fehlausbruch und anschließend eine ABC-Korrektur. Wedbush erwartet eine Gewinnüberraschung, während die Speicherpreise über den Spotpreisen liegen.",
-     "einordnung": "Die über den Spotpreisen liegenden Speicherpreise liefern einen fundamental positiven Hinweis, ändern aber nichts an der hohen Zyklik des Geschäfts. Der Rückfall unter 800 US-Dollar macht die Rückero…",
-     "figures": "Wedbush-Kursziel 1.200 US-Dollar, zuvor 1.400 US-Dollar; Unterstützung bei 739,65 US-Dollar; Zahlen am 17. Dezember; Speicherpreise über den Spotpreisen"
-    },
-    {
-     "date": "2026-12-14",
-     "video_id": "So-9gdUDhhc",
-     "url": "https://www.youtube.com/watch?v=So-9gdUDhhc&t=2429s",
-     "channel": "Rendezvous mit Harry",
-     "kategorie": "chartanalyse",
-     "note": "Micron hat eine Korrektur von 55 Prozent hinter sich und bildet laut Host einen kleinen inversen Schulter-Kopf-Schulter-Boden. Ein Ausbruch über 850 Dollar wäre ein positives Signal.",
-     "einordnung": "Das Setup ist klar konditioniert: Nicht die vermutete Bodenformation, sondern erst deren Ausbruch liefert die Bestätigung. Bis dahin bleibt Micron trotz des bereits starken Rückgangs ein spekulativer…",
-     "figures": "55 Prozent (Korrektur), 850 Dollar (Ausbruchslevel)"
-    },
-    {
-     "date": "2026-12-11",
-     "video_id": "bgA-zeF2EOo",
-     "url": "https://www.youtube.com/watch?v=bgA-zeF2EOo&t=2786s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Micron verfügt laut Host über hohe Liquidität und plant ein umfangreiches Rückkaufprogramm. Zudem wurden erste LP-DDR6-Speichermuster für Fahrzeuge und Robotik vorgestellt; charttechnisch sieht der H…",
-     "einordnung": "Die Kombination aus hoher Liquidität, starkem Free Cashflow und neuen Speicheranwendungen ist fundamental konstruktiv. Die große Distanz zwischen 730 und 660 Dollar zeigt jedoch, dass der Titel trotz…",
-     "figures": "73 Milliarden Dollar liquide Mittel; 35 Milliarden Dollar genehmigtes Rückkaufvolumen; 33 Milliarden Dollar Free Cashflow; mehr als 100 Milliarden Dollar mögliche Rückkäufe; 80 Prozent mehr Bandbreit…"
-    },
-    {
-     "date": "2026-12-10",
-     "video_id": "-AAo2CQs4SM",
-     "url": "https://www.youtube.com/watch?v=-AAo2CQs4SM&t=2641s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Micron zeigt laut Host eine inverse Schulter-Kopf-Schulter-Formation. Neben starken Finanzkennzahlen wird ein umfangreiches Aktienrückkaufprogramm genannt; charttechnisch erwartet der Host eine Beweg…",
-     "einordnung": "Die Kombination aus niedrigem KGV und starkem Cashflow wirkt attraktiv, ist bei einem Speicherchiphersteller aber ohne Zyklikabschlag kaum zu beurteilen. Die inverse Schulter-Kopf-Schulter-Formation…",
-     "figures": "KGV 4,2, Quartalsumsatz 54,2 Mrd. US-Dollar, Free Cashflow 33,2 Mrd. US-Dollar, Aktienrückkaufvolumen über 35 Mrd. US-Dollar, liquide Mittel 73,5 Mrd. US-Dollar, Kursziel von Bernstein 760 US-Dollar,…"
-    },
-    {
-     "date": "2026-12-01",
-     "video_id": "Y2UQB34KG14",
-     "url": "https://www.youtube.com/watch?v=Y2UQB34KG14&t=2535s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Micron zeigt eine starke Erholung und nach Einschätzung des Hosts fundamentale Stärke mit Rekordumsätzen und hoher Bruttomarge. Der Abverkauf sei angesichts der anhaltend hohen Nachfrage nach Speiche…",
-     "einordnung": "Ein KGV unter 3 wäre selbst für einen zyklischen Speicherchiphersteller außergewöhnlich niedrig, sofern Umsatz und Marge nicht am Zyklushoch stehen. Die sehr hohe genannte Bruttomarge macht die These…",
-     "figures": "Kurs unter 600 US-Dollar; KGV unter 3; Umsatz 61,5 Mrd. US-Dollar; Bruttomarge 87 Prozent; Aktienrückkauf 35 Mrd. US-Dollar"
-    },
-    {
-     "date": "2026-11-30",
-     "video_id": "w_bhij-R5MM",
-     "url": "https://www.youtube.com/watch?v=w_bhij-R5MM&t=3323s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Der Micron-Präsident erwartet eine Verschärfung der DRAM-Versorgung in den Jahren 2027 und 2028. TrendForce sieht die Preise jedoch bereits am Hoch; charttechnisch befindet sich die Aktie im Abwärtst…",
-     "einordnung": "Micron ist ein klassischer Zykliker: Eine erwartete DRAM-Verknappung wäre positiv, doch ein Preisgipfel bei Speicherchips kann der Aktie zunächst den Rückenwind nehmen. Der Chart mahnt deshalb zu meh…",
-     "figures": "Kursziel 800 bis 1.000 USD; nur 50% der Kundennachfrage können bedient werden"
-    },
-    {
-     "date": "2026-11-25",
-     "video_id": "cDqGhCBfAsY",
-     "url": "https://www.youtube.com/watch?v=cDqGhCBfAsY&t=2270s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "BNP Paribas senkt das Kursziel für Micron drastisch auf 775 Dollar, während andere Analysten deutlich optimistischer bleiben. Der Host spricht von einem möglichen Super-Speicherzyklus.",
-     "einordnung": "Das extrem niedrige KGV signalisiert bei Micron eher Zyklik und hohe Gewinnunsicherheit als eine risikolose Unterbewertung. Die große Spanne der Analystenziele zeigt, wie stark die Einschätzung von D…",
-     "figures": "BNP-Kursziel 775 Dollar; KGV 3,6; andere Analystenziele 1.200 bis 3.000 Dollar"
-    }
-   ]
-  },
   "NKE": {
    "name": "Nike",
    "auftritte": [
@@ -368,253 +1191,6 @@
      "note": "Bank of America hat Nike auf Underperform abgestuft und das Kursziel von 47 auf 30 US-Dollar gesenkt. Die EPS-Prognosen für 2027 und 2028 wurden um 11 beziehungsweise 12 Prozent reduziert; eine Umsat…",
      "einordnung": "Eine hohe Dividendenrendite ist bei einer Ausschüttungsquote von über 100 Prozent kein ausreichender Sicherheitsanker. Solange Umsatz- und Gewinnwende erst für 2028 erwartet werden, bleibt die Aktie…",
      "figures": "Neues Kursziel 30 US-Dollar; vorher 47 US-Dollar; EPS-Prognosen 2027 und 2028 um 11 beziehungsweise 12 Prozent gesenkt; EPS 143 beziehungsweise 187; Dividendenrendite 4,6 Prozent; Ausschüttungsquote…"
-    }
-   ]
-  },
-  "^GDAXI": {
-   "name": "DAX",
-   "auftritte": [
-    {
-     "date": "2026-12-18",
-     "video_id": "79E0qJY7PYc",
-     "url": "https://www.youtube.com/watch?v=79E0qJY7PYc&t=387s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "chartanalyse",
-     "note": "Der DAX schloss am Vortag 1,42 Prozent höher und startete laut Host stabil im Bereich von 25.000 Punkten. Die aktuelle Marktdatengrundlage weist den Index mit 25.176 Punkten und ebenfalls 1,42 Prozen…",
-     "einordnung": "Die Erholung ist angesichts der schwachen Anlegerstimmung zunächst positiv, aber noch kein belastbarer Beweis für eine neue Aufwärtsphase. Der Verfallstag kann Kursbewegungen zusätzlich verzerren und…",
-     "figures": "DAX +1,42%, Host: 25.000 Punkte, aktuell laut Marktdaten: 25.176 Punkte"
-    },
-    {
-     "date": "2026-12-17",
-     "video_id": "rirsNLu08ZM",
-     "url": "https://www.youtube.com/watch?v=rirsNLu08ZM&t=478s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "chartanalyse",
-     "note": "Der DAX fiel unter die 25.000-Punkte-Marke und rutschte bereits unter die 200-Tage-Linie. Heute versucht der Leitindex eine Gegenbewegung; entscheidend ist laut Host, dass die alten Verlaufstiefs hal…",
-     "einordnung": "Der Sprung über 25.000 Punkte wäre zunächst nur eine technische Reparatur und noch keine Trendwende. Solange der DAX unter seiner 200-Tage-Linie notiert beziehungsweise die alten Tiefs gefährdet, ble…",
-     "figures": "Schlussstand: 24.823 Punkte; Tagesverlust: 1,27 Prozent; wichtige Marke: 25.000 Punkte"
-    },
-    {
-     "date": "2026-12-15",
-     "video_id": "qh5-VOIo-Jo",
-     "url": "https://www.youtube.com/watch?v=qh5-VOIo-Jo&t=2562s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "chartanalyse",
-     "note": "Der DAX liegt laut Egmond seit Jahresanfang nur 2,48 Prozent im Plus. Das entspreche im Wesentlichen der Dividendenrendite und sei daher keine echte Kursrally.",
-     "einordnung": "Die Kombination aus geringem Jahreskursgewinn und aktuellem Tagesminus bestätigt das vorsichtige Bild. Deutsche Export- und Autowerte bleiben besonders anfällig für schwache globale Nachfrage und die…",
-     "figures": "+2,48% seit Jahresanfang; DAX laut Marktdaten 25.142 Punkte, -0,85%"
-    },
-    {
-     "date": "2026-12-15",
-     "video_id": "9r-h9PFmDX0",
-     "url": "https://www.youtube.com/watch?v=9r-h9PFmDX0&t=0s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Der DAX fällt laut Host um 0,75 Prozent und wird von der Technologieschwäche belastet. Eine Bodenbildung nahe den November-Tiefs bleibt möglich; laut aktuellen Marktdaten liegt der DAX bei minus 0,85…",
-     "einordnung": "Die Kombination aus schwachem DAX und extremer Angst spricht eher für einen fragilen Stabilisierungsversuch als für einen bestätigten Trendwechsel. Die deutlich freundlicheren US-Futures zeigen aller…",
-     "figures": "DAX laut Host -0,75%; DAX laut Marktdaten -0,85%; erwartetes S&P-500-EPS-Wachstum laut Morgan Stanley +14%; durchschnittliches Analystenziel für den S&P 500 +21%; S&P 500 Future +0,31%; Nasdaq 100 Fu…"
-    },
-    {
-     "date": "2026-12-14",
-     "video_id": "oJ7ivY7_YAs",
-     "url": "https://www.youtube.com/watch?v=oJ7ivY7_YAs&t=465s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "chartanalyse",
-     "note": "Der DAX beendete die vergangene Woche 2,3 Prozent tiefer und rutschte am Freitag zeitweise unter 24.900 Punkte. Der Schlussstand lag bei 25.315 Punkten, heute wird ein schwächerer Start erwartet; zug…",
-     "einordnung": "Die relative Robustheit auf Monatssicht darf nicht überbewertet werden, denn der Wochendruck zeigt eine klare Abkühlung. Die geringere Technologiegewichtung schützt zwar vor einem reinen KI-Ausverkau…",
-     "figures": "Woche -2,3 Prozent; Freitag zeitweise unter 24.900 Punkten; Schlussstand laut Host 25.315 Punkte, laut Marktdaten 25.316 Punkte; Tagesveränderung -1,13 Prozent; seit Jahresbeginn +3,4 Prozent; Dezemb…"
-    },
-    {
-     "date": "2026-12-14",
-     "video_id": "So-9gdUDhhc",
-     "url": "https://www.youtube.com/watch?v=So-9gdUDhhc&t=96s",
-     "channel": "Rendezvous mit Harry",
-     "kategorie": "chartanalyse",
-     "note": "Der DAX bewegt sich seitwärts und bleibt in seiner bisherigen Handelsspanne gefangen. Als mögliche Unterstützung nennt der Host den Wochen-EMA 100 bei 23.758 Punkten.",
-     "einordnung": "Das Chartbild spricht eher für eine Konsolidierung als für einen neuen dynamischen Trend. Angesichts eines aktuellen Datenstands von 25.358 Punkten liegt die genannte Unterstützung deutlich unter dem…",
-     "figures": "23.758 Punkte (Wochen-EMA 100)"
-    },
-    {
-     "date": "2026-12-10",
-     "video_id": "2bTesKfn4wk",
-     "url": "https://www.youtube.com/watch?v=2bTesKfn4wk&t=470s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "chartanalyse",
-     "note": "Der DAX bewegte sich in Richtung der Marke von 26.000 Punkten und schloss bei 25.975 Punkten. Für heute erwartet der Host im Zuge der Fed-Nachwirkungen einen schwächeren Auftakt.",
-     "einordnung": "Der Schluss nahe 26.000 Punkten dokumentiert zunächst relative Stärke, doch der US-Zinsimpuls kann diese Stabilität kurzfristig auf die Probe stellen. Nach einem solchen Anstieg ist die Qualität des…",
-     "figures": "Schlussstand 25.975 Punkte; Tagesplus 0,84 %"
-    },
-    {
-     "date": "2026-12-08",
-     "video_id": "z0N8vUDL2JE",
-     "url": "https://www.youtube.com/watch?v=z0N8vUDL2JE&t=459s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "chartanalyse",
-     "note": "Der DAX hat laut Host die Marke von 26.000 Punkten im Visier und könnte zu seinen Hochs zurückkehren. Gleichzeitig war die Volatilität in den vergangenen Wochen hoch.",
-     "einordnung": "Der Abstand zur genannten Marke ist gering, doch nach dem Rückgang bleibt der Ausbruch nicht automatisch bestätigt. Der DAX braucht für einen nachhaltigen Vorstoß vor allem ein freundlicheres interna…",
-     "figures": "26.000 Punkte; Schlussstand 25.799 Punkte, -0,45%"
-    },
-    {
-     "date": "2026-12-08",
-     "video_id": "FVEnuDEOYYQ",
-     "url": "https://www.youtube.com/watch?v=FVEnuDEOYYQ&t=2733s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "chartanalyse",
-     "note": "Der DAX stieg im Wochenverlauf um 1 Prozent, getragen von Infineon, Siemens Energy, Siemens und Hochtief. Egmond warnt vor einem möglichen Kurseinbruch Anfang 2027.",
-     "einordnung": "Die relative Stärke des DAX gegenüber der US-Technologiebörse wirkt auf den ersten Blick beruhigend, ist aber stark von wenigen thematischen Schwergewichten abhängig. Bei einer Drehung aus Infrastruk…",
-     "figures": "Plus 1 Prozent im Wochenverlauf, Marktkapitalisierung von 2,1 Billionen Euro; DAX aktuell 25.759 Punkte, minus 0,16 Prozent"
-    },
-    {
-     "date": "2026-12-07",
-     "video_id": "zxiz54diAI4",
-     "url": "https://www.youtube.com/watch?v=zxiz54diAI4&t=386s",
-     "channel": "Rendezvous mit Harry",
-     "kategorie": "chartanalyse",
-     "note": "Der Host beschreibt Europa als vergleichsweise stabil, begünstigt durch niedrigere Bewertungen und eine geringere KI-Abhängigkeit als in den USA. Die genannte Unterstützungszone bei rund 4.800 Punkte…",
-     "einordnung": "Die relative Stabilität Europas gegenüber dem US-Technologiesektor ist grundsätzlich plausibel, die genannte DAX-Marke von 4.800 Punkten ist jedoch offensichtlich nicht mit dem aktuellen Indexniveau…",
-     "figures": "Host: Unterstützung bei etwa 4.800 Punkten; Wochen-EMA 100 bei 23.735 Punkten. Aktueller Marktdatenstand: 25.799 Punkte."
-    },
-    {
-     "date": "2026-12-07",
-     "video_id": "4Yarsja2A_8",
-     "url": "https://www.youtube.com/watch?v=4Yarsja2A_8&t=0s",
-     "channel": "onvista",
-     "kategorie": "makro",
-     "note": "Der Host beschreibt den DAX bei rund 25.900 Punkten als seitwärts laufend, während der Nasdaq 100 unter 27.000 Punkten bärisches Momentum zeigt. Schwache US-Arbeitsmarktdaten und die erwartete Fed-Zi…",
-     "einordnung": "Die Divergenz zwischen einem relativ stabilen DAX und dem schwächeren US-Technologiesektor passt zum aktuellen Bewertungs- und KI-Risikothema. Solange der Nasdaq 100 unter 27.000 Punkten bleibt, domi…",
-     "figures": "Host: DAX 25.900 Punkte, Nasdaq 100 unter 27.000 Punkten; Marktdaten: DAX 25.799 Punkte, Nasdaq-100-Future 26.439 Punkte; Nasdaq-100-Unterstützung 25.000 Punkte, Widerstand 27.000 Punkte; erwartete U…"
-    },
-    {
-     "date": "2026-12-03",
-     "video_id": "Aq8LqlCeCq0",
-     "url": "https://www.youtube.com/watch?v=Aq8LqlCeCq0&t=555s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "chartanalyse",
-     "note": "Der DAX schloss 0,95 Prozent höher bei 25.801 Punkten und setzte damit die Gewinne der Vortage fort. Am Morgen wurde der Index im Video bei 25.840 Punkten und 0,15 Prozent Plus gesehen; die aktuellen…",
-     "einordnung": "Der DAX bleibt trotz der hohen Notierung konstruktiv, zeigt aber bei nachlassender Dynamik eine erhöhte Anfälligkeit für Verschnaufpausen. Die Abweichung zwischen dem frühen Video-Stand und den aktue…",
-     "figures": "Schluss 25.801 Punkte, +0,95%; im Video am Morgen 25.840 Punkte, +0,15%; aktuell laut Marktdaten 25.813 Punkte, +0,04%"
-    }
-   ]
-  },
-  "IFX.DE": {
-   "name": "Infineon",
-   "auftritte": [
-    {
-     "date": "2026-12-18",
-     "video_id": "79E0qJY7PYc",
-     "url": "https://www.youtube.com/watch?v=79E0qJY7PYc&t=401s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Infineon legte am Vortag 6 Prozent zu, wurde vorbörslich aber mit 2 Prozent belastet. Als Auslöser nennt der Host den schwachen Ausblick von Micron.",
-     "einordnung": "Die Reaktion zeigt die hohe sektorale Korrelation innerhalb der Halbleiterbranche: Selbst gute eigene Kursmomentum kann durch eine negative Nachricht bei einem wichtigen Branchenwert rasch überlagert…",
-     "figures": "Gestern +6%, vorbörslich -2%"
-    },
-    {
-     "date": "2026-12-08",
-     "video_id": "FVEnuDEOYYQ",
-     "url": "https://www.youtube.com/watch?v=FVEnuDEOYYQ&t=1732s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Infineon gehörte gemeinsam mit Siemens Energy, Hochtief und Siemens zu den größeren Verlierern im DAX. Egmond ordnet diese Aktien als KI-nahe Werte ein, die stark hin- und hergehandelt werden.",
-     "einordnung": "Infineon ist fundamental stärker von Automobil-, Industrie- und Leistungshalbleitern abhängig als von reiner KI. Die Einordnung als KI-Play zeigt daher vor allem, wie weit das Narrativ inzwischen auf…"
-    },
-    {
-     "date": "2026-12-01",
-     "video_id": "Z1A7bdox9v4",
-     "url": "https://www.youtube.com/watch?v=Z1A7bdox9v4&t=440s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Infineon gehört zu den Gewinnern und profitiert von der Erholung im KI-Handel.",
-     "einordnung": "Infineon wird derzeit vor allem als europäischer Mitläufer des KI- und Halbleitertrends gespielt. Das kann den Kurs stützen, macht ihn aber zugleich abhängig von der Stimmung gegenüber dem gesamten C…"
-    },
-    {
-     "date": "2026-12-01",
-     "video_id": "zHc_uQVz8X4",
-     "url": "https://www.youtube.com/watch?v=zHc_uQVz8X4&t=504s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "chartanalyse",
-     "note": "Infineon zählt gemeinsam mit Siemens Energy und Hochtief zu den führenden Gewinnern im DAX. Der Host führt den Anstieg vor allem auf die bullische Stimmung und die staatlichen Markteingriffe zurück;…",
-     "einordnung": "Infineon profitiert als Halbleiterwert besonders stark von einer KI- und Chiprotation, bleibt aber zyklisch und damit anfällig für eine abrupte Neubewertung. Die Kursdynamik ist derzeit überzeugender…"
-    },
-    {
-     "date": "2026-11-30",
-     "video_id": "rER_UiGXHMU",
-     "url": "https://www.youtube.com/watch?v=rER_UiGXHMU&t=434s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "chartanalyse",
-     "note": "Infineon ist technisch angeschlagen, nachdem die Aktie unter die 200-Tage-Linie gefallen ist und auf dem Niveau vom April notiert. Der Host hält in den kommenden Wochen dennoch eine Erholung für mögl…",
-     "einordnung": "Der Bruch der 200-Tage-Linie ist zunächst ein Warnsignal und kein Einstiegssignal. Eine Gegenbewegung ist nach der Schwäche zwar möglich, müsste aber durch eine Rückkehr über wichtige technische Mark…",
-     "figures": "200-Tage-Linie; April-Niveau"
-    },
-    {
-     "date": "2026-11-27",
-     "video_id": "NCfMNE60nDI",
-     "url": "https://www.youtube.com/watch?v=NCfMNE60nDI&t=297s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Infineon lag vorbörslich rund 3,5 Prozent im Plus. Der Host ordnet die Bewegung als Erholung des KI-Trades ein.",
-     "einordnung": "Der Kursimpuls zeigt, wie schnell Halbleiterwerte bei einer besseren Technologiestimmung drehen können. Eine Tageserholung ersetzt jedoch noch keine nachhaltige Nachfragebelebung über die zyklischen…",
-     "figures": "vorbörslich +3,5 %"
-    },
-    {
-     "date": "2026-11-26",
-     "video_id": "tOxytSTlmX0",
-     "url": "https://www.youtube.com/watch?v=tOxytSTlmX0&t=533s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Infineon lag zeitweise 7 Prozent im Plus. Auch die asiatischen Wettbewerber SK Hynix und Samsung waren zunächst stark, gaben ihre Gewinne im weiteren Verlauf aber wieder ab.",
-     "einordnung": "Der Sprung zeigt die hohe Hebelwirkung von Halbleiterwerten auf eine technische Erholung im Sektor. Dass die asiatische Konkurrenz später wieder abverkauft wurde, mahnt allerdings zur Vorsicht gegenü…",
-     "figures": "Infineon zeitweise plus 7 Prozent"
-    },
-    {
-     "date": "2026-11-24",
-     "video_id": "W11kFdFSLpA",
-     "url": "https://www.youtube.com/watch?v=W11kFdFSLpA&t=963s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "fundamental",
-     "note": "Infineon stieg im Sog der KI-Rally um 6,6 Prozent. Das Analystenhaus Rothschild sprach eine Kaufempfehlung mit einem Kursziel von 65 Euro aus; zusätzlich stützt ein Aktienrückkauf. Seit Juni war die…",
-     "einordnung": "Die Erholung ist angesichts des vorherigen Einbruchs kräftig, aber der Kursverfall zeigt zugleich, wie zyklisch der Halbleiterwert wahrgenommen wird. Das Rückkaufprogramm kann den Kurs stabilisieren,…",
-     "figures": "+6,6%, Kursziel 65 Euro, etwa 89 Euro auf 44 Euro, rund -45%"
-    },
-    {
-     "date": "2026-11-24",
-     "video_id": "i6hLFUQiit4",
-     "url": "https://www.youtube.com/watch?v=i6hLFUQiit4&t=348s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "chartanalyse",
-     "note": "Infineon fiel auf 46 Euro. Egmond erwartet, dass die Aktie zum Jahresende unter dem Niveau von Ende 2025 schließt; Erholungen seien daher Verkaufsgelegenheiten.",
-     "einordnung": "Infineon ist als zyklischer Halbleiterwert besonders anfällig für eine Kombination aus Konjunkturschwäche, Lagerkorrekturen und sinkender Risikobereitschaft. Der Kurs zeigt damit eher die Branchen- a…",
-     "figures": "Aktuell 46 Euro, 37,60 Euro zum Jahresende 2025, laut Host noch 15 Prozent bis zum Jahresanfangsniveau"
-    },
-    {
-     "date": "2026-11-17",
-     "video_id": "CnEStLtZP4I",
-     "url": "https://www.youtube.com/watch?v=CnEStLtZP4I&t=366s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Infineon war gemeinsam mit Siemens Energy einer der größten Gewinner im DAX. Der Host hält die Kursgewinne jedoch für nicht nachhaltig und erwartet, dass bis zum Jahresende ein großer Teil davon wied…",
-     "einordnung": "Die Einschätzung passt zu einem zyklischen Halbleiterwert, dessen Kurs stark von Gewinnrevisionen und nicht nur von der aktuellen Unternehmenslage abhängt. Nach einer kräftigen Erholung steigt das Rü…",
-     "figures": "28,3 Prozent Performance seit Jahresanfang, zwischenzeitlich 80 bis 85 EUR, zuletzt unter 50 EUR"
-    },
-    {
-     "date": "2026-11-11",
-     "video_id": "0G2ZbU-tcm8",
-     "url": "https://www.youtube.com/watch?v=0G2ZbU-tcm8&t=1094s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Infineon steigert den Umsatz um 12 % und verdoppelt das Geschäft mit KI-Rechenzentren auf 1,7 Mrd. €. Der Nettogewinn wächst um 50 %; der Host bleibt bullish, obwohl die Analystenziele weit auseinand…",
-     "einordnung": "Die breite Spanne der Kursziele zeigt, wie stark die Bewertung von den Annahmen zur KI-Dynamik abhängt. Operativ spricht das Gewinnwachstum für Rückenwind, doch die niedrigere HSBC-Einschätzung erinn…",
-     "figures": "Umsatz +12 % auf über 16 Mrd. €, KI-Umsatz 1,7 Mrd. €, Nettogewinn +50 % auf 1,5 Mrd. €, Prognose 2026/27: Umsatz 20 Mrd. €, Marge 25 %, Kursziele: HSBC 55 €, Berenberg 100 €, JP Morgan 96 €, Goldman…"
-    },
-    {
-     "date": "2026-11-10",
-     "video_id": "KRqHmPKgyFQ",
-     "url": "https://www.youtube.com/watch?v=KRqHmPKgyFQ&t=1267s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Infineon meldete gute Zahlen, doch der Host stellt dem tatsächlichen EBIT das bereinigte EBIT gegenüber. Der Rechenzentrumsumsatz soll um 80 Prozent auf 4,0 Mrd. Euro steigen; zugleich wird der Auftr…",
-     "einordnung": "Die Wachstumsstory im Rechenzentrum ist attraktiv, aber die deutliche Differenz zwischen berichteten und bereinigten Kennzahlen verlangt einen kritischen Blick auf die Ergebnisqualität. Das Ausbleibe…",
-     "figures": "EBIT 2,214 Mrd. Euro, bereinigtes EBIT 3,22 Mrd. Euro, EBIT-Marge 13,5 Prozent, bereinigte Marge 19,7 Prozent, Rechenzentrumsumsatz plus 80 Prozent auf 4,0 Mrd. Euro"
     }
    ]
   },
@@ -1103,130 +1679,6 @@
      "kategorie": "news",
      "note": "Meta wird als Unternehmen genannt, dessen Zahlen am Mittwochabend erwartet werden.",
      "einordnung": "Die Aktie ist damit vor allem ein kurzfristiger Ergebnis- und Sentimenttermin. Konkrete Aussagen zu Zahlen oder Kursrichtung liefert das Rohmaterial nicht."
-    }
-   ]
-  },
-  "RHM.DE": {
-   "name": "Rheinmetall",
-   "auftritte": [
-    {
-     "date": "2026-12-18",
-     "video_id": "RS6MSWHpL4I",
-     "url": "https://www.youtube.com/watch?v=RS6MSWHpL4I&t=3s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Die Aktie gibt die Gewinne des Vortags wieder ab und bleibt unter dem 50-Tage-Durchschnitt. Für den Host ist das ein klares Abwärtssignal, trotz positiver Analystenstimmen.",
-     "einordnung": "Die Analystenziele zeigen zwar erhebliches Erholungspotenzial, zugleich liegt der Bear Case der Citi nahe dem genannten langfristigen Tief. Aus meiner Sicht dominiert damit zunächst das Risiko, dass…",
-     "figures": "Hoch bei knapp 2.000 Euro, Tief unter 700 Euro; 50-Tage-Durchschnitt; Morgan Stanley: Overweight mit Kursziel 1.100 Euro; Citi: Base Case 1.083 Euro, Bear Case 700 Euro, Bull Case 1.500 Euro; Berenbe…"
-    },
-    {
-     "date": "2026-12-16",
-     "video_id": "Dhv5lm8KyGo",
-     "url": "https://www.youtube.com/watch?v=Dhv5lm8KyGo&t=1864s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Rheinmetall gibt die Gewinne des Vortags wieder ab und notiert unter der 50-Tage-Linie. Ein neuer Skyranger-Exportauftrag im hohen zweistelligen Millionenbereich hilft der Aktie kurzfristig nicht; zu…",
-     "einordnung": "Die Kursreaktion ist nachvollziehbar: Ein Auftrag im hohen zweistelligen Millionenbereich verblasst neben den erwarteten Milliardenprogrammen. Solange diese Vorhaben nicht als verbindliche Aufträge m…",
-     "figures": "Morgan-Stanley-Kursziel 1.100 €; Citigroup: Base Case 1.083 €, Bear Case 700 €, Bull Case 1.500 €; Berenberg-Kursziel 900 € bei 'Hold'; Skyranger-Auftrag im hohen zweistelligen Millionenbereich; gepl…"
-    },
-    {
-     "date": "2026-12-01",
-     "video_id": "zHc_uQVz8X4",
-     "url": "https://www.youtube.com/watch?v=zHc_uQVz8X4&t=3585s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Rheinmetall senkte die Umsatzprognose für 2030 nach Darstellung des Hosts deutlich. Egmond bleibt bei der Aktie weiterhin sehr vorsichtig.",
-     "einordnung": "Eine derart deutliche langfristige Prognosekürzung beschädigt die Wachstumsstory und dürfte bei hoher Bewertung besonders schwer wiegen. Der strukturelle Verteidigungsbedarf bleibt zwar bestehen, doc…",
-     "figures": "Umsatzprognose 2030 von 45 Milliarden auf 33 bis 37 Milliarden Euro gesenkt, etwa minus 25 Prozent."
-    },
-    {
-     "date": "2026-11-30",
-     "video_id": "rER_UiGXHMU",
-     "url": "https://www.youtube.com/watch?v=rER_UiGXHMU&t=536s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Rheinmetall war am Freitag mit einem Plus von 3,3 Prozent der stärkste DAX-Gewinner. Das Unternehmen senkte seine langfristige Umsatzperspektive von 45 Milliarden auf 33 bis 37 Milliarden Euro, bestä…",
-     "einordnung": "Der Kursanstieg trotz gesenkter Langfristperspektive zeigt, dass der Markt offenbar stärker auf die bestätigten kurzfristigen Ziele als auf das reduzierte Fernziel blickt. Die Bewertung bleibt anspru…",
-     "figures": "+3,3 %; langfristig 45 Mrd. auf 33–37 Mrd. Euro Umsatz; erste Boxer-Umsätze 2027; 80 Dollar WTI"
-    },
-    {
-     "date": "2026-11-30",
-     "video_id": "w_bhij-R5MM",
-     "url": "https://www.youtube.com/watch?v=w_bhij-R5MM&t=1662s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Rheinmetall senkt den Umsatzausblick für 2030 von 45 Mrd. auf 33 bis 37 Mrd. Euro, liegt damit aber nahe am bisherigen Analystenkonsens. Trotz breiter Kurszielsenkungen bleiben die genannten Ziele ob…",
-     "einordnung": "Die Kürzung des offiziellen Umsatzziels klingt zunächst negativ, ist aber weniger dramatisch, weil der neue Mittelwert dem genannten Konsens entspricht. Die Bewertung setzt weiterhin voraus, dass der…",
-     "figures": "Umsatzziel 2030: 33 bis 37 Mrd. Euro, Mittelwert 35 Mrd. Euro; operativer Gewinn von 2,44 auf 7 Mrd. Euro; KGV 17,6; Kursziele: UBS 1.050 Euro, DZ Bank 1.066 Euro, Morgan Stanley 1.100 Euro, Deutsche…"
-    },
-    {
-     "date": "2026-11-27",
-     "video_id": "NCfMNE60nDI",
-     "url": "https://www.youtube.com/watch?v=NCfMNE60nDI&t=199s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Rheinmetall lag vorbörslich rund 2 bis 2,5 Prozent im Plus. Der Host erwartet für den Rüstungssektor weiterhin gute Geschäfte und empfiehlt, einen Einstieg zu wagen.",
-     "einordnung": "Die strukturelle Nachfrage im europäischen Verteidigungssektor spricht für Rheinmetall, zugleich ist die Aktie stark von Erwartungen und politischer Nachrichtenlage abhängig. Nach kräftigen Bewegunge…",
-     "figures": "vorbörslich etwa +2 bis +2,5 %"
-    },
-    {
-     "date": "2026-11-27",
-     "video_id": "7-Tk8Fkvm1c",
-     "url": "https://www.youtube.com/watch?v=7-Tk8Fkvm1c&t=2242s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Rheinmetall senkt die Langfristziele für 2030 deutlich: Das Umsatzziel fällt von 45 auf 33 bis 37 Mrd. Euro, die operative Marge von über 20 auf rund 20 Prozent und der operative Gewinn von über 9 au…",
-     "einordnung": "Die positive Kursreaktion ist ein Lehrstück für Erwartungsmanagement: Schlechtere Ziele können bei extrem pessimistischer Positionierung trotzdem als Erleichterung wirken. Fundamental ist die entsche…",
-     "figures": "Umsatzziel 2030: 33 bis 37 Mrd. Euro, zuvor 45 Mrd. Euro; operative Marge rund 20%, zuvor über 20%; operativer Gewinn 6,6 bis 7,4 Mrd. Euro, zuvor über 9 Mrd. Euro; KGV 16, bei 1.000 Euro KGV 21; erw…"
-    },
-    {
-     "date": "2026-11-26",
-     "video_id": "tOxytSTlmX0",
-     "url": "https://www.youtube.com/watch?v=tOxytSTlmX0&t=519s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Rheinmetall zeigt vor dem anstehenden Kapitalmarkttag nach der jüngsten Schwäche eine leichte Erholung. Einzelne Analysten sprechen weiterhin Kaufempfehlungen aus.",
-     "einordnung": "Vor einem Kapitalmarkttag werden Erwartungen häufig vorweggenommen, wodurch die Aktie besonders anfällig für Enttäuschungen oder Gewinnmitnahmen ist. Die strukturelle Rüstungsnachfrage bleibt ein Plu…"
-    },
-    {
-     "date": "2026-11-26",
-     "video_id": "K9UDgUwObLo",
-     "url": "https://www.youtube.com/watch?v=K9UDgUwObLo&t=1191s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Vor dem Kapitalmarkttag erwartet der Markt für 2030 Umsatzziele zwischen 35 und 43 Mrd. €. Der Host sieht das eingepreiste Umsatzniveau von 30 Mrd. € als relativ niedrig, ein reduziertes Abwärtsrisik…",
-     "einordnung": "Die These lebt von einer Fortsetzung des europäischen Verteidigungsbooms und einer besseren Visibilität der Aufträge. Bei einem KGV von 16 wirkt die Bewertung nicht exzessiv, doch der Markt wird vor…",
-     "figures": "Erwartete Umsatzziele 2030: 35 bis 43 Mrd. €; eingepreistes Umsatzniveau 30 Mrd. €; KGV 16; Umsatz 50 Mrd. €; Marge 20 %; Insiderkäufe 700.000 €; Analystenziele 1.350 €, 1.340 €, 1.100 €, 1.000 € und…"
-    },
-    {
-     "date": "2026-11-24",
-     "video_id": "i6hLFUQiit4",
-     "url": "https://www.youtube.com/watch?v=i6hLFUQiit4&t=2255s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "news",
-     "note": "Vor dem Kapitalmarkttag am Donnerstag weist Egmond darauf hin, dass Rheinmetall bereits 60 Prozent vom Hoch gefallen ist. Er warnt davor, trotz des starken Kursrückgangs zu bullisch zu werden.",
-     "einordnung": "Ein starker Kursverlust allein macht einen Rüstungswert nicht automatisch günstig. Vor dem Kapitalmarkttag ist die entscheidende Frage, ob neue Ziele und Auftragsaussichten die bereits hohen Erwartun…",
-     "figures": "60 Prozent unter dem Hoch"
-    },
-    {
-     "date": "2026-11-12",
-     "video_id": "xE_TatFj0Pg",
-     "url": "https://www.youtube.com/watch?v=xE_TatFj0Pg&t=1432s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Rheinmetall steht nach Gewinnwarnungen aus der Branche unter Druck; der Kurs fiel von 1.000 auf 800 Euro. Der Host hält die Bewertung mit einem KGV von unter 18 für günstig und sieht insbesondere nac…",
-     "einordnung": "Der Rückgang hat die Bewertung deutlich entlastet, beseitigt aber nicht die zyklischen und politischen Erwartungen, die zuvor im Kurs steckten. Entscheidend wird sein, ob der Kapitalmarkttag neue Wac…",
-     "figures": "Kursrückgang von 1.000 auf 800 Euro, KGV unter 18, rund 20 Prozent niedrigere Kursziele."
-    },
-    {
-     "date": "2026-11-10",
-     "video_id": "KRqHmPKgyFQ",
-     "url": "https://www.youtube.com/watch?v=KRqHmPKgyFQ&t=575s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Rheinmetall gab nach einer Gewinnwarnung wegen verschobener Projekte 16,5 Prozent nach. Der Host rät zum Verkauf.",
-     "einordnung": "Die Reaktion zeigt, wie hoch die Erwartungen im Rüstungssektor bereits waren. Projektverschiebungen treffen bei einem Auftragsgeschäft nicht nur den aktuellen Umsatz, sondern können auch die Glaubwür…",
-     "figures": "Umsatz 13,2 Mrd. Euro, operative Marge 18,5 Prozent, Aktie minus 16,5 Prozent"
     }
    ]
   },
@@ -8046,126 +8498,6 @@
     }
    ]
   },
-  "PANW": {
-   "name": "Palo Alto Networks",
-   "auftritte": [
-    {
-     "date": "2026-12-08",
-     "video_id": "FVEnuDEOYYQ",
-     "url": "https://www.youtube.com/watch?v=FVEnuDEOYYQ&t=320s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Palo Alto Networks stieg ähnlich wie CrowdStrike nach den NSA-Nachrichten stark. Egmond hält die Aktie für katastrophal überbewertet, sieht aber die Möglichkeit, dass der Aufwärtstrend zunächst anhäl…",
-     "einordnung": "Die Aktie profitiert von einem überzeugenden Sicherheitsnarrativ, doch eine hohe Erwartungshaltung kann selbst bei guten Zahlen zum Problem werden. Der Trend ist kurzfristig stärker als die Bewertung…"
-    },
-    {
-     "date": "2026-12-07",
-     "video_id": "zxiz54diAI4",
-     "url": "https://www.youtube.com/watch?v=zxiz54diAI4",
-     "channel": "Rendezvous mit Harry",
-     "kategorie": "chartanalyse",
-     "note": "Palo Alto Networks wird in der Sendungsbeschreibung als Cybersecurity-Aktie genannt. Eine eigenständige Analyse mit Kurszielen oder charttechnischen Marken ist im vorliegenden Rohmaterial nicht entha…",
-     "einordnung": "Der Sektorhintergrund ist konstruktiv, aber für Palo Alto Networks liegen hier keine ausreichenden Host-Aussagen für eine konkrete Chartbewertung vor."
-    },
-    {
-     "date": "2026-11-20",
-     "video_id": "82zo7ubwkik",
-     "url": "https://www.youtube.com/watch?v=82zo7ubwkik&t=68s",
-     "channel": "BerneckerTV",
-     "kategorie": "fundamental",
-     "note": "Palo Alto Networks entwickelt sich nach Einschätzung des Hosts zum Komplettanbieter für Cybersicherheit und verbindet starkes Umsatzwachstum mit hohen wiederkehrenden Erlösen. Der Wert ist sein Favor…",
-     "einordnung": "Die Plattformbreite rechtfertigt gegenüber kleineren Spezialisten grundsätzlich einen Qualitätsaufschlag. Ein KGV von etwa 89 für 2027 lässt jedoch wenig Raum für Enttäuschungen; selbst ein Favorit b…",
-     "figures": "Umsatz plus 39 Prozent auf 3,44 Mrd. USD, wiederkehrende Umsätze plus 66 Prozent auf 9,73 Mrd. USD, KGV 2027 etwa 89"
-    },
-    {
-     "date": "2026-11-20",
-     "video_id": "kTysvvdJoAk",
-     "url": "https://www.youtube.com/watch?v=kTysvvdJoAk",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Palo Alto Networks wird im Video als weiterer Einzelwert behandelt.",
-     "einordnung": "Cybersicherheit besitzt eine strukturell robustere Nachfrage als viele diskretionäre Technologiethemen. Die Bewertung bleibt dennoch ein wichtiger Prüfstein, insbesondere wenn der Markt Wachstumstite…"
-    },
-    {
-     "date": "2026-11-19",
-     "video_id": "vLRU8QPz_IA",
-     "url": "https://www.youtube.com/watch?v=vLRU8QPz_IA&t=940s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Palo Alto Networks übertraf die Erwartungen, erhöhte die Prognose und kündigte die Übernahme eines KI-Start-ups für 4,5 Milliarden Dollar an. Die Aktie legte 9,9 Prozent zu.",
-     "einordnung": "Hier honoriert der Markt nicht nur das Zahlenwerk, sondern auch die strategische Positionierung im wachsenden Bereich der Cybersicherheit und künstlichen Intelligenz. Der Kurssprung ist allerdings be…",
-     "figures": "Umsatz +39 Prozent auf 3,44 Milliarden Dollar; Gewinn je Aktie 1,05 Dollar; Prognose 14,52 bis 14,57 Milliarden Dollar; Übernahmepreis 4,5 Milliarden Dollar; Kurs +9,9 Prozent."
-    },
-    {
-     "date": "2026-11-16",
-     "video_id": "QJXz3DdN7MI",
-     "url": "https://www.youtube.com/watch?v=QJXz3DdN7MI&t=2740s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Palo Alto Networks profitiert laut Host von steigenden Cybersicherheitsbudgets im Zuge der KI-Entwicklung. Für den 18.11. werden Quartalszahlen erwartet.",
-     "einordnung": "Das Wachstum rechtfertigt einen Qualitätsaufschlag, ein Forward-KGV von 77 lässt aber wenig Raum für Enttäuschungen. Die gestaffelten Einstiegszonen spiegeln das Spannungsfeld zwischen strukturellem…",
-     "figures": "Umsatzerwartung 3,3 Mrd. USD, plus 34 Prozent; Kursziel 380 USD; aktueller Kurs 322 USD; Forward-KGV 77; Pack 4,4."
-    },
-    {
-     "date": "2026-10-06",
-     "video_id": "GtrRTN1P-RM",
-     "url": "https://www.youtube.com/watch?v=GtrRTN1P-RM&t=931s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Palo Alto Networks gehört laut Host zu den Aktien, die im Zuge des KI-Hypes neue Rekordhochs erreichen.",
-     "einordnung": "Die Kombination aus Cybersecurity und KI verleiht dem Titel einen strukturellen Wachstumstreiber. Der Kurs ist jedoch anfällig, wenn sich das Sentiment von Wachstumswerten abkühlt."
-    },
-    {
-     "date": "2026-09-29",
-     "video_id": "WBV4mchWTG8",
-     "url": "https://www.youtube.com/watch?v=WBV4mchWTG8&t=2000s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "BTIG erhöht das Kursziel auf 425 US-Dollar und bestätigt die Kaufempfehlung. Der Host hält die Aktie bei einem KGV von über 90 für zu teuer und sieht keine attraktive Einstiegsmöglichkeit mehr.",
-     "einordnung": "Starkes Gewinnwachstum kann ein hohes KGV rechtfertigen, aber ein Multiple von 93 lässt wenig Raum für operative Enttäuschungen. Die Skepsis des Hosts ist daher eine Bewertungs- und keine Qualitätskr…",
-     "figures": "425 US-Dollar Kursziel; KGV 93; 3,3 Milliarden US-Dollar Übernahme; 500 Millionen US-Dollar ARR; 272 Prozent Gewinnwachstum"
-    },
-    {
-     "date": "2026-09-15",
-     "video_id": "RJtgvUko4k4",
-     "url": "https://www.youtube.com/watch?v=RJtgvUko4k4&t=339s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Cybersecurity-Aktien gehörten zu den großen Gewinnern des Vortags. Der Host führt dies auf die KI-Sorgen und einen gemeldeten Datendiebstahl in Berlin zurück.",
-     "einordnung": "Palo Alto profitiert in diesem Umfeld von einem defensiveren Technologiethema: Sicherheitsausgaben hängen weniger unmittelbar vom kurzfristigen KI-Sentiment ab. Die Kursstärke kann daher sowohl funda…"
-    },
-    {
-     "date": "2026-09-02",
-     "video_id": "dQ9DpBEtuKk",
-     "url": "https://www.youtube.com/watch?v=dQ9DpBEtuKk&t=260s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "fundamental",
-     "note": "Palo Alto Networks hat die Erwartungen bei Zahlen und Ausblick übertroffen. Dennoch gibt die Aktie nachbörslich 1,1 Prozent auf rund 358 Dollar nach; der Host bleibt bei seiner positiven Einschätzung.",
-     "einordnung": "Die negative Reaktion trotz guter Nachrichten zeigt, wie hoch die Erwartungen an den Cybersecurity-Sektor inzwischen liegen. Das Chance-Risiko-Verhältnis bleibt interessant, aber die Bewertung verlan…",
-     "figures": "Kursziel: 486 $; Stopp: 318 $; aktuell etwa 358 $; nachbörslich: -1,1 %"
-    },
-    {
-     "date": "2026-09-02",
-     "video_id": "a2-MQZ_9yBM",
-     "url": "https://www.youtube.com/watch?v=a2-MQZ_9yBM&t=2719s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Palo Alto Networks übertrifft die Umsatz- und Gewinnerwartungen und hebt den Ausblick an. Das Wachstum bleibt hoch, doch die sehr teure Bewertung verhindert laut Host bislang neue Höchststände.",
-     "einordnung": "Fundamental ist Palo Alto Networks stark, aber die Bewertung verlangt weiterhin außergewöhnliche Wachstums- und Margenfortschritte. Ein PEG von über 5 macht deutlich, dass der Markt bereits sehr viel…",
-     "figures": "Umsatz plus 34 % auf 3,4 Mrd. USD; Gewinn plus 7 % auf 1,20 USD; KGV 88; PEG über 5; Umsatzprognose 3,3–3,31 Mrd. USD; EPS-Prognose 0,96–0,98 USD; Jahresprognose 14,1–14,2 Mrd. USD"
-    },
-    {
-     "date": "2026-08-31",
-     "video_id": "ou1chvjk6G8",
-     "url": "https://www.youtube.com/watch?v=ou1chvjk6G8&t=1955s",
-     "channel": "Rendezvous mit Harry",
-     "kategorie": "chartanalyse",
-     "note": "Palo Alto Networks steht vor den Quartalszahlen. Nach dem Ausbruch über 207 US-Dollar nennt der Host Kursziele von 280 und 366 US-Dollar; trotz hoher Bewertung zeige sich die Aktie stabil.",
-     "einordnung": "Cybersecurity bleibt ein strukturell attraktives Wachstumsfeld, doch gerade bei hoher Bewertung muss der operative Ausblick die Vorschusslorbeeren bestätigen. Die Marke bei 207 US-Dollar ist der tech…",
-     "figures": "Ausbruch über 207 US-Dollar; Ziele 280 und 366 US-Dollar"
-    }
-   ]
-  },
   "000660.KS": {
    "name": "SK Hynix",
    "auftritte": [
@@ -8286,122 +8618,6 @@
      "note": "SK Hynix weist eine ähnliche Chartstruktur wie Sandisk auf und generiert ein neues mittelfristiges Kaufsignal. Der Host nennt Ziele von 1.560 und 2.040 Euro.",
      "einordnung": "SK Hynix ist für die KI-Infrastruktur besonders relevant, weil der Wert die Speicherchipseite des Booms repräsentiert. Das Setup wirkt im Sektorverbund überzeugender als ein isolierter Einzeltitel, b…",
      "figures": "Kursziele: 1.560 € und 2.040 €"
-    }
-   ]
-  },
-  "ENR.DE": {
-   "name": "Siemens Energy",
-   "auftritte": [
-    {
-     "date": "2026-12-08",
-     "video_id": "FVEnuDEOYYQ",
-     "url": "https://www.youtube.com/watch?v=FVEnuDEOYYQ&t=1732s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Siemens Energy gehörte mit Infineon, Hochtief und Siemens zu den größeren DAX-Verlierern und wurde vom Host als KI-naher, stark gehandelter Wert eingeordnet.",
-     "einordnung": "Bei Siemens Energy ist die Verbindung zur KI vor allem indirekt: Rechenzentren benötigen Strominfrastruktur, doch der Börsenkurs kann kurzfristig stärker vom Themenhandel als von Projektmargen bestim…"
-    },
-    {
-     "date": "2026-12-01",
-     "video_id": "zHc_uQVz8X4",
-     "url": "https://www.youtube.com/watch?v=zHc_uQVz8X4&t=504s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Siemens Energy führt gemeinsam mit Infineon und Hochtief die Gewinnerliste im DAX an. Der Host führt die Stärke auf die bullische Marktstimmung und Markteingriffe zurück; fundamental habe sich an die…",
-     "einordnung": "Siemens Energy ist ein Beispiel dafür, wie stark Marktstimmung und Sektorrotation kurzfristig über die Kursentwicklung entscheiden können. Gleichzeitig sprechen Umsatzwachstum und Margenexpansion, di…"
-    },
-    {
-     "date": "2026-12-01",
-     "video_id": "Y2UQB34KG14",
-     "url": "https://www.youtube.com/watch?v=Y2UQB34KG14&t=1440s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Siemens Energy zeigt laut Host ein Umsatzwachstum von 15 Prozent und eine Margenexpansion. Bank of America sieht Kurspotenzial bis 250 Euro.",
-     "einordnung": "Die Kombination aus Wachstum und steigenden Margen ist deutlich belastbarer als eine reine Stimmungsstory, die Bewertung von 19er-KGV verlangt aber operative Lieferung. Nach der starken Marktentwickl…",
-     "figures": "Kursziel 250 Euro; KGV 19; Umsatzwachstum 15 Prozent; Margenziel 20 bis 22 Prozent"
-    },
-    {
-     "date": "2026-11-30",
-     "video_id": "rER_UiGXHMU",
-     "url": "https://www.youtube.com/watch?v=rER_UiGXHMU&t=395s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Siemens Energy könnte nach Einschätzung des Hosts von der Erholung im KI-Handel und den positiven Vorgaben aus Asien profitieren.",
-     "einordnung": "Der Zusammenhang mit KI ist indirekt, aber nachvollziehbar: Mehr Rechenzentren erhöhen langfristig den Bedarf an Stromerzeugung und Netzinfrastruktur. Kurzfristig bleibt Siemens Energy allerdings sta…"
-    },
-    {
-     "date": "2026-11-24",
-     "video_id": "i6hLFUQiit4",
-     "url": "https://www.youtube.com/watch?v=i6hLFUQiit4&t=348s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "chartanalyse",
-     "note": "Siemens Energy gehört laut Egmond zu den größten Verlierern im DAX. Der übergeordnete Trend sei abwärts gerichtet, die Aktie ein klarer Verkauf.",
-     "einordnung": "Die Aktie verbindet hohe Erwartungen an den Energiewende- und Netzausbau mit einer ausgeprägten Kursdynamik. In einem risk-off geprägten Umfeld werden solche Erwartungen schnell zurückgesetzt, selbst…"
-    },
-    {
-     "date": "2026-11-23",
-     "video_id": "JxUsy_ZmS14",
-     "url": "https://www.youtube.com/watch?v=JxUsy_ZmS14&t=1829s",
-     "channel": "Rendezvous mit Harry",
-     "kategorie": "chartanalyse",
-     "note": "Siemens Energy zeigt laut Host eine bullische Flankenkorrektur und steht vor einem möglichen Ausbruch. Ein Wochenschluss über 141 bis 142 Euro würde die nächste Rally aktivieren.",
-     "einordnung": "Das Setup ist klar definiert, weil Trigger und langfristige Durchschnittslinie dicht beieinanderliegen. Gerade deshalb dürfte ein Fehlausbruch schnell erkennbar werden; die Bestätigung auf Wochenschl…",
-     "figures": "Ausbruchstrigger bei 141 bis 142 Euro auf Wochenschlussbasis; EMA 200 bei etwa 140 Euro."
-    },
-    {
-     "date": "2026-11-20",
-     "video_id": "kTysvvdJoAk",
-     "url": "https://www.youtube.com/watch?v=kTysvvdJoAk",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Siemens Energy wird im Video als weiterer Einzelwert behandelt.",
-     "einordnung": "Siemens Energy ist stärker von Energieinfrastruktur und Investitionszyklen abhängig als vom reinen KI-Sentiment. Der Wert kann deshalb als Kontrast zu den hoch bewerteten Technologietiteln dienen, bl…"
-    },
-    {
-     "date": "2026-11-17",
-     "video_id": "CnEStLtZP4I",
-     "url": "https://www.youtube.com/watch?v=CnEStLtZP4I&t=265s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Der Host sieht kurzfristig die Möglichkeit einer Erholung, warnt aber vor der starken Abhängigkeit von KI-Nachrichten. Falls nach dem Wahlsieg der US-Demokraten weniger neue Rechenzentren gebaut werd…",
-     "einordnung": "Siemens Energy ist zwar ein Profiteur des Netzausbaus und steigender Strominfrastrukturinvestitionen, doch ein zu enger Fokus auf Rechenzentren erhöht die Zyklik der Story. Die Aussage des Hosts ist…"
-    },
-    {
-     "date": "2026-11-11",
-     "video_id": "0G2ZbU-tcm8",
-     "url": "https://www.youtube.com/watch?v=0G2ZbU-tcm8&t=1616s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Siemens Energy meldet ein Rekordjahr: Der Umsatz steigt um 15 %, der Nettogewinn mehr als verdoppelt sich und Siemens Gamesa arbeitet wieder profitabel. Die Dividende wird auf 2,30 € erhöht, der Auft…",
-     "einordnung": "Die operative Wende bei Siemens Gamesa und der Auftragsbestand liefern eine deutlich bessere Grundlage als die frühere Krisenerzählung. Bei einem KGV von 20 muss der Konzern allerdings die angekündig…",
-     "figures": "Umsatz +15 % auf über 44 Mrd. €, Nettogewinn über 4 Mrd. €, operative Marge 12,4 %, Dividende 2,30 €, Cashflow 8,8 Mrd. €, Auftragsbestand 164 Mrd. €, KGV 20, Ziel bis 2030: Umsatzwachstum 12–14 %, M…"
-    },
-    {
-     "date": "2026-11-10",
-     "video_id": "KRqHmPKgyFQ",
-     "url": "https://www.youtube.com/watch?v=KRqHmPKgyFQ",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Siemens Energy wird in der Videobeschreibung als weiterer anstehender Zahlengeber genannt.",
-     "einordnung": "Der Wert ist im Video nur kurz erwähnt. Die Reaktion auf die Zahlen dürfte stark davon abhängen, ob operative Fortschritte und der Auftragseingang die hohe Erwartungshaltung bestätigen."
-    },
-    {
-     "date": "2026-11-09",
-     "video_id": "mrV7Oatlozw",
-     "url": "https://www.youtube.com/watch?v=mrV7Oatlozw&t=660s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "fundamental",
-     "note": "Siemens Energy war zuletzt schwach, könnte langfristig aber vom steigenden Energiebedarf durch KI und vom allgemeinen Energieinfrastruktur-Defizit profitieren. Der Host sieht bei Energiewerten einen…",
-     "einordnung": "Die strukturelle Stromnachfrage durch Rechenzentren ist ein plausibler Rückenwind, ersetzt aber keine Prüfung der Projektqualität und Bilanzrisiken. Nach einem Kursrutsch kann das Chance-Risiko-Verhä…"
-    },
-    {
-     "date": "2026-11-03",
-     "video_id": "vfCrg-3KLoY",
-     "url": "https://www.youtube.com/watch?v=vfCrg-3KLoY&t=409s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "chartanalyse",
-     "note": "Siemens Energy gehörte nach den SK-Hynix-Zahlen zunächst zu den größten DAX-Gewinnern, später jedoch zu den größeren Verlierern.",
-     "einordnung": "Die Aktie wird im Video vor allem als Teil der marktbreiten Rotation und nicht wegen eines eigenen neuen Fundamentalfaktors genannt. Der starke Tageswechsel spricht für ein von Risikobereitschaft und…"
     }
    ]
   },
@@ -10622,90 +10838,6 @@
     }
    ]
   },
-  "MTX.DE": {
-   "name": "MTU Aero Engines",
-   "auftritte": [
-    {
-     "date": "2026-12-02",
-     "video_id": "Eq4ctbBkXKs",
-     "url": "https://www.youtube.com/watch?v=Eq4ctbBkXKs&t=778s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "JPMorgan stuft MTU herab und senkt das Kursziel auf 400 €. Der Reparaturstau bei GTF-Triebwerken belastet die Perspektiven, während der Chart einen Abwärtstrend zeigt.",
-     "einordnung": "Die Belastung ist nicht nur ein kurzfristiges Chartproblem, sondern trifft mit Gewinn und Free Cashflow zwei zentrale Bewertungsgrößen. Solange der Reparaturstau nicht sichtbar abnimmt, bleibt das Ch…",
-     "figures": "Kursziel von 465 € auf 400 € gesenkt, 25% der A320neo-Flotte stillgelegt, Gewinnprognose -2% bis -4%, Free-Cashflow-Prognose -5% bis -15%"
-    },
-    {
-     "date": "2026-12-01",
-     "video_id": "Z1A7bdox9v4",
-     "url": "https://www.youtube.com/watch?v=Z1A7bdox9v4&t=481s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "chartanalyse",
-     "note": "MTU war am Vortag mit einem Minus von 5 Prozent der schwächste DAX-Wert. Die Aktie bewegt sich in einer Seitwärtsrange und kann laut Host innerhalb dieser Spanne gehandelt werden; alternativ soll auf…",
-     "einordnung": "Der Rückgang war ein Belastungsfaktor für den DAX, sagt allein aber noch nichts über einen nachhaltigen Trendwechsel aus. Bei einer Seitwärtsrange ist Disziplin wichtiger als die Jagd nach dem ersten…",
-     "figures": "-5 Prozent"
-    },
-    {
-     "date": "2026-11-30",
-     "video_id": "w_bhij-R5MM",
-     "url": "https://www.youtube.com/watch?v=w_bhij-R5MM&t=2000s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "MTU Aero Engines bestätigt auf dem Kapitalmarkttag die 2030-Ziele. Der Umsatz soll 13 bis 14 Mrd. Euro erreichen, während die Belastungen aus dem GTF-Triebwerk ab 2027 nachlassen und den freien Cashf…",
-     "einordnung": "MTU bietet eine plausible Cashflow-Wende, aber die Investmentstory hängt stark an der Entlastung durch das GTF-Programm. Ein KGV von 17,5 ist für einen Qualitätszulieferer nicht überzogen, verlangt a…",
-     "figures": "Umsatzziel 13 bis 14 Mrd. Euro; EBIT-Marge 14,5 bis 15,5%; EBIT-Potenzial 1,9 bis 2,2 Mrd. Euro; Free Cashflow bis 2030: 1,3 bis 1,5 Mrd. Euro; Ausschüttungsquote bis zu 40%; Dividendenrendite aktuel…"
-    },
-    {
-     "date": "2026-09-24",
-     "video_id": "c34idUqZntQ",
-     "url": "https://www.youtube.com/watch?v=c34idUqZntQ&t=1574s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Citi vollzieht die Kehrtwende und stuft MTU von Verkaufen auf Kaufen hoch. Das neue Kursziel liegt deutlich höher, weil wachsende Serviceverträge eine deutlich bessere Cashflow-Entwicklung erwarten l…",
-     "einordnung": "Die Kombination aus moderatem KGV und strukturell wachsendem Wartungsgeschäft wirkt im Branchenvergleich attraktiv. Entscheidend bleibt, ob die erwartete Cash-Conversion tatsächlich eintritt und nich…",
-     "figures": "Kursziel von 334 auf 445 Euro angehoben, ein Plus von 25 Prozent; Cash Conversion steigt laut Citi von 55 Prozent im Jahr 2026 auf 80 bis 90 Prozent im Jahr 2030; KGV 18; EV/EBIT 14 und damit 30 Proz…"
-    },
-    {
-     "date": "2026-06-25",
-     "video_id": "KTfBNyeb-g4",
-     "url": "https://www.youtube.com/watch?v=KTfBNyeb-g4&t=596s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "MTU führt den DAX an, da sinkende Kerosinpreise die Luftfahrt antreiben und die Aktie charttechnisch die 200-Tage-Linie knackt.",
-     "einordnung": "Niedrigere Ölpreise schaffen einen doppelten Rückenwind für MTU — geringere Inputkosten für das Wartungsgeschäft und höhere Luftverkehrsnachfrage. Der Bruch der 200-Tage-Linie ist charttechnisch ein…",
-     "figures": "25%"
-    },
-    {
-     "date": "2026-06-24",
-     "video_id": "4K4U0fRfM0A",
-     "url": "https://www.youtube.com/watch?v=4K4U0fRfM0A&t=936s",
-     "channel": "onvista",
-     "kategorie": "chartanalyse",
-     "note": "Die Aktie steigt 4,6 Prozent in einem schwachen Markt. JP Morgan sieht 40 Prozent Kurspotenzial innerhalb von 18 Monaten, getrieben von sinkenden Treibstoffkosten und einem starken US-Dollar. Chartte…",
-     "einordnung": "MTU ist ein qualitatives Aerostruktur-Asset, das in schwachen Marktphasen relative Stärke zeigt. Das Kurspotenzial von 40 Prozent ist ambitioniert, aber durch den Triebwerkszyklus und das Aftermarket…",
-     "figures": "+4,6%, Kursziel +40% in 18 Monaten"
-    },
-    {
-     "date": "2026-06-22",
-     "video_id": "9G1WNKY6uuY",
-     "url": "https://www.youtube.com/watch?v=9G1WNKY6uuY&t=1026s",
-     "channel": "Rendezvous mit Harry",
-     "kategorie": "chartanalyse",
-     "note": "MTU zeigt ein Kaufsignal mit langfristigem Aufwärtstrend; Ziel ist 400 Euro, mit potenziellem Weiterlauf bis 475 und 540 Euro.",
-     "einordnung": "MTU ist der klare Gegenpol zu den schwachen Autoaktien – ein Titel mit intaktem Trend und echtem Kaufsignal. Das erinnert an die Qualitätstitel, die in späten Zyklusphasen outperformen, während Zykli…",
-     "figures": "324, 325, 400, 475, 540"
-    },
-    {
-     "date": "2026-05-19",
-     "video_id": "qvNHgD6xSvU",
-     "url": "https://www.youtube.com/watch?v=qvNHgD6xSvU",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "sonstiges",
-     "note": "Im Video als größter DAX-Verlierer seit Jahresanfang erwähnt.",
-     "einordnung": "MTU als größter DAX-Verlierer ist ein klassischer Underperformer, der im Rotationsumfeld kurzfristig profitieren kann – aber das ist ein taktischer Effekt, kein fundamentaler Turnaround."
-    }
-   ]
-  },
   "GTLB": {
    "name": "GitLab",
    "auftritte": [
@@ -11574,130 +11706,6 @@
      "note": "SAP zeigt relative Stärke und einen prozyklischen Ausbruch, der laut Host eine Jahresendrally einleiten könnte. Die Aktie ist für ihn einen näheren Blick wert.",
      "einordnung": "SAP gehört damit zu den konstruktivsten Einzelwerten der Sendung. Relative Stärke ist in einem von Rendite- und Konjunktursorgen geprägten Umfeld ein Qualitätsmerkmal, wobei der Ausbruch bestätigt we…",
      "figures": "222"
-    }
-   ]
-  },
-  "ADS.DE": {
-   "name": "Adidas",
-   "auftritte": [
-    {
-     "date": "2026-11-27",
-     "video_id": "NCfMNE60nDI",
-     "url": "https://www.youtube.com/watch?v=NCfMNE60nDI&t=312s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "chartanalyse",
-     "note": "Bei Adidas sind die Analysten uneins: Einige sehen ein niedrigeres Kursziel, während andere die Aktie als beste Anlageidee für 2027 bezeichnen. Der Host erwägt einen Einstieg, sobald die Marke von 18…",
-     "einordnung": "Die 180-Euro-Marke fungiert in der Host-Argumentation als technische Bestätigung und nicht als Fundamentalziel. Der Gegensatz der Analysten zeigt, dass die Erwartungen an die Erholung des Geschäfts b…",
-     "figures": "180 Euro"
-    },
-    {
-     "date": "2026-11-27",
-     "video_id": "7-Tk8Fkvm1c",
-     "url": "https://www.youtube.com/watch?v=7-Tk8Fkvm1c&t=1733s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "JPMorgan senkt das Rating von Overweight auf Neutral und das Kursziel von 230 auf 184 Euro. UBS stuft die Aktie mit Sell und einem Kursziel von 157 Euro ein; Wettbewerb, ein schwächeres Konsumumfeld…",
-     "einordnung": "Hier wird die Diskrepanz zwischen Markenstärke und kurzfristiger Gewinnschätzung sichtbar. Wenn das Umsatzwachstum deutlich hinter dem Konsens zurückbleibt, ist eine hohe Bewertung schwerer zu vertei…",
-     "figures": "JPMorgan-Kursziel 184 Euro, zuvor 230 Euro; UBS-Kursziel 157 Euro; erwartetes Umsatzwachstum 2027 von 5% gegenüber 9% Konsens"
-    },
-    {
-     "date": "2026-11-03",
-     "video_id": "gNArzC1uGgI",
-     "url": "https://www.youtube.com/watch?v=gNArzC1uGgI&t=757s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "fundamental",
-     "note": "Adidas liefert solide Zahlen und berichtet von einem guten Geschäft in China und den USA. Die Nachfrage nach Laufschuhen ist gestiegen; vorbörslich lag die Aktie leicht im Minus, der Host sieht jedoc…",
-     "einordnung": "Die regionale Breite und die Nachfrage nach Laufschuhen sprechen für eine operative Stabilisierung. Dass die Aktie vorbörslich dennoch leicht schwächer notiert, zeigt, dass der Markt bei Konsumwerten…"
-    },
-    {
-     "date": "2026-10-29",
-     "video_id": "JnjRzc89CAM",
-     "url": "https://www.youtube.com/watch?v=JnjRzc89CAM&t=1534s",
-     "channel": "onvista",
-     "kategorie": "fundamental",
-     "note": "Adidas erzielt im dritten Quartal einen Rekordgewinn und hebt die Jahresprognose an. Der kräftige Ergebnisanstieg wird jedoch durch eine Zollrückerstattung begünstigt; ohne diesen Sondereffekt zeigt…",
-     "einordnung": "Adidas wirkt fundamental deutlich günstiger als viele hoch bewertete Wachstumswerte, doch der Sondereffekt relativiert den Rekordcharakter des Quartals. Die Qualität der Erholung muss sich an der Ent…",
-     "figures": "Umsatz plus 9 Prozent auf 7,25 Mrd. Euro; EBIT plus 37 Prozent auf über 1 Mrd. Euro; EBIT-Marge 13,9 Prozent nach 11,1 Prozent im Vorjahr; Nettogewinn plus 48 Prozent auf 711 Mio. Euro; Ergebnis je A…"
-    },
-    {
-     "date": "2026-10-21",
-     "video_id": "vHxakiF17JQ",
-     "url": "https://www.youtube.com/watch?v=vHxakiF17JQ&t=619s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Adidas meldete ein Rekordquartal mit kräftigem Umsatz- und Gewinnwachstum und hob die Prognose an. Die Aktie wurde vorbörslich rund 3,5% höher erwartet.",
-     "einordnung": "Adidas liefert derzeit die überzeugendste Kombination aus Wachstum, Margenverbesserung und angehobener Prognose im heutigen Einzelwert-Tableau. Zu beachten ist allerdings, dass die Zollrückerstattung…",
-     "figures": "Umsatz +9% auf 7,25 Mrd. EUR, Bruttomarge +2,5 Prozentpunkte auf 54,3%, Betriebsgewinn +37% auf rund 1 Mrd. EUR einschließlich 200 Mio. USD Zollrückerstattungen, Prognose für das Betriebsergebnis 2,5…"
-    },
-    {
-     "date": "2026-10-12",
-     "video_id": "dygYRkXpB_g",
-     "url": "https://www.youtube.com/watch?v=dygYRkXpB_g&t=450s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "chartanalyse",
-     "note": "Adidas zeigt technisch eine kleine Erholungsbewegung in Richtung 200-Tagelinie. Der Host hält bei ausbleibenden größeren Impulsen von Nike einen Anstieg bis 160 Euro für möglich.",
-     "einordnung": "Das ist primär eine technische Erholungsperspektive und keine neue fundamentale Wachstumsstory. Ohne positive Branchensignale bleibt die 200-Tagelinie der Prüfstein dafür, ob aus dem Gegenimpuls mehr…",
-     "figures": "Mögliches Kursziel: 160 EUR"
-    },
-    {
-     "date": "2026-10-01",
-     "video_id": "yylBKlp7vIg",
-     "url": "https://www.youtube.com/watch?v=yylBKlp7vIg&t=536s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Adidas büßte im dritten Quartal 19 Prozent ein und zählte damit zu den DAX-Flops.",
-     "einordnung": "Der Rückgang zeigt, dass Markenstärke allein in einem vorsichtigeren Konsumumfeld nicht genügt. Für eine bessere Kursentwicklung braucht es wieder steigende Absatzdynamik und verlässliche Margenforts…",
-     "figures": "Q3-Performance -19%"
-    },
-    {
-     "date": "2026-09-23",
-     "video_id": "_DMyTuJrFjQ",
-     "url": "https://www.youtube.com/watch?v=_DMyTuJrFjQ&t=292s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "fundamental",
-     "note": "Adidas startet den zweitägigen Investorentag 'Home of Innovation' mit Fokus auf mittelfristige Strategie, Produkte und Wachstum. Für 2026 werden ein währungsbereinigtes Umsatzwachstum von 9 bis 10% u…",
-     "einordnung": "Der Investorentag kann einen neuen Bewertungsimpuls liefern, sofern Adidas nicht nur Produkte, sondern auch belastbare Margenperspektiven präsentiert. Nach dem jüngsten Kursanstieg bleibt die Aktie a…",
-     "figures": "Prognose 2026: währungsbereinigtes Umsatzwachstum 9 bis 10% und EBIT 2,3 Mrd. Euro; Aktie am Vortag +2,6%"
-    },
-    {
-     "date": "2026-08-17",
-     "video_id": "3DUJ3DYoTx8",
-     "url": "https://www.youtube.com/watch?v=3DUJ3DYoTx8&t=2159s",
-     "channel": "Rendezvous mit Harry",
-     "kategorie": "chartanalyse",
-     "note": "Der Bullkeil bei adidas wurde bei 172 bis 173 Euro ausgelöst, anschließend fiel die Aktie jedoch zurück. Ein neues Kaufsignal sieht der Host erst oberhalb von 190 Euro und bleibt vorsichtig.",
-     "einordnung": "Der Rückfall nach dem Keilausbruch ist ein klassischer Warnhinweis für fehlende Anschlusskäufe. Die 190-Euro-Marke markiert im Host-Szenario die Hürde, an der die Käufer ihre Stärke erneut beweisen m…",
-     "figures": "172 bis 173 Euro Ausbruch; 190 Euro neue Barriere"
-    },
-    {
-     "date": "2026-08-04",
-     "video_id": "F_2Zy0R6i1I",
-     "url": "https://www.youtube.com/watch?v=F_2Zy0R6i1I&t=629s",
-     "channel": "Fundamentalanalyse mit Egmond",
-     "kategorie": "fundamental",
-     "note": "Adidas steigerte den Umsatz im zweiten Quartal um 13,3 Prozent auf 6,74 Mrd. Euro. Höhere Marketingausgaben belasteten jedoch das Ergebnis: Das EBIT wuchs nur um 5,1 Prozent auf 574 Mio. Euro und lag…",
-     "einordnung": "Der Umsatz wächst ordentlich, aber der deutlich höhere Marketingeinsatz wird nicht ausreichend in operatives Ergebnis übersetzt. Das ist für einen Konsumwert mit starkem Markenanspruch ein Warnsignal…",
-     "figures": "Umsatz 6,74 Mrd. Euro im zweiten Quartal, plus 13,3 Prozent; Marketingausgaben 924 Mio. Euro, plus 30 Prozent; EBIT 574 Mio. Euro, plus 5,1 Prozent; Erwartung 616 Mio. Euro; Marge 8,5 Prozent; Umsatz…"
-    },
-    {
-     "date": "2026-07-31",
-     "video_id": "SQ7RGehrHSw",
-     "url": "https://www.youtube.com/watch?v=SQ7RGehrHSw&t=396s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Adidas eröffnete vier bis fünf Prozent schwächer und erholte sich anschließend. Der Host verweist auf die Belastung durch Zölle, sieht die einmaligen Werbeausgaben rund um die Fußball-Weltmeisterscha…",
-     "einordnung": "Die Erholung spricht für Nachfrage auf dem niedrigeren Niveau, beseitigt aber weder Zollrisiken noch die Unsicherheit über die Kosten der WM-Kampagne. Bei Adidas sollte man daher stärker zwischen ein…",
-     "figures": "Eröffnung minus 4 % bis minus 5 %"
-    },
-    {
-     "date": "2026-07-30",
-     "video_id": "RefnY01hhvw",
-     "url": "https://www.youtube.com/watch?v=RefnY01hhvw&t=563s",
-     "channel": "Der Aktionär - Märkte am Morgen",
-     "kategorie": "news",
-     "note": "Adidas steigerte den Umsatz im zweiten Quartal um 13 Prozent auf 6,7 Milliarden Euro und hob die Prognose für 2026 an. Das Ergebnis fiel wegen höherer Marketingausgaben und Zölle schwächer aus, die A…",
-     "einordnung": "Das ist ein typischer Fall, in dem der operative Umsatzimpuls durch die Kosten- und Margenseite überlagert wird. Die angehobene Prognose ist konstruktiv, doch der Markt verlangt Belege, dass Marketin…",
-     "figures": "Umsatz +13 % auf 6,7 Mrd. €, Prognose für 2026 angehoben"
     }
    ]
   },

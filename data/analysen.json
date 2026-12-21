@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "generated_at": "2026-12-20T19:32:18+00:00",
+  "generated_at": "2026-12-21T07:32:11+00:00",
   "status": "partial",
   "schema_version": "1.0",
   "quellen": [
@@ -12,6 +12,45 @@
   ]
  },
  "analysen": [
+  {
+   "id": "lynx-rss-e9468200c4d6",
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "veroeffentlicht": "2026-12-21T07:18:29+00:00",
+   "autor": "Achim Mautz",
+   "kategorie": "Aktienanalysen",
+   "quelle": {
+    "name": "LYNX",
+    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
+    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/broadcom-aktie/broadcom-analyse/#broadcom-mit-30-prozent-kursplus-in-zwei-wochen-haelt-die-200-tage-linie"
+   }
+  },
+  {
+   "id": "lynx-rss-4188cbf24350",
+   "symbol": "AAPL",
+   "name": "Apple",
+   "veroeffentlicht": "2026-12-21T07:15:20+00:00",
+   "autor": "Achim Mautz",
+   "kategorie": "Aktienanalysen",
+   "quelle": {
+    "name": "LYNX",
+    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
+    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/apple-aktie/apple-analyse/#apple-fehlausbruch-koennte-trendwende-einleiten"
+   }
+  },
+  {
+   "id": "lynx-rss-4b390cd378c1",
+   "symbol": "IFX.DE",
+   "name": "Infineon",
+   "veroeffentlicht": "2026-12-21T07:12:12+00:00",
+   "autor": "Achim Mautz",
+   "kategorie": "Aktienanalysen",
+   "quelle": {
+    "name": "LYNX",
+    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
+    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/infineon-aktie/infineon-analyse/#infineon-abwaertstrend-vorerst-beendet-rueckt-die-200-tage-linie-in-den-fokus"
+   }
+  },
   {
    "id": "lynx-rss-e37fe876e535",
    "symbol": "KMX",
