@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T06:01:42.226594+00:00",
+ "updated": "2026-12-23T06:01:49.795128+00:00",
  "window": {
-  "from": "2026-12-17",
-  "to": "2027-01-10"
+  "from": "2026-12-20",
+  "to": "2027-01-13"
  },
  "universe_meta": {
   "indizes": [
@@ -22,25 +22,25 @@
  },
  "eintraege": [
   {
-   "date": "2026-12-17",
-   "ticker": "MU",
-   "name": "Micron",
-   "index": "Nasdaq 100",
+   "date": "2027-01-13",
+   "ticker": "BLK",
+   "name": "BlackRock",
+   "index": "S&P 500",
    "region": "US",
-   "branche": "Halbleiter",
-   "zeit": "amc",
-   "periode": "Q1 FY27",
-   "eps_est": 39.3884,
-   "rev_est": 63849053984,
-   "status": "reported",
-   "eps_act": 39.93,
-   "rev_act": 63613000000,
-   "surprise_pct": 1.38,
-   "reaktion_pct": -6.22,
+   "branche": "Vermoegensverwaltung",
+   "zeit": "tbd",
+   "periode": "Q4 FY26",
+   "eps_est": 15.4501,
+   "rev_est": 8061312757,
+   "status": "scheduled",
+   "eps_act": null,
+   "rev_act": null,
+   "surprise_pct": null,
+   "reaktion_pct": null,
    "confirmed": true,
    "source": "finnhub",
-   "source_url": "https://finance.yahoo.com/quote/MU",
-   "as_of": "2026-12-20T06:01:36.191486+00:00"
+   "source_url": "https://finance.yahoo.com/quote/BLK",
+   "as_of": "2026-12-23T06:01:45.512078+00:00"
   }
  ]
 }
