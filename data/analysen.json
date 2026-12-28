@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "generated_at": "2026-12-28T07:32:04+00:00",
+  "generated_at": "2026-12-28T19:32:03+00:00",
   "status": "partial",
   "schema_version": "1.0",
   "quellen": [
@@ -12,6 +12,32 @@
   ]
  },
  "analysen": [
+  {
+   "id": "lynx-rss-52626fd7a2d8",
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "veroeffentlicht": "2026-12-28T14:55:48+00:00",
+   "autor": "Tobias Krieg",
+   "kategorie": "Aktienanalysen",
+   "quelle": {
+    "name": "LYNX",
+    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
+    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/nvidia-aktie/nvidia-analyse/#krempelt-nvidia-die-branche-nochmal-komplett-um"
+   }
+  },
+  {
+   "id": "lynx-rss-cac3ce8db1f8",
+   "symbol": "LRCX",
+   "name": "Lam Research",
+   "veroeffentlicht": "2026-12-28T10:42:20+00:00",
+   "autor": "Tobias Krieg",
+   "kategorie": "Aktienanalysen",
+   "quelle": {
+    "name": "LYNX",
+    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
+    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/lam-research-aktie/lam-research-analyse/#lam-research-ausgerechnet-jetzt-wird-es-interessant"
+   }
+  },
   {
    "id": "lynx-rss-82c844ddc27e",
    "symbol": "DTE.DE",
@@ -1778,32 +1804,6 @@
     "name": "LYNX",
     "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
     "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/sma-solar-aktie/sma-solar-analyse/#sma-solar-mit-anderthalb-beinen-ueber-der-klippe"
-   }
-  },
-  {
-   "id": "lynx-775037",
-   "symbol": "MBG.DE",
-   "name": "Mercedes-Benz",
-   "veroeffentlicht": "2026-11-13T14:59:04+00:00",
-   "autor": "",
-   "kategorie": "Aktienanalysen",
-   "quelle": {
-    "name": "LYNX",
-    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
-    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/mercedes-benz-group-aktie/mercedes-benz-group-analyse/#mercedes-ist-deutschland-noch-zu-retten"
-   }
-  },
-  {
-   "id": "lynx-775020",
-   "symbol": "ABNB",
-   "name": "Airbnb",
-   "veroeffentlicht": "2026-11-13T10:58:28+00:00",
-   "autor": "",
-   "kategorie": "Aktienanalysen",
-   "quelle": {
-    "name": "LYNX",
-    "art": "von LYNX als Marketingmitteilung gekennzeichnet (nach eigener Angabe keine Anlageempfehlung)",
-    "url": "https://www.lynxbroker.de/boerse/boerse-kurse/aktien/airbnb-aktie/airbnb-analyse/#airbnb-ist-das-erst-der-anfang"
    }
   }
  ]
