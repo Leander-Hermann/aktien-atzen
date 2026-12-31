@@ -1,8 +1,8 @@
 {
   "_meta": {
     "schema_version": "1.1",
-    "generated_at": "2026-12-30T11:15:17.007202Z",
-    "trading_day": "2026-12-29",
+    "generated_at": "2026-12-31T11:36:03.461709Z",
+    "trading_day": "2026-12-30",
     "status": "fresh",
     "partial": false,
     "ranking_basis": "setup_readiness_v1",
@@ -15,7 +15,7 @@
     "contact_url": "https://leander-hermann.github.io/aktien-atzen/",
     "methodology": "Regelbasiertes Setup-Readiness-Ranking aus Point-in-time-Marktdaten; keine individuelle Eignungsprüfung. Die Beobachtungszone liegt am nächsten technischen Referenzniveau unter dem Kurs (Unterstützung, Fibonacci-Retracement, Volumen-Schwerpunkt oder gleitender Durchschnitt – je nachdem, welches am höchsten liegt) mit einer Bandbreite von einem Viertel der durchschnittlichen Tagesschwankung (ATR); der Stop-Loss liegt 1,25 ATR darunter, das Kursziel mindestens beim doppelten Chance-Risiko-Verhältnis darüber oder – falls vorhanden – am nächsten früheren Kurswiderstand. Die zusätzlich im Chart gezeigten Fibonacci-Extension-Linien (1,0/1,272/1,618 einer Auf-Ab-Auf-Kursbewegung) sind eine ergänzende Orientierung aus demselben Regelwerk, nicht die Grundlage des Kursziels. Alle Werte sind feste Ergebnisse eines vorab veröffentlichten Regelwerks auf historischen Kursverläufen – keine Vorhersage, keine Erfolgsgarantie.",
     "interests": "Der Betreiber hält derzeit eigene Long-Positionen in AMD und NVIDIA. Die Auswahl und Reihenfolge der Beobachtungskandidaten werden regelbasiert und unabhängig von diesen Positionen ermittelt. Die Positionen werden als mögliche Interessen offengelegt.",
-    "as_of": "2026-12-30T11:15:17.007202Z"
+    "as_of": "2026-12-31T11:36:03.461709Z"
   },
   "items": [
     {
@@ -23,13 +23,13 @@
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "sector": "Information Technology",
-      "as_of": "2026-12-29T14:30:00Z",
+      "as_of": "2026-12-30T14:30:00Z",
       "quote": {
-        "price": 343.4,
+        "price": 339.98,
         "currency": "USD",
         "source": "yahoo",
         "source_url": "https://finance.yahoo.com/quote/AAPL",
-        "as_of": "2026-12-29T14:30:00Z"
+        "as_of": "2026-12-30T14:30:00Z"
       },
       "setup": {
         "type": "trend_pullback_v1",
@@ -51,10 +51,10 @@
       },
       "interest_status": "none_declared",
       "levels": {
-        "entry_low": 340.57,
-        "entry_high": 343.4,
-        "stop": 332.67,
-        "target": 364.87,
+        "entry_low": 337.14,
+        "entry_high": 339.98,
+        "stop": 329.33,
+        "target": 361.28,
         "horizon_sessions": 30,
         "fib": {
           "anchors": {
@@ -90,16 +90,16 @@
     },
     {
       "rank": 2,
-      "ticker": "KO",
-      "name": "The Coca-Cola Company",
-      "sector": "Consumer Staples",
-      "as_of": "2026-12-29T14:30:00Z",
+      "ticker": "XOM",
+      "name": "Exxon Mobil Corporation",
+      "sector": "Energy",
+      "as_of": "2026-12-30T14:30:00Z",
       "quote": {
-        "price": 94.7,
+        "price": 161.81,
         "currency": "USD",
         "source": "yahoo",
-        "source_url": "https://finance.yahoo.com/quote/KO",
-        "as_of": "2026-12-29T14:30:00Z"
+        "source_url": "https://finance.yahoo.com/quote/XOM",
+        "as_of": "2026-12-30T14:30:00Z"
       },
       "setup": {
         "type": "trend_pullback_v1",
@@ -121,38 +121,38 @@
       },
       "interest_status": "none_declared",
       "levels": {
-        "entry_low": 94.02,
-        "entry_high": 94.7,
-        "stop": 92.27,
-        "target": 100.56,
+        "entry_low": 160.61,
+        "entry_high": 161.81,
+        "stop": 156.84,
+        "target": 171.74,
         "horizon_sessions": 30,
         "fib": {
           "anchors": {
             "a": {
-              "date": "2026-11-06",
-              "price": 93.0
+              "date": "2026-09-22",
+              "price": 155.85
             },
             "b": {
-              "date": "2026-11-16",
-              "price": 100.56
+              "date": "2026-10-30",
+              "price": 188.5
             },
             "c": {
-              "date": "2026-12-03",
-              "price": 93.61
+              "date": "2026-11-10",
+              "price": 160.11
             }
           },
           "extensions": [
             {
               "ratio": 1.0,
-              "price": 101.17
+              "price": 192.76
             },
             {
               "ratio": 1.272,
-              "price": 103.23
+              "price": 201.64
             },
             {
               "ratio": 1.618,
-              "price": 105.84
+              "price": 212.94
             }
           ]
         }
@@ -160,16 +160,16 @@
     },
     {
       "rank": 3,
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "sector": "Information Technology",
-      "as_of": "2026-12-29T14:30:00Z",
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "sector": "Consumer Discretionary",
+      "as_of": "2026-12-30T14:30:00Z",
       "quote": {
-        "price": 397.98,
+        "price": 387.54,
         "currency": "USD",
         "source": "yahoo",
-        "source_url": "https://finance.yahoo.com/quote/AVGO",
-        "as_of": "2026-12-29T14:30:00Z"
+        "source_url": "https://finance.yahoo.com/quote/TSLA",
+        "as_of": "2026-12-30T14:30:00Z"
       },
       "setup": {
         "type": "trend_pullback_v1",
@@ -187,42 +187,42 @@
       ],
       "data_quality": {
         "status": "partial",
-        "warnings_count": 12
+        "warnings_count": 10
       },
       "interest_status": "none_declared",
       "levels": {
-        "entry_low": 392.1,
-        "entry_high": 397.98,
-        "stop": 371.53,
-        "target": 450.89,
+        "entry_low": 383.79,
+        "entry_high": 387.54,
+        "stop": 365.09,
+        "target": 432.44,
         "horizon_sessions": 30,
         "fib": {
           "anchors": {
             "a": {
-              "date": "2026-11-25",
-              "price": 278.0
+              "date": "2026-11-05",
+              "price": 338.15
             },
             "b": {
-              "date": "2026-12-01",
-              "price": 346.06
+              "date": "2026-11-13",
+              "price": 404.4
             },
             "c": {
-              "date": "2026-12-07",
-              "price": 300.75
+              "date": "2026-11-20",
+              "price": 344.33
             }
           },
           "extensions": [
             {
               "ratio": 1.0,
-              "price": 368.81
+              "price": 410.58
             },
             {
               "ratio": 1.272,
-              "price": 387.32
+              "price": 428.6
             },
             {
               "ratio": 1.618,
-              "price": 410.87
+              "price": 451.52
             }
           ]
         }
@@ -230,16 +230,16 @@
     },
     {
       "rank": 4,
-      "ticker": "RTX",
-      "name": "RTX Corporation",
+      "ticker": "HON",
+      "name": "Honeywell International Inc.",
       "sector": "Industrials",
-      "as_of": "2026-12-29T14:30:00Z",
+      "as_of": "2026-12-30T14:30:00Z",
       "quote": {
-        "price": 208.96,
+        "price": 233.21,
         "currency": "USD",
         "source": "yahoo",
-        "source_url": "https://finance.yahoo.com/quote/RTX",
-        "as_of": "2026-12-29T14:30:00Z"
+        "source_url": "https://finance.yahoo.com/quote/HON",
+        "as_of": "2026-12-30T14:30:00Z"
       },
       "setup": {
         "type": "trend_pullback_v1",
@@ -261,38 +261,38 @@
       },
       "interest_status": "none_declared",
       "levels": {
-        "entry_low": 207.62,
-        "entry_high": 208.96,
-        "stop": 202.75,
-        "target": 226.41,
+        "entry_low": 230.97,
+        "entry_high": 233.21,
+        "stop": 224.61,
+        "target": 251.16,
         "horizon_sessions": 30,
         "fib": {
           "anchors": {
             "a": {
               "date": "2026-11-20",
-              "price": 189.58
+              "price": 211.58
             },
             "b": {
-              "date": "2026-12-04",
-              "price": 209.77
+              "date": "2026-12-03",
+              "price": 238.45
             },
             "c": {
               "date": "2026-12-16",
-              "price": 194.32
+              "price": 212.97
             }
           },
           "extensions": [
             {
               "ratio": 1.0,
-              "price": 214.51
+              "price": 239.84
             },
             {
               "ratio": 1.272,
-              "price": 220.0
+              "price": 247.15
             },
             {
               "ratio": 1.618,
-              "price": 226.99
+              "price": 256.45
             }
           ]
         }
@@ -300,16 +300,16 @@
     },
     {
       "rank": 5,
-      "ticker": "TXN",
-      "name": "Texas Instruments Incorporated",
-      "sector": "Information Technology",
-      "as_of": "2026-12-29T14:30:00Z",
+      "ticker": "LLY",
+      "name": "Eli Lilly and Company",
+      "sector": "Health Care",
+      "as_of": "2026-12-30T14:30:00Z",
       "quote": {
-        "price": 292.01,
+        "price": 1339.25,
         "currency": "USD",
         "source": "yahoo",
-        "source_url": "https://finance.yahoo.com/quote/TXN",
-        "as_of": "2026-12-29T14:30:00Z"
+        "source_url": "https://finance.yahoo.com/quote/LLY",
+        "as_of": "2026-12-30T14:30:00Z"
       },
       "setup": {
         "type": "trend_pullback_v1",
@@ -331,38 +331,38 @@
       },
       "interest_status": "none_declared",
       "levels": {
-        "entry_low": 286.57,
-        "entry_high": 292.01,
-        "stop": 271.7,
-        "target": 332.64,
+        "entry_low": 1328.05,
+        "entry_high": 1339.25,
+        "stop": 1291.31,
+        "target": 1451.26,
         "horizon_sessions": 30,
         "fib": {
           "anchors": {
             "a": {
-              "date": "2026-11-25",
-              "price": 244.81
+              "date": "2026-11-06",
+              "price": 1333.22
             },
             "b": {
-              "date": "2026-12-03",
-              "price": 297.61
+              "date": "2026-11-16",
+              "price": 1475.25
             },
             "c": {
-              "date": "2026-12-15",
-              "price": 258.73
+              "date": "2026-11-19",
+              "price": 1341.46
             }
           },
           "extensions": [
             {
               "ratio": 1.0,
-              "price": 311.53
+              "price": 1483.49
             },
             {
               "ratio": 1.272,
-              "price": 325.89
+              "price": 1522.12
             },
             {
               "ratio": 1.618,
-              "price": 344.16
+              "price": 1571.26
             }
           ]
         }
